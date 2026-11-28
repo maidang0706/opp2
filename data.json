@@ -4743,19 +4743,13 @@
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795881560574,
+      "updatedAt": 1795882173081,
       "items": [
         {
           "material": "光电传感器_LU674-5NA(5米)_华怡丰",
           "model": "",
           "code": "",
           "qty": "8"
-        },
-        {
-          "material": "a",
-          "model": "b",
-          "code": "c",
-          "qty": "111"
         }
       ],
       "receiver": "孟博，17746378606",
@@ -5406,5 +5400,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 00:09:29"
+  "updateTime": "2026/11/29 00:09:52"
 }

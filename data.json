@@ -4109,7 +4109,7 @@
     },
     {
       "text": "中基寄回CDHD-0102AEC2驱动器和欧姆龙光电开关",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4124,7 +4124,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795098868868-veqv2l",
-      "updatedAt": 1795536416633,
+      "updatedAt": 1795874610566,
       "createdAt": 1795098650848
     },
     {
@@ -4146,26 +4146,6 @@
       "id": "1795340522741-0zzvl3",
       "updatedAt": 1795859585748,
       "createdAt": 1795340301593
-    },
-    {
-      "text": "中基换光电开关",
-      "date": "2026-11-25",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795441733618-8rz55m",
-      "updatedAt": 1795536389192,
-      "createdAt": 1795441528045
     },
     {
       "text": "问宏唯情况",
@@ -5174,7 +5154,8 @@
     "1795578466136-wgigxw",
     "1794747758471-x840hp",
     "1795012251701-ulgglw",
-    "1794992774900-bldvbw"
+    "1794992774900-bldvbw",
+    "1795441733618-8rz55m"
   ],
-  "updateTime": "2026/11/28 22:03:08"
+  "updateTime": "2026/11/28 22:03:39"
 }

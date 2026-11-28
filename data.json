@@ -3393,7 +3393,7 @@
     },
     {
       "text": "催款：卓誉，精朗，深圳中基，襄阳中基，捷佳伟创，誉辰，誉昊，中欣",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "time": "",
       "isAllDay": true,
       "isVisit": true,
@@ -3409,7 +3409,7 @@
       "onlyDone": [],
       "id": "1792068977043-131gin",
       "createdAt": 1792334784175,
-      "updatedAt": 1795570653095
+      "updatedAt": 1795875182402
     },
     {
       "text": "博滔动子选型",
@@ -4288,6 +4288,26 @@
       "id": "1795858343939-5aldq6",
       "updatedAt": 1795858343939,
       "createdAt": 1795858128254
+    },
+    {
+      "text": "誉昊李子言确认配置和给PDF",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795875164556-nlr15h",
+      "updatedAt": 1795875164556,
+      "createdAt": 1795875006263
     }
   ],
   "workList": [
@@ -5140,5 +5160,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 22:05:51"
+  "updateTime": "2026/11/28 22:13:44"
 }

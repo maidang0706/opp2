@@ -4389,6 +4389,26 @@
       "id": "1795879172987-70stfr",
       "updatedAt": 1795879176348,
       "createdAt": 1795878955282
+    },
+    {
+      "text": "誉辰坏了栅尺",
+      "date": "2026-12-01",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795879462767-iedi4i",
+      "updatedAt": 1795879462767,
+      "createdAt": 1795879251841
     }
   ],
   "workList": [
@@ -4667,35 +4687,6 @@
       "createdAt": 1795536716810,
       "id": "mwuw79je-ua7kxx",
       "updatedAt": 1795860649048
-    }
-  ],
-  "borrowList": [
-    {
-      "borrowTimeText": "2026-11-28 22:42:43",
-      "borrowTime": 1795876963000,
-      "type": "售后领料",
-      "customer": "中基",
-      "material": "是短发是的",
-      "code": "打发",
-      "qty": "1",
-      "reason": "1",
-      "address": "1",
-      "done": false,
-      "createdAt": 1795876982053,
-      "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795876982054,
-      "items": [
-        {
-          "material": "是短发是的",
-          "code": "打发",
-          "qty": "1"
-        }
-      ],
-      "receiver": "",
-      "needReturn": "否",
-      "returnDate": "",
-      "isReturned": "否",
-      "returnDetail": ""
     }
   ],
   "visitList": [
@@ -5270,5 +5261,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 22:53:46"
+  "updateTime": "2026/11/28 23:24:34"
 }

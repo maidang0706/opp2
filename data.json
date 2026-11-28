@@ -4734,30 +4734,25 @@
       "borrowTimeText": "2026-11-28 22:42:43",
       "borrowTime": 1795876963000,
       "type": "售后领料",
-      "customer": "中基",
+      "customer": "襄阳中基",
       "material": "是短发是的",
       "code": "打发",
       "qty": "1",
-      "reason": "1",
-      "address": "",
+      "reason": "客户的赣峰项目使用欧姆龙的光电开关使用欧姆龙品牌，现场干扰严重，客户要求换成华怡丰的，现场的欧姆龙光电退出处理，请领导审批！",
+      "address": "东博新能源\n湖北省襄阳市襄州区高新区汽车工业园上海路(襄阳广佳汽配旁)",
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795878450194,
+      "updatedAt": 1795880803727,
       "items": [
         {
-          "material": "是短发是的",
+          "material": "光电传感器_LU674-5NA(5米)_华怡丰",
           "code": "打发",
-          "qty": "1"
-        },
-        {
-          "material": "阿斯顿撒",
-          "code": "123",
-          "qty": "12312"
+          "qty": "8"
         }
       ],
-      "receiver": "1",
-      "needReturn": "否",
+      "receiver": "孟博，17746378606",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": ""
@@ -5337,5 +5332,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/28 23:16:48"
+  "updateTime": "2026/11/28 23:46:50"
 }

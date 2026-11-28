@@ -4348,6 +4348,26 @@
       "id": "1795879040486-m4hien",
       "updatedAt": 1795879040486,
       "createdAt": 1795878823903
+    },
+    {
+      "text": "约陈小鑫",
+      "date": "2026-12-01",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795879153010-51nokx",
+      "updatedAt": 1795879153010,
+      "createdAt": 1795878943192
     }
   ],
   "workList": [
@@ -5200,5 +5220,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 23:18:05"
+  "updateTime": "2026/11/28 23:19:24"
 }

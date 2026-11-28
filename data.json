@@ -4328,6 +4328,26 @@
       "id": "1795875269557-b0csng",
       "updatedAt": 1795875269557,
       "createdAt": 1795875052947
+    },
+    {
+      "text": "发票",
+      "date": "2026-11-29",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795879040486-m4hien",
+      "updatedAt": 1795879040486,
+      "createdAt": 1795878823903
     }
   ],
   "workList": [
@@ -5180,5 +5200,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 23:17:16"
+  "updateTime": "2026/11/28 23:17:23"
 }

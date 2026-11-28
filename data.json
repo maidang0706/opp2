@@ -4368,6 +4368,26 @@
       "id": "1795879153010-51nokx",
       "updatedAt": 1795879153010,
       "createdAt": 1795878943192
+    },
+    {
+      "text": "精朗5160模组磁栅问题",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": true,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795879172987-70stfr",
+      "updatedAt": 1795879176348,
+      "createdAt": 1795878955282
     }
   ],
   "workList": [
@@ -5220,5 +5240,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 23:19:24"
+  "updateTime": "2026/11/28 23:19:37"
 }

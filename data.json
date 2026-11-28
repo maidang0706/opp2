@@ -4733,7 +4733,7 @@
     {
       "borrowTimeText": "2026-11-27 22:42:43",
       "borrowTime": 1795790563000,
-      "type": "售后领料",
+      "type": "借出",
       "customer": "襄阳中基",
       "material": "是短发是的",
       "code": "打发",
@@ -4743,7 +4743,7 @@
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795881008134,
+      "updatedAt": 1795881121848,
       "items": [
         {
           "material": "光电传感器_LU674-5NA(5米)_华怡丰",
@@ -4756,6 +4756,30 @@
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": ""
+    },
+    {
+      "borrowTimeText": "2026-11-19 23:50:59",
+      "borrowTime": 1795103459000,
+      "type": "借出",
+      "customer": "襄阳中基",
+      "items": [
+        {
+          "material": "光电传感器_LU674-5NA(5米)_华怡丰",
+          "code": "",
+          "qty": "5"
+        }
+      ],
+      "reason": "客户的清掏现场使用欧姆龙的光电开关发现干扰严重，汉彬和沟通过后，更换华怡丰的光电，特申请给客户发5个光电开关进行更换，换下来的欧姆龙光电退回处理，请领导审批！",
+      "receiver": "孟博，17746378606",
+      "address": "东博新能源\n湖北省襄阳市襄州区高新区汽车工业园上海路(襄阳广佳汽配旁)",
+      "needReturn": "是",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1795881113457,
+      "id": "mx0l8voy-iq1nel",
+      "updatedAt": 1795881113458
     }
   ],
   "visitList": [
@@ -5332,5 +5356,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/28 23:50:15"
+  "updateTime": "2026/11/28 23:52:03"
 }

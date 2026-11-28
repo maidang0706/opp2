@@ -4429,6 +4429,26 @@
       "id": "1795879914463-tulrns",
       "updatedAt": 1795879914463,
       "createdAt": 1795879702531
+    },
+    {
+      "text": "精朗要求保三年",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795879949654-hh9efx",
+      "updatedAt": 1795879949654,
+      "createdAt": 1795879734588
     }
   ],
   "workList": [
@@ -5281,5 +5301,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 23:32:06"
+  "updateTime": "2026/11/28 23:32:39"
 }

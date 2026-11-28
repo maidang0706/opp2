@@ -4731,8 +4731,8 @@
   ],
   "borrowList": [
     {
-      "borrowTimeText": "2026-11-28 22:42:43",
-      "borrowTime": 1795876963000,
+      "borrowTimeText": "2026-11-27 22:42:43",
+      "borrowTime": 1795790563000,
       "type": "售后领料",
       "customer": "襄阳中基",
       "material": "是短发是的",
@@ -4743,7 +4743,7 @@
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795880803727,
+      "updatedAt": 1795881008134,
       "items": [
         {
           "material": "光电传感器_LU674-5NA(5米)_华怡丰",
@@ -5332,5 +5332,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/28 23:47:49"
+  "updateTime": "2026/11/28 23:50:15"
 }

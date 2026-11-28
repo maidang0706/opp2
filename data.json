@@ -4669,6 +4669,35 @@
       "updatedAt": 1795860649048
     }
   ],
+  "borrowList": [
+    {
+      "borrowTimeText": "2026-11-28 22:42:43",
+      "borrowTime": 1795876963000,
+      "type": "售后领料",
+      "customer": "中基",
+      "material": "是短发是的",
+      "code": "打发",
+      "qty": "1",
+      "reason": "1",
+      "address": "1",
+      "done": false,
+      "createdAt": 1795876982053,
+      "id": "mx0isbvq-e3h2mq",
+      "updatedAt": 1795876982054,
+      "items": [
+        {
+          "material": "是短发是的",
+          "code": "打发",
+          "qty": "1"
+        }
+      ],
+      "receiver": "",
+      "needReturn": "否",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": ""
+    }
+  ],
   "visitList": [
     {
       "name": "日月欣",
@@ -5241,5 +5270,5 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe"
   ],
-  "updateTime": "2026/11/28 23:20:42"
+  "updateTime": "2026/11/28 22:53:15"
 }

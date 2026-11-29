@@ -4930,6 +4930,31 @@
       "createdAt": 1795940655233,
       "id": "mx1kp2f5-2xi8z7",
       "updatedAt": 1795940696450
+    },
+    {
+      "borrowTimeText": "2026-11-29 16:25:10",
+      "borrowTime": 1795940710000,
+      "type": "借出",
+      "customer": "中基",
+      "items": [
+        {
+          "material": "电源线",
+          "model": "PC-C-15-04-S4FC-10.0",
+          "code": "",
+          "qty": "2"
+        }
+      ],
+      "reason": "",
+      "receiver": "",
+      "address": "",
+      "needReturn": "否",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1795940731045,
+      "id": "mx1kqox1-l6hg78",
+      "updatedAt": 1795940731045
     }
   ],
   "borrowColWidths": {
@@ -5525,5 +5550,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 16:25:23"
+  "updateTime": "2026/11/29 16:25:38"
 }

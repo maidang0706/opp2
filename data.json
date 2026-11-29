@@ -4095,8 +4095,8 @@
     {
       "text": "中基寄回CDHD-0102AEC2驱动器和欧姆龙光电开关，张项羽寄的驱动器",
       "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4109,7 +4109,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795098868868-veqv2l",
-      "updatedAt": 1795879528178,
+      "updatedAt": 1795954792819,
       "createdAt": 1795098650848
     },
     {
@@ -4195,8 +4195,8 @@
     {
       "text": "中欣借IO端子，查CDHD-0132AEC的库存",
       "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4209,7 +4209,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795599796389-09ymd6",
-      "updatedAt": 1795874626981,
+      "updatedAt": 1795954798410,
       "createdAt": 1795599585695
     },
     {
@@ -5534,5 +5534,5 @@
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy"
   ],
-  "updateTime": "2026/11/29 20:19:50"
+  "updateTime": "2026/11/29 20:20:00"
 }

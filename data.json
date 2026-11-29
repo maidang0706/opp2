@@ -3507,11 +3507,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1792343538885-ayqupu",
-      "updatedAt": 1795962281173,
+      "updatedAt": 1795962301084,
       "createdAt": 1792343336449
     },
     {
@@ -3891,26 +3891,6 @@
       "id": "1794300187492-lvgux1",
       "updatedAt": 1795962168388,
       "createdAt": 1794299982243
-    },
-    {
-      "text": "答复黄银辉",
-      "date": "2026-11-11",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1794358362260-2a212n",
-      "updatedAt": 1794358362260,
-      "createdAt": 1794358152492
     },
     {
       "text": "中航进名录了，锂电终端鹏程无限",
@@ -5532,7 +5512,8 @@
     "1795013923654-huxozs",
     "1792338029978-n7zzw9",
     "1793277413890-deagtk",
-    "1792212590730-6tmtci"
+    "1792212590730-6tmtci",
+    "1794358362260-2a212n"
   ],
-  "updateTime": "2026/11/29 22:24:52"
+  "updateTime": "2026/11/29 22:25:06"
 }

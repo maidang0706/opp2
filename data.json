@@ -4235,8 +4235,8 @@
     {
       "text": "中基孙文欢要的签字PDF",
       "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4249,7 +4249,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795858343939-5aldq6",
-      "updatedAt": 1795858343939,
+      "updatedAt": 1795954808869,
       "createdAt": 1795858128254
     },
     {
@@ -5534,5 +5534,5 @@
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy"
   ],
-  "updateTime": "2026/11/29 20:20:00"
+  "updateTime": "2026/11/29 20:20:11"
 }

@@ -3454,26 +3454,6 @@
       "updatedAt": 1792334776175
     },
     {
-      "text": "中基清陶多的模组是WON导轨，雄韬要求用上银有无问题，多动子问清楚配的光电个数",
-      "date": "2026-11-09",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": true,
-      "done": false,
-      "onlyDone": [],
-      "id": "1792212590730-6tmtci",
-      "createdAt": 1792334771175,
-      "updatedAt": 1794142413198
-    },
-    {
       "text": "整理销售技巧到workbuddy里面",
       "date": "2026-10-18",
       "time": "",
@@ -5551,7 +5531,8 @@
     "1794879237093-8qqiqc",
     "1795013923654-huxozs",
     "1792338029978-n7zzw9",
-    "1793277413890-deagtk"
+    "1793277413890-deagtk",
+    "1792212590730-6tmtci"
   ],
-  "updateTime": "2026/11/29 22:24:19"
+  "updateTime": "2026/11/29 22:24:29"
 }

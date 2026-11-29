@@ -2031,11 +2031,12 @@
         "2026-07-30",
         "2026-08-30",
         "2026-09-30",
-        "2026-10-30"
+        "2026-10-30",
+        "2026-11-30"
       ],
       "id": "1783064493030-1gue7p",
       "createdAt": 1792334866175,
-      "updatedAt": 1793464893206
+      "updatedAt": 1795954688939
     },
     {
       "text": "加玻璃水",
@@ -4376,7 +4377,7 @@
       "time": "",
       "isAllDay": true,
       "isVisit": false,
-      "priority": "low",
+      "priority": "mid",
       "repeat": {
         "type": 0,
         "days": [],
@@ -4387,7 +4388,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795879949654-hh9efx",
-      "updatedAt": 1795879949654,
+      "updatedAt": 1795954695086,
       "createdAt": 1795879734588
     },
     {
@@ -5532,5 +5533,5 @@
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy"
   ],
-  "updateTime": "2026/11/29 20:17:33"
+  "updateTime": "2026/11/29 20:18:24"
 }

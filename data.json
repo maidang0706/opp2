@@ -4580,6 +4580,13 @@
   ],
   "habitList": [
     {
+      "text": "还是要走行业路线，我在线马做的并不好，还是要学习为人处世的本领",
+      "done": false,
+      "createdAt": 1795955317273,
+      "id": "mx1tfbq1-rugx2e",
+      "updatedAt": 1795955317273
+    },
+    {
       "text": "我们三个人都要找新客户，为27年做准备",
       "done": false,
       "createdAt": 1795951786157,
@@ -5556,5 +5563,5 @@
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy"
   ],
-  "updateTime": "2026/11/29 20:28:21"
+  "updateTime": "2026/11/29 20:28:46"
 }

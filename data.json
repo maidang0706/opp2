@@ -4433,6 +4433,26 @@
       "id": "1795959485263-vvlaa1",
       "updatedAt": 1795959496666,
       "createdAt": 1795959265066
+    },
+    {
+      "text": "亿纬补单",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": true,
+      "done": false,
+      "onlyDone": [],
+      "id": "1795960330042-hc4pyi",
+      "updatedAt": 1795960330042,
+      "createdAt": 1795960111757
     }
   ],
   "workList": [
@@ -5579,5 +5599,5 @@
     "1794142436488-diz5bu",
     "1795011886681-v4npn2"
   ],
-  "updateTime": "2026/11/29 21:46:48"
+  "updateTime": "2026/11/29 21:52:16"
 }

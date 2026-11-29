@@ -4583,6 +4583,14 @@
   ],
   "optimizeList": [
     {
+      "text": "优化记账HTML文件",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1795959978599,
+      "id": "mx1w78fb-n37el0",
+      "updatedAt": 1795959978599
+    },
+    {
       "text": "抖音HTML开放",
       "category": "XM方案",
       "done": false,
@@ -5563,5 +5571,5 @@
     "1794142436488-diz5bu",
     "1795011886681-v4npn2"
   ],
-  "updateTime": "2026/11/29 21:46:08"
+  "updateTime": "2026/11/29 21:46:25"
 }

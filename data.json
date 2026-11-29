@@ -4291,26 +4291,6 @@
       "createdAt": 1795875052947
     },
     {
-      "text": "发票",
-      "date": "2026-11-29",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795879040486-m4hien",
-      "updatedAt": 1795879040486,
-      "createdAt": 1795878823903
-    },
-    {
       "text": "约陈小鑫",
       "date": "2026-12-01",
       "time": "",
@@ -5548,7 +5528,8 @@
     "1795441733618-8rz55m",
     "1795773090257-243lbe",
     "1793550828446-jylzm1",
-    "1795773099300-xs617d"
+    "1795773099300-xs617d",
+    "1795879040486-m4hien"
   ],
-  "updateTime": "2026/11/29 16:56:51"
+  "updateTime": "2026/11/29 16:57:04"
 }

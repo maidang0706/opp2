@@ -5145,6 +5145,24 @@
       "createdAt": 1794143822596,
       "id": "mw7uwphg-3c44m3",
       "updatedAt": 1794401339030
+    },
+    {
+      "name": "精智达半导体",
+      "isNew": true,
+      "date": "2026-11-30",
+      "done": false,
+      "createdAt": 1795951492552,
+      "id": "mx1r5cjs-qiuj16",
+      "updatedAt": 1795951492552
+    },
+    {
+      "name": "宏唯",
+      "isNew": false,
+      "date": "2026-11-30",
+      "done": false,
+      "createdAt": 1795951488083,
+      "id": "mx1r593n-76qyvw",
+      "updatedAt": 1795951488083
     }
   ],
   "roColWidths": {
@@ -5484,5 +5502,5 @@
     "mwvg6dey-xu371t",
     "mwvge2lt-3bk9hx"
   ],
-  "updateTime": "2026/11/29 19:24:47"
+  "updateTime": "2026/11/29 19:24:55"
 }

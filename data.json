@@ -4583,6 +4583,14 @@
   ],
   "optimizeList": [
     {
+      "text": "抖音HTML开放",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1795959963319,
+      "id": "mx1w6wmv-tpu1qn",
+      "updatedAt": 1795959963319
+    },
+    {
       "text": "商机怎么和XM信息html文件里面的记录关联",
       "category": "XM商机",
       "done": false,
@@ -5555,5 +5563,5 @@
     "1794142436488-diz5bu",
     "1795011886681-v4npn2"
   ],
-  "updateTime": "2026/11/29 21:43:47"
+  "updateTime": "2026/11/29 21:46:08"
 }

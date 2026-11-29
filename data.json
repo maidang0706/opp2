@@ -4827,14 +4827,14 @@
       "reason": "",
       "receiver": "",
       "address": "",
-      "needReturn": "否",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795940490763,
       "id": "mx1kljij-745o15",
-      "updatedAt": 1795940490763
+      "updatedAt": 1795947268232
     },
     {
       "borrowTimeText": "2026-07-02 16:21:50",
@@ -4852,14 +4852,14 @@
       "reason": "发到印尼现场",
       "receiver": "",
       "address": "",
-      "needReturn": "否",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795940538458,
       "id": "mx1kmkbe-388i99",
-      "updatedAt": 1795940538458
+      "updatedAt": 1795947265599
     },
     {
       "borrowTimeText": "2026-03-10 16:22:55",
@@ -4927,14 +4927,14 @@
       "reason": "",
       "receiver": "",
       "address": "",
-      "needReturn": "否",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795940731045,
       "id": "mx1kqox1-l6hg78",
-      "updatedAt": 1795940750650
+      "updatedAt": 1795947267015
     }
   ],
   "borrowColWidths": {
@@ -5532,5 +5532,5 @@
     "1795879040486-m4hien",
     "1795880396945-4vspjb"
   ],
-  "updateTime": "2026/11/29 18:13:56"
+  "updateTime": "2026/11/29 18:14:28"
 }

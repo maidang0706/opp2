@@ -4583,6 +4583,14 @@
   ],
   "optimizeList": [
     {
+      "text": "开发微信公众号汇总阅读HTML文件",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1795960000944,
+      "id": "mx1w7po0-vv1mzi",
+      "updatedAt": 1795960000944
+    },
+    {
       "text": "优化记账HTML文件",
       "category": "XM方案",
       "done": false,
@@ -5571,5 +5579,5 @@
     "1794142436488-diz5bu",
     "1795011886681-v4npn2"
   ],
-  "updateTime": "2026/11/29 21:46:25"
+  "updateTime": "2026/11/29 21:46:48"
 }

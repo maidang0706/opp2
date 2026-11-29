@@ -5147,51 +5147,6 @@
       "updatedAt": 1794401339030
     },
     {
-      "name": "捷牛",
-      "isNew": false,
-      "date": "2026-11-23",
-      "done": false,
-      "createdAt": 1795570257397,
-      "id": "mwvg65md-0itmx7",
-      "updatedAt": 1795570257397
-    },
-    {
-      "name": "精朗",
-      "isNew": false,
-      "date": "2026-11-23",
-      "done": false,
-      "createdAt": 1795570262884,
-      "id": "mwvg69us-dbv61q",
-      "updatedAt": 1795570262884
-    },
-    {
-      "name": "中基",
-      "isNew": false,
-      "date": "2026-11-23",
-      "done": false,
-      "createdAt": 1795570267498,
-      "id": "mwvg6dey-xu371t",
-      "updatedAt": 1795570267498
-    },
-    {
-      "name": "捷佳伟创",
-      "isNew": false,
-      "date": "2026-11-23",
-      "done": false,
-      "createdAt": 1795570272000,
-      "id": "mwvg6gw0-9kpm9a",
-      "updatedAt": 1795570272001
-    },
-    {
-      "name": "中欣",
-      "isNew": false,
-      "date": "2026-11-23",
-      "done": false,
-      "createdAt": 1795570324116,
-      "id": "mwvg7l3o-bkoh9j",
-      "updatedAt": 1795570324116
-    },
-    {
       "name": "精智达半导体",
       "isNew": true,
       "date": "2026-11-23",
@@ -5530,7 +5485,12 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d",
     "1795879040486-m4hien",
-    "1795880396945-4vspjb"
+    "1795880396945-4vspjb",
+    "mwvg7l3o-bkoh9j",
+    "mwvg6gw0-9kpm9a",
+    "mwvg69us-dbv61q",
+    "mwvg65md-0itmx7",
+    "mwvg6dey-xu371t"
   ],
-  "updateTime": "2026/11/29 19:24:23"
+  "updateTime": "2026/11/29 19:24:37"
 }

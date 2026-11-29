@@ -4830,6 +4830,31 @@
       "createdAt": 1795940446699,
       "id": "mx1kklij-w7lj8l",
       "updatedAt": 1795940446699
+    },
+    {
+      "borrowTimeText": "2026-05-25 16:21:02",
+      "borrowTime": 1779697262000,
+      "type": "售后领料",
+      "customer": "汇艺",
+      "items": [
+        {
+          "material": "读头",
+          "model": "DMLE-D0103T5",
+          "code": "",
+          "qty": "1"
+        }
+      ],
+      "reason": "",
+      "receiver": "",
+      "address": "",
+      "needReturn": "否",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1795940490763,
+      "id": "mx1kljij-745o15",
+      "updatedAt": 1795940490763
     }
   ],
   "borrowColWidths": {
@@ -5425,5 +5450,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 16:21:05"
+  "updateTime": "2026/11/29 16:21:35"
 }

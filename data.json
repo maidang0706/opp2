@@ -4471,13 +4471,6 @@
       "updatedAt": 1790958108291
     },
     {
-      "text": "把驱动器资料存到IMA，用WORKBUDDY调用",
-      "done": false,
-      "createdAt": 1790958073426,
-      "id": "mvdxyp93-e8enh8",
-      "updatedAt": 1790958073426
-    },
-    {
       "text": "MLCC",
       "done": false,
       "createdAt": 1790958057378,
@@ -5562,7 +5555,8 @@
     "mvtp3ygh-2ttcrb",
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy",
-    "mvse7eq4-losovw"
+    "mvse7eq4-losovw",
+    "mvdxyp93-e8enh8"
   ],
-  "updateTime": "2026/11/29 20:29:56"
+  "updateTime": "2026/11/29 20:30:06"
 }

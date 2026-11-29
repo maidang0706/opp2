@@ -4275,8 +4275,8 @@
     {
       "text": "中基杨赞EL210-50-M6x3-L2700-B-ZJ-260233，客户说两边端距不一样",
       "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4289,7 +4289,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795875269557-b0csng",
-      "updatedAt": 1795875269557,
+      "updatedAt": 1795954782792,
       "createdAt": 1795875052947
     },
     {
@@ -5534,5 +5534,5 @@
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy"
   ],
-  "updateTime": "2026/11/29 20:19:08"
+  "updateTime": "2026/11/29 20:19:50"
 }

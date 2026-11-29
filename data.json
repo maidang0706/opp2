@@ -4802,14 +4802,14 @@
       "reason": "",
       "receiver": "",
       "address": "",
-      "needReturn": "否",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795940446699,
       "id": "mx1kklij-w7lj8l",
-      "updatedAt": 1795940502271
+      "updatedAt": 1795947273399
     },
     {
       "borrowTimeText": "2026-05-25 16:21:02",
@@ -4877,14 +4877,14 @@
       "reason": "",
       "receiver": "",
       "address": "",
-      "needReturn": "否",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795940602721,
       "id": "mx1knxwh-rqsi4z",
-      "updatedAt": 1795940703656
+      "updatedAt": 1795947270691
     },
     {
       "borrowTimeText": "2026-03-10 16:23:40",
@@ -4902,14 +4902,14 @@
       "reason": "",
       "receiver": "",
       "address": "",
-      "needReturn": "否",
+      "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795940655233,
       "id": "mx1kp2f5-2xi8z7",
-      "updatedAt": 1795940696450
+      "updatedAt": 1795947269387
     },
     {
       "borrowTimeText": "2026-07-01 16:25:10",
@@ -5532,5 +5532,5 @@
     "1795879040486-m4hien",
     "1795880396945-4vspjb"
   ],
-  "updateTime": "2026/11/29 18:14:28"
+  "updateTime": "2026/11/29 18:14:35"
 }

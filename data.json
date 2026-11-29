@@ -4556,6 +4556,13 @@
   ],
   "habitList": [
     {
+      "text": "我们三个人都要找新客户，为27年做准备",
+      "done": false,
+      "createdAt": 1795951786157,
+      "id": "mx1rbn3h-4erfdk",
+      "updatedAt": 1795951797437
+    },
+    {
       "text": "和小蔡一起开发的新客户，先帮他来约，比如博明视觉和博测达",
       "done": false,
       "createdAt": 1793539959947,
@@ -5525,5 +5532,5 @@
     "mvtoy39v-xe0czu",
     "mvtoxrd1-bdrbpy"
   ],
-  "updateTime": "2026/11/29 19:29:45"
+  "updateTime": "2026/11/29 19:30:00"
 }

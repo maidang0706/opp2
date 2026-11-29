@@ -3567,7 +3567,7 @@
     },
     {
       "text": "物料分拣系统是否用直线电机？应杰科技，威派腾达，广东启源创新",
-      "date": "2026-11-09",
+      "date": "2026-11-30",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -3578,11 +3578,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": true,
+      "isWeekTodo": false,
       "done": false,
       "onlyDone": [],
       "id": "1792983449908-exyq4i",
-      "updatedAt": 1794142419857,
+      "updatedAt": 1795962289074,
       "createdAt": 1792983254576
     },
     {
@@ -5534,5 +5534,5 @@
     "1793277413890-deagtk",
     "1792212590730-6tmtci"
   ],
-  "updateTime": "2026/11/29 22:24:45"
+  "updateTime": "2026/11/29 22:24:52"
 }

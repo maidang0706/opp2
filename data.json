@@ -4583,6 +4583,14 @@
   ],
   "optimizeList": [
     {
+      "text": "商机怎么和XM信息html文件里面的记录关联",
+      "category": "XM商机",
+      "done": false,
+      "createdAt": 1795959825579,
+      "id": "mx1w3ycr-lfev7u",
+      "updatedAt": 1795959825579
+    },
+    {
       "text": "周末的代办事项可否新建一个页面来写",
       "category": "XM代办",
       "done": false,
@@ -5547,5 +5555,5 @@
     "1794142436488-diz5bu",
     "1795011886681-v4npn2"
   ],
-  "updateTime": "2026/11/29 21:38:28"
+  "updateTime": "2026/11/29 21:43:47"
 }

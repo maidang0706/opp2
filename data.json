@@ -4932,8 +4932,8 @@
       "updatedAt": 1795940696450
     },
     {
-      "borrowTimeText": "2026-11-29 16:25:10",
-      "borrowTime": 1795940710000,
+      "borrowTimeText": "2026-07-01 16:25:10",
+      "borrowTime": 1782894310000,
       "type": "借出",
       "customer": "中基",
       "items": [
@@ -4954,7 +4954,7 @@
       "done": false,
       "createdAt": 1795940731045,
       "id": "mx1kqox1-l6hg78",
-      "updatedAt": 1795940731045
+      "updatedAt": 1795940750650
     }
   ],
   "borrowColWidths": {
@@ -5550,5 +5550,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 16:25:38"
+  "updateTime": "2026/11/29 16:25:58"
 }

@@ -5145,15 +5145,6 @@
       "createdAt": 1794143822596,
       "id": "mw7uwphg-3c44m3",
       "updatedAt": 1794401339030
-    },
-    {
-      "name": "精智达半导体",
-      "isNew": true,
-      "date": "2026-11-23",
-      "done": false,
-      "createdAt": 1795570626737,
-      "id": "mwvge2lt-3bk9hx",
-      "updatedAt": 1795570626737
     }
   ],
   "roColWidths": {
@@ -5490,7 +5481,8 @@
     "mwvg6gw0-9kpm9a",
     "mwvg69us-dbv61q",
     "mwvg65md-0itmx7",
-    "mwvg6dey-xu371t"
+    "mwvg6dey-xu371t",
+    "mwvge2lt-3bk9hx"
   ],
-  "updateTime": "2026/11/29 19:24:37"
+  "updateTime": "2026/11/29 19:24:47"
 }

@@ -4723,11 +4723,11 @@
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795945603070,
+      "updatedAt": 1795951596356,
       "items": [
         {
-          "material": "光电传感器_LU674-5NA(5米)_华怡丰",
-          "model": "",
+          "material": "",
+          "model": "光电传感器_LU674-5NA(5米)_华怡丰",
           "code": "",
           "qty": "8"
         }
@@ -4745,7 +4745,8 @@
       "customer": "襄阳中基",
       "items": [
         {
-          "material": "光电传感器_LU674-5NA(5米)_华怡丰",
+          "material": "",
+          "model": "光电传感器_LU674-5NA(5米)_华怡丰",
           "code": "",
           "qty": "5"
         }
@@ -4760,7 +4761,7 @@
       "done": false,
       "createdAt": 1795881113457,
       "id": "mx0l8voy-iq1nel",
-      "updatedAt": 1795881113458
+      "updatedAt": 1795951603059
     },
     {
       "borrowTimeText": "2026-11-17 23:52:21",
@@ -4769,7 +4770,8 @@
       "customer": "襄阳中基",
       "items": [
         {
-          "material": "CDHD-0102AEC2",
+          "material": "",
+          "model": "CDHD-0102AEC2",
           "code": "",
           "qty": "1"
         }
@@ -4784,7 +4786,7 @@
       "done": false,
       "createdAt": 1795881176039,
       "id": "mx0la7zb-d4umk5",
-      "updatedAt": 1795881207706
+      "updatedAt": 1795951609519
     },
     {
       "borrowTimeText": "2025-09-17 16:12:52",
@@ -5547,5 +5549,5 @@
     "mwvg6dey-xu371t",
     "mwvge2lt-3bk9hx"
   ],
-  "updateTime": "2026/11/29 19:25:39"
+  "updateTime": "2026/11/29 19:26:52"
 }

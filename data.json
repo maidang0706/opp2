@@ -4013,26 +4013,6 @@
       "createdAt": 1794749489859
     },
     {
-      "text": "体检预约",
-      "date": "2026-11-21",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1794879237093-8qqiqc",
-      "updatedAt": 1794922628529,
-      "createdAt": 1794879019304
-    },
-    {
       "text": "镜头组装机大理石+配件方案来推",
       "date": "2026-11-22",
       "time": "",
@@ -4409,9 +4389,11 @@
       },
       "isWeekTodo": false,
       "done": false,
-      "onlyDone": [],
+      "onlyDone": [
+        "2026-11-16"
+      ],
       "id": "1795954902874-4arf9p",
-      "updatedAt": 1795954914824,
+      "updatedAt": 1795962179742,
       "createdAt": 1795954682755
     },
     {
@@ -5617,7 +5599,8 @@
     "mvse7eq4-losovw",
     "mvdxyp93-e8enh8",
     "1794142436488-diz5bu",
-    "1795011886681-v4npn2"
+    "1795011886681-v4npn2",
+    "1794879237093-8qqiqc"
   ],
-  "updateTime": "2026/11/29 22:22:51"
+  "updateTime": "2026/11/29 22:23:00"
 }

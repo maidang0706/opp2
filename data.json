@@ -4855,6 +4855,31 @@
       "createdAt": 1795940490763,
       "id": "mx1kljij-745o15",
       "updatedAt": 1795940490763
+    },
+    {
+      "borrowTimeText": "2026-07-02 16:21:50",
+      "borrowTime": 1782980510000,
+      "type": "售后领料",
+      "customer": "卓誉",
+      "items": [
+        {
+          "material": "读头",
+          "model": "DMLE-D0103T5",
+          "code": "",
+          "qty": "1"
+        }
+      ],
+      "reason": "发到印尼现场",
+      "receiver": "",
+      "address": "",
+      "needReturn": "否",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1795940538458,
+      "id": "mx1kmkbe-388i99",
+      "updatedAt": 1795940538458
     }
   ],
   "borrowColWidths": {
@@ -5450,5 +5475,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 16:21:47"
+  "updateTime": "2026/11/29 16:22:21"
 }

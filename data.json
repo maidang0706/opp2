@@ -4816,7 +4816,7 @@
           "material": "读头",
           "model": "DMLE-D0103T5",
           "code": "",
-          "qty": ""
+          "qty": "1"
         }
       ],
       "reason": "",
@@ -4829,7 +4829,7 @@
       "done": false,
       "createdAt": 1795940446699,
       "id": "mx1kklij-w7lj8l",
-      "updatedAt": 1795940446699
+      "updatedAt": 1795940502271
     },
     {
       "borrowTimeText": "2026-05-25 16:21:02",
@@ -5450,5 +5450,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 16:21:35"
+  "updateTime": "2026/11/29 16:21:47"
 }

@@ -4723,12 +4723,12 @@
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795943753929,
+      "updatedAt": 1795944116868,
       "items": [
         {
           "material": "光电传感器_LU674-5NA(5米)_华怡丰",
           "model": "",
-          "code": "123123",
+          "code": "",
           "qty": "8"
         }
       ],
@@ -5532,5 +5532,5 @@
     "1795879040486-m4hien",
     "1795880396945-4vspjb"
   ],
-  "updateTime": "2026/11/29 17:20:46"
+  "updateTime": "2026/11/29 17:21:58"
 }

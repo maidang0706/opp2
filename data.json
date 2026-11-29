@@ -4884,7 +4884,7 @@
     {
       "borrowTimeText": "2026-03-10 16:22:55",
       "borrowTime": 1773130975000,
-      "type": "售后领料",
+      "type": "借出",
       "customer": "捷牛",
       "items": [
         {
@@ -4904,12 +4904,12 @@
       "done": false,
       "createdAt": 1795940602721,
       "id": "mx1knxwh-rqsi4z",
-      "updatedAt": 1795940602721
+      "updatedAt": 1795940703656
     },
     {
       "borrowTimeText": "2026-03-10 16:23:40",
       "borrowTime": 1773131020000,
-      "type": "售后领料",
+      "type": "借出",
       "customer": "捷牛",
       "items": [
         {
@@ -4929,7 +4929,7 @@
       "done": false,
       "createdAt": 1795940655233,
       "id": "mx1kp2f5-2xi8z7",
-      "updatedAt": 1795940655233
+      "updatedAt": 1795940696450
     }
   ],
   "borrowColWidths": {
@@ -5525,5 +5525,5 @@
     "1793550828446-jylzm1",
     "1795773099300-xs617d"
   ],
-  "updateTime": "2026/11/29 16:24:20"
+  "updateTime": "2026/11/29 16:25:14"
 }

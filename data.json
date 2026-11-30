@@ -4437,6 +4437,26 @@
       "id": "1796007990288-jhqb3l",
       "updatedAt": 1796007990288,
       "createdAt": 1796007772121
+    },
+    {
+      "text": "沟通预测的问题",
+      "date": "2026-12-04",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796008006928-731ngp",
+      "updatedAt": 1796008006928,
+      "createdAt": 1796007788408
     }
   ],
   "workList": [
@@ -5616,5 +5636,5 @@
     "1795858343939-5aldq6",
     "1795880216430-jd31rw"
   ],
-  "updateTime": "2026/11/30 11:06:36"
+  "updateTime": "2026/11/30 11:06:53"
 }

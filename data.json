@@ -4073,26 +4073,6 @@
       "createdAt": 1795858116697
     },
     {
-      "text": "中基孙文欢要的签字PDF",
-      "date": "2026-11-30",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795858343939-5aldq6",
-      "updatedAt": 1795954808869,
-      "createdAt": 1795858128254
-    },
-    {
       "text": "誉昊李子言确认配置和给PDF",
       "date": "2026-11-30",
       "time": "09:00",
@@ -5494,7 +5474,8 @@
     "1793277413890-deagtk",
     "1792212590730-6tmtci",
     "1794358362260-2a212n",
-    "1795960382348-tic03k"
+    "1795960382348-tic03k",
+    "1795858343939-5aldq6"
   ],
-  "updateTime": "2026/11/30 08:37:00"
+  "updateTime": "2026/11/30 08:59:37"
 }

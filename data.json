@@ -4397,6 +4397,26 @@
       "id": "1796045888461-qk5kjp",
       "updatedAt": 1796045888461,
       "createdAt": 1796045675083
+    },
+    {
+      "text": "中基的D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修，跟采购说",
+      "date": "2026-12-01",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796046239106-4ukets",
+      "updatedAt": 1796046239106,
+      "createdAt": 1796046024424
     }
   ],
   "workList": [
@@ -5582,5 +5602,5 @@
     "1796007990288-jhqb3l",
     "1795875164556-nlr15h"
   ],
-  "updateTime": "2026/11/30 21:38:30"
+  "updateTime": "2026/11/30 21:44:07"
 }

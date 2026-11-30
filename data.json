@@ -4351,11 +4351,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1796004565125-zm3i2f",
-      "updatedAt": 1796004565125,
+      "updatedAt": 1796009374007,
       "createdAt": 1796004347647
     },
     {
@@ -5617,5 +5617,5 @@
     "1795880216430-jd31rw",
     "1795875269557-b0csng"
   ],
-  "updateTime": "2026/11/30 11:29:27"
+  "updateTime": "2026/11/30 11:29:38"
 }

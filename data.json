@@ -4786,11 +4786,11 @@
       "needReturn": "是",
       "returnDate": "",
       "isReturned": "否",
-      "returnDetail": "",
+      "returnDetail": "说是还了3个，待文秀确认，另外2个和那8个一起归还",
       "done": false,
       "createdAt": 1795881113457,
       "id": "mx0l8voy-iq1nel",
-      "updatedAt": 1795951603059
+      "updatedAt": 1796047254584
     },
     {
       "borrowTimeText": "2026-11-17 23:52:21",
@@ -5611,5 +5611,5 @@
     "1795875164556-nlr15h",
     "1796004939173-39j7to"
   ],
-  "updateTime": "2026/11/30 22:00:35"
+  "updateTime": "2026/11/30 22:01:03"
 }

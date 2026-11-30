@@ -4331,11 +4331,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1796003760684-z4lpse",
-      "updatedAt": 1796003760684,
+      "updatedAt": 1796009281321,
       "createdAt": 1796003543407
     },
     {
@@ -5636,5 +5636,5 @@
     "1795858343939-5aldq6",
     "1795880216430-jd31rw"
   ],
-  "updateTime": "2026/11/30 11:07:52"
+  "updateTime": "2026/11/30 11:28:03"
 }

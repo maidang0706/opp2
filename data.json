@@ -4594,6 +4594,14 @@
   ],
   "optimizeList": [
     {
+      "text": "线马的客户能否做成html文件的形式来记录",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1796046980143,
+      "id": "mx3bzz8v-qt5l6e",
+      "updatedAt": 1796046980143
+    },
+    {
       "text": "呆滞库存做到哪个HTML文件里面",
       "category": "XM方案",
       "done": false,
@@ -5622,5 +5630,5 @@
     "1796007990288-jhqb3l",
     "1795875164556-nlr15h"
   ],
-  "updateTime": "2026/11/30 21:55:28"
+  "updateTime": "2026/11/30 21:56:30"
 }

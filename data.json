@@ -4377,6 +4377,26 @@
       "id": "1796003919817-ymqno6",
       "updatedAt": 1796003919818,
       "createdAt": 1796003701633
+    },
+    {
+      "text": "华大制造的基因测序设备用直线电机",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796004565125-zm3i2f",
+      "updatedAt": 1796004565125,
+      "createdAt": 1796004347647
     }
   ],
   "workList": [
@@ -5546,5 +5566,5 @@
     "1795960382348-tic03k",
     "1795858343939-5aldq6"
   ],
-  "updateTime": "2026/11/30 09:58:42"
+  "updateTime": "2026/11/30 10:09:29"
 }

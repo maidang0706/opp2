@@ -4417,6 +4417,26 @@
       "id": "1796004939173-39j7to",
       "updatedAt": 1796004939173,
       "createdAt": 1796004719533
+    },
+    {
+      "text": "三轴平台，胜和鑫3.6W，德瑞的4W多",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796005094258-psw7nx",
+      "updatedAt": 1796005094258,
+      "createdAt": 1796004873872
     }
   ],
   "workList": [
@@ -5586,5 +5606,5 @@
     "1795960382348-tic03k",
     "1795858343939-5aldq6"
   ],
-  "updateTime": "2026/11/30 10:15:42"
+  "updateTime": "2026/11/30 10:18:17"
 }

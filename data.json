@@ -4494,6 +4494,14 @@
   ],
   "optimizeList": [
     {
+      "text": "呆滞库存做到哪个HTML文件里面",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1796001527338,
+      "id": "mx2kxrmy-fl6wub",
+      "updatedAt": 1796001527338
+    },
+    {
       "text": "开发微信公众号汇总阅读HTML文件",
       "category": "XM方案",
       "done": false,
@@ -5498,5 +5506,5 @@
     "1795960382348-tic03k",
     "1795858343939-5aldq6"
   ],
-  "updateTime": "2026/11/30 09:13:51"
+  "updateTime": "2026/11/30 09:18:50"
 }

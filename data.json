@@ -4299,7 +4299,7 @@
       "createdAt": 1796000883608
     },
     {
-      "text": "世椿自己做直线电机，立创达约老大",
+      "text": "世椿自己做直线电机，立创达约老大鹰诺用量？",
       "date": "2026-11-30",
       "time": "",
       "isAllDay": true,
@@ -4315,28 +4315,8 @@
       "done": false,
       "onlyDone": [],
       "id": "1796003760684-z4lpse",
-      "updatedAt": 1796009281321,
+      "updatedAt": 1796009892928,
       "createdAt": 1796003543407
-    },
-    {
-      "text": "鹰诺用量？",
-      "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": true,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796003919817-ymqno6",
-      "updatedAt": 1796009457545,
-      "createdAt": 1796003701633
     },
     {
       "text": "华大制造的基因测序设备用直线电机",
@@ -5615,7 +5595,8 @@
     "1795960382348-tic03k",
     "1795858343939-5aldq6",
     "1795880216430-jd31rw",
-    "1795875269557-b0csng"
+    "1795875269557-b0csng",
+    "1796003919817-ymqno6"
   ],
-  "updateTime": "2026/11/30 11:31:08"
+  "updateTime": "2026/11/30 11:38:17"
 }

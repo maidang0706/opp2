@@ -3974,7 +3974,7 @@
     },
     {
       "text": "问宏唯情况",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -3989,7 +3989,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795443139029-zozpye",
-      "updatedAt": 1796045902279,
+      "updatedAt": 1796132071529,
       "createdAt": 1795442934850
     },
     {
@@ -4437,6 +4437,26 @@
       "id": "1796131491952-6h33fx",
       "updatedAt": 1796131491952,
       "createdAt": 1796131274211
+    },
+    {
+      "text": "深动力价格",
+      "date": "2026-12-02",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796132054443-3v217x",
+      "updatedAt": 1796132054443,
+      "createdAt": 1796131849577
     }
   ],
   "workList": [
@@ -5696,5 +5716,5 @@
     "1796045888461-qk5kjp",
     "1795879914463-tulrns"
   ],
-  "updateTime": "2026/12/1 21:24:58"
+  "updateTime": "2026/12/1 21:34:34"
 }

@@ -4133,26 +4133,6 @@
       "createdAt": 1795879251841
     },
     {
-      "text": "精朗驱动器维修收费问题",
-      "date": "2026-12-01",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1795879914463-tulrns",
-      "updatedAt": 1796108217350,
-      "createdAt": 1795879702531
-    },
-    {
       "text": "精朗要求保三年",
       "date": "2026-12-01",
       "time": "",
@@ -4359,26 +4339,6 @@
       "createdAt": 1796045340087
     },
     {
-      "text": "誉昊给合同",
-      "date": "2026-12-01",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796045888461-qk5kjp",
-      "updatedAt": 1796045888461,
-      "createdAt": 1796045675083
-    },
-    {
       "text": "中基的D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修，跟采购说",
       "date": "2026-12-01",
       "time": "",
@@ -4437,6 +4397,26 @@
       "id": "1796108189951-x81qv2",
       "updatedAt": 1796108189951,
       "createdAt": 1796107969352
+    },
+    {
+      "text": "捷牛DDR选型",
+      "date": "2026-12-02",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796131442791-zh0g2z",
+      "updatedAt": 1796131442791,
+      "createdAt": 1796131231802
     }
   ],
   "workList": [
@@ -5692,7 +5672,9 @@
     "1796004565125-zm3i2f",
     "1796007990288-jhqb3l",
     "1795875164556-nlr15h",
-    "1796004939173-39j7to"
+    "1796004939173-39j7to",
+    "1796045888461-qk5kjp",
+    "1795879914463-tulrns"
   ],
-  "updateTime": "2026/12/1 21:22:15"
+  "updateTime": "2026/12/1 21:24:14"
 }

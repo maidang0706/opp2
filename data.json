@@ -4299,48 +4299,8 @@
       "createdAt": 1796007788408
     },
     {
-      "text": "曾龙神要的PDF",
-      "date": "2026-12-01",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1796045500966-vylxbl",
-      "updatedAt": 1796108239846,
-      "createdAt": 1796045295479
-    },
-    {
-      "text": "问张崇",
-      "date": "2026-12-01",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1796045550087-ttwxkl",
-      "updatedAt": 1796108230586,
-      "createdAt": 1796045340087
-    },
-    {
       "text": "中基的D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修，跟采购说",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4355,7 +4315,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796046239106-4ukets",
-      "updatedAt": 1796046239106,
+      "updatedAt": 1796132144771,
       "createdAt": 1796046024424
     },
     {
@@ -5302,10 +5262,10 @@
       "name": "精朗",
       "isNew": false,
       "date": "2026-11-30",
-      "done": false,
+      "done": true,
       "createdAt": 1795951498473,
       "id": "mx1r5h49-f82tpw",
-      "updatedAt": 1795951498473
+      "updatedAt": 1796132166257
     },
     {
       "name": "中基",
@@ -5320,10 +5280,10 @@
       "name": "誉昊",
       "isNew": false,
       "date": "2026-11-30",
-      "done": false,
+      "done": true,
       "createdAt": 1795951521452,
       "id": "mx1r5yuk-awa4zm",
-      "updatedAt": 1795951521452
+      "updatedAt": 1796132163411
     },
     {
       "name": "博测达",
@@ -5714,7 +5674,9 @@
     "1795875164556-nlr15h",
     "1796004939173-39j7to",
     "1796045888461-qk5kjp",
-    "1795879914463-tulrns"
+    "1795879914463-tulrns",
+    "1796045500966-vylxbl",
+    "1796045550087-ttwxkl"
   ],
-  "updateTime": "2026/12/1 21:35:38"
+  "updateTime": "2026/12/1 21:36:10"
 }

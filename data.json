@@ -4053,26 +4053,6 @@
       "createdAt": 1795599585695
     },
     {
-      "text": "中基程工加动子的价格，EL170-50-M3x2-L7080-B-ZJ-260050-PJ，含滑动座，电机，驱动器，3个光电，线缆都要",
-      "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795858331258-lqfbyl",
-      "updatedAt": 1796006186171,
-      "createdAt": 1795858116697
-    },
-    {
       "text": "约陈小鑫",
       "date": "2026-12-01",
       "time": "",
@@ -4237,26 +4217,6 @@
       "id": "1795960330042-hc4pyi",
       "updatedAt": 1795960330042,
       "createdAt": 1795960111757
-    },
-    {
-      "text": "盛鑫",
-      "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796001098604-zrpis0",
-      "updatedAt": 1796045576505,
-      "createdAt": 1796000883608
     },
     {
       "text": "世椿自己做直线电机，立创达约老大鹰诺用量？三轴平台，胜和鑫3.6W，德瑞的4W多，华大制造的基因测序设备用直线电机",
@@ -5311,6 +5271,15 @@
       "createdAt": 1796006339509,
       "id": "mx2nswqd-xvtux7",
       "updatedAt": 1796006339509
+    },
+    {
+      "name": "盛鑫",
+      "isNew": false,
+      "date": "2026-11-30",
+      "done": false,
+      "createdAt": 1796132174357,
+      "id": "mx4qpzit-6lsleu",
+      "updatedAt": 1796132174357
     }
   ],
   "roColWidths": {
@@ -5676,7 +5645,9 @@
     "1796045888461-qk5kjp",
     "1795879914463-tulrns",
     "1796045500966-vylxbl",
-    "1796045550087-ttwxkl"
+    "1796045550087-ttwxkl",
+    "1796001098604-zrpis0",
+    "1795858331258-lqfbyl"
   ],
-  "updateTime": "2026/12/1 21:36:10"
+  "updateTime": "2026/12/1 21:36:33"
 }

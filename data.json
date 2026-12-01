@@ -4146,10 +4146,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1795879914463-tulrns",
-      "updatedAt": 1796045813681,
+      "updatedAt": 1796108217350,
       "createdAt": 1795879702531
     },
     {
@@ -5694,5 +5694,5 @@
     "1795875164556-nlr15h",
     "1796004939173-39j7to"
   ],
-  "updateTime": "2026/12/1 14:56:33"
+  "updateTime": "2026/12/1 14:57:01"
 }

@@ -4417,6 +4417,26 @@
       "id": "1796046271213-ng7w9h",
       "updatedAt": 1796046271213,
       "createdAt": 1796046056197
+    },
+    {
+      "text": "了解公司客户，让我们组去找同类型的客户",
+      "date": "2026-11-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796108189951-x81qv2",
+      "updatedAt": 1796108189951,
+      "createdAt": 1796107969352
     }
   ],
   "workList": [
@@ -5674,5 +5694,5 @@
     "1795875164556-nlr15h",
     "1796004939173-39j7to"
   ],
-  "updateTime": "2026/12/1 14:55:57"
+  "updateTime": "2026/12/1 14:56:33"
 }

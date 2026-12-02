@@ -3978,7 +3978,7 @@
       "time": "",
       "isAllDay": true,
       "isVisit": false,
-      "priority": "mid",
+      "priority": "high",
       "repeat": {
         "type": 0,
         "days": [],
@@ -3989,7 +3989,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795443139029-zozpye",
-      "updatedAt": 1796218635760,
+      "updatedAt": 1796218980085,
       "createdAt": 1795442934850
     },
     {
@@ -4118,7 +4118,7 @@
       "time": "",
       "isAllDay": true,
       "isVisit": false,
-      "priority": "mid",
+      "priority": "high",
       "repeat": {
         "type": 0,
         "days": [],
@@ -4129,7 +4129,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795879949654-hh9efx",
-      "updatedAt": 1796218640518,
+      "updatedAt": 1796218982843,
       "createdAt": 1795879734588
     },
     {
@@ -5688,5 +5688,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/2 21:42:51"
+  "updateTime": "2026/12/2 21:43:07"
 }

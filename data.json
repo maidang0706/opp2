@@ -4377,6 +4377,26 @@
       "id": "1796218923478-dwh7od",
       "updatedAt": 1796218923478,
       "createdAt": 1796218703038
+    },
+    {
+      "text": "中基程工要配15米线缆",
+      "date": "2026-12-03",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796218963913-fgi4xp",
+      "updatedAt": 1796218963913,
+      "createdAt": 1796218749648
     }
   ],
   "workList": [
@@ -5668,5 +5688,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/2 21:42:13"
+  "updateTime": "2026/12/2 21:42:51"
 }

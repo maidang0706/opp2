@@ -4397,6 +4397,26 @@
       "id": "1796218963913-fgi4xp",
       "updatedAt": 1796218963913,
       "createdAt": 1796218749648
+    },
+    {
+      "text": "方剑勇报价",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796219006339-kc0a4d",
+      "updatedAt": 1796219006339,
+      "createdAt": 1796218791006
     }
   ],
   "workList": [
@@ -5688,5 +5708,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/2 21:43:17"
+  "updateTime": "2026/12/2 21:43:34"
 }

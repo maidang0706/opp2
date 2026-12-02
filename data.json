@@ -4260,7 +4260,7 @@
     },
     {
       "text": "中基的D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修，跟采购说",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4275,7 +4275,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796046239106-4ukets",
-      "updatedAt": 1796132144771,
+      "updatedAt": 1796218647517,
       "createdAt": 1796046024424
     },
     {
@@ -4332,31 +4332,11 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796131442791-zh0g2z",
-      "updatedAt": 1796131442791,
-      "createdAt": 1796131231802
-    },
-    {
-      "text": "曾龙神要签字文档",
-      "date": "2026-12-02",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
       "done": true,
       "onlyDone": [],
-      "id": "1796131491952-6h33fx",
-      "updatedAt": 1796175318088,
-      "createdAt": 1796131274211
+      "id": "1796131442791-zh0g2z",
+      "updatedAt": 1796218650075,
+      "createdAt": 1796131231802
     },
     {
       "text": "深动力价格",
@@ -5683,7 +5663,8 @@
     "1796045500966-vylxbl",
     "1796045550087-ttwxkl",
     "1796001098604-zrpis0",
-    "1795858331258-lqfbyl"
+    "1795858331258-lqfbyl",
+    "1796131491952-6h33fx"
   ],
-  "updateTime": "2026/12/2 21:37:24"
+  "updateTime": "2026/12/2 21:37:34"
 }

@@ -4337,6 +4337,46 @@
       "id": "1796114603643-uq8c59",
       "updatedAt": 1796114603643,
       "createdAt": 1796174949805
+    },
+    {
+      "text": "捷佳伟创线缆报价",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796218916378-exloqd",
+      "updatedAt": 1796218916378,
+      "createdAt": 1796218704038
+    },
+    {
+      "text": "中基报价",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796218923478-dwh7od",
+      "updatedAt": 1796218923478,
+      "createdAt": 1796218703038
     }
   ],
   "workList": [
@@ -5628,5 +5668,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/2 21:37:58"
+  "updateTime": "2026/12/2 21:42:04"
 }

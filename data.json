@@ -4319,46 +4319,6 @@
       "createdAt": 1796107969352
     },
     {
-      "text": "捷牛DDR选型",
-      "date": "2026-12-02",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1796131442791-zh0g2z",
-      "updatedAt": 1796218650075,
-      "createdAt": 1796131231802
-    },
-    {
-      "text": "深动力价格",
-      "date": "2026-12-02",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796132054443-3v217x",
-      "updatedAt": 1796132054443,
-      "createdAt": 1796131849577
-    },
-    {
       "text": "恒格微",
       "date": "2026-12-01",
       "time": "",
@@ -5664,7 +5624,9 @@
     "1796045550087-ttwxkl",
     "1796001098604-zrpis0",
     "1795858331258-lqfbyl",
-    "1796131491952-6h33fx"
+    "1796131491952-6h33fx",
+    "1796132054443-3v217x",
+    "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/2 21:37:34"
+  "updateTime": "2026/12/2 21:37:47"
 }

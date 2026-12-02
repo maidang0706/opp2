@@ -4617,6 +4617,14 @@
   ],
   "optimizeList": [
     {
+      "text": "在电气配置的时候，一个型号有多个记录，在填写的时候老是会跳转到一个记录，改一下",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1796182070117,
+      "id": "mx5kffc5-6qozvc",
+      "updatedAt": 1796182070117
+    },
+    {
       "text": "线马的客户能否做成html文件的形式来记录",
       "category": "XM方案",
       "done": false,
@@ -5669,5 +5677,5 @@
     "1796001098604-zrpis0",
     "1795858331258-lqfbyl"
   ],
-  "updateTime": "2026/12/2 11:27:04"
+  "updateTime": "2026/12/2 11:28:00"
 }

@@ -3974,7 +3974,7 @@
     },
     {
       "text": "问宏唯情况",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -3989,7 +3989,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795443139029-zozpye",
-      "updatedAt": 1796218980085,
+      "updatedAt": 1796304958332,
       "createdAt": 1795442934850
     },
     {
@@ -4114,7 +4114,7 @@
     },
     {
       "text": "精朗要求保三年，楚能二期项目情况",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4129,7 +4129,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795879949654-hh9efx",
-      "updatedAt": 1796218982843,
+      "updatedAt": 1796304962403,
       "createdAt": 1795879734588
     },
     {
@@ -4497,6 +4497,26 @@
       "id": "1796304919629-mf9an5",
       "updatedAt": 1796304919629,
       "createdAt": 1796304705121
+    },
+    {
+      "text": "精朗框架协议",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796304952448-tmlhmq",
+      "updatedAt": 1796304952449,
+      "createdAt": 1796304735841
     }
   ],
   "workList": [
@@ -5813,5 +5833,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/3 21:35:32"
+  "updateTime": "2026/12/3 21:36:03"
 }

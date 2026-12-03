@@ -4260,7 +4260,7 @@
     },
     {
       "text": "中基的D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修，跟采购说",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4275,7 +4275,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796046239106-4ukets",
-      "updatedAt": 1796218647517,
+      "updatedAt": 1796306283075,
       "createdAt": 1796046024424
     },
     {
@@ -4437,26 +4437,6 @@
       "id": "1796219025410-apv0d2",
       "updatedAt": 1796279984267,
       "createdAt": 1796218809294
-    },
-    {
-      "text": "赵小羽的售后处理",
-      "date": "2026-12-03",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796219552471-kwggjl",
-      "updatedAt": 1796219552472,
-      "createdAt": 1796219334494
     },
     {
       "text": "中基李辉选型",
@@ -5891,7 +5871,8 @@
     "1795858331258-lqfbyl",
     "1796131491952-6h33fx",
     "1796132054443-3v217x",
-    "1796131442791-zh0g2z"
+    "1796131442791-zh0g2z",
+    "1796219552471-kwggjl"
   ],
-  "updateTime": "2026/12/3 21:57:58"
+  "updateTime": "2026/12/3 21:58:14"
 }

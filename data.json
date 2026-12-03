@@ -4557,6 +4557,26 @@
       "id": "1796305255393-pn6mve",
       "updatedAt": 1796305255393,
       "createdAt": 1796305029586
+    },
+    {
+      "text": "答复小熊公司分配客户情况",
+      "date": "2026-12-04",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796306231213-7ury3h",
+      "updatedAt": 1796306231214,
+      "createdAt": 1796306008772
     }
   ],
   "workList": [
@@ -5873,5 +5893,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/3 21:40:59"
+  "updateTime": "2026/12/3 21:57:19"
 }

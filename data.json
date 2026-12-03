@@ -5085,6 +5085,31 @@
       "createdAt": 1795940731045,
       "id": "mx1kqox1-l6hg78",
       "updatedAt": 1795947267015
+    },
+    {
+      "borrowTimeText": "2026-12-03 16:18:16",
+      "borrowTime": 1796285896000,
+      "type": "售后领料",
+      "customer": "叁迪",
+      "items": [
+        {
+          "material": "Mini UsB数据线",
+          "model": "",
+          "code": "121300700296",
+          "qty": ""
+        }
+      ],
+      "reason": "叁迪现场有一台DL200的驱动器一直连接不上，技术和研发确认要用专门的调试线，特申请给客户赠送一条调试线，请领导审批！",
+      "receiver": "",
+      "address": "",
+      "needReturn": "否",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1796285986805,
+      "id": "mx7aapyt-bnfmve",
+      "updatedAt": 1796285986805
     }
   ],
   "borrowColWidths": {
@@ -5748,5 +5773,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/3 16:18:19"
+  "updateTime": "2026/12/3 16:20:13"
 }

@@ -4673,6 +4673,14 @@
   ],
   "optimizeList": [
     {
+      "text": "每个页面的列宽每于保存到GITHUB上面",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1796317228052,
+      "id": "mx7swbv8-fj4q80",
+      "updatedAt": 1796317228052
+    },
+    {
       "text": "电气配置里面复制其他内容的时候输入的东西没有了，另外电气配置在输入的时候提示可输入的内容",
       "category": "XM方案",
       "done": false,
@@ -5773,5 +5781,5 @@
     "1796219006339-kc0a4d",
     "1796219025410-apv0d2"
   ],
-  "updateTime": "2026/12/4 00:59:59"
+  "updateTime": "2026/12/4 01:00:37"
 }

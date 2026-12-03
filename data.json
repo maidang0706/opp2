@@ -4477,6 +4477,26 @@
       "id": "1796303579172-ipu5tk",
       "updatedAt": 1796303579172,
       "createdAt": 1796303356082
+    },
+    {
+      "text": "中基赵士博图纸",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796304919629-mf9an5",
+      "updatedAt": 1796304919629,
+      "createdAt": 1796304705121
     }
   ],
   "workList": [
@@ -5793,5 +5813,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/3 21:13:02"
+  "updateTime": "2026/12/3 21:35:32"
 }

@@ -4457,6 +4457,26 @@
       "id": "1796219552471-kwggjl",
       "updatedAt": 1796219552472,
       "createdAt": 1796219334494
+    },
+    {
+      "text": "中基李辉选型",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796303579172-ipu5tk",
+      "updatedAt": 1796303579172,
+      "createdAt": 1796303356082
     }
   ],
   "workList": [
@@ -5773,5 +5793,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/3 21:12:01"
+  "updateTime": "2026/12/3 21:13:02"
 }

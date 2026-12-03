@@ -4537,6 +4537,26 @@
       "id": "1796304989935-a2f5ro",
       "updatedAt": 1796304989935,
       "createdAt": 1796304771612
+    },
+    {
+      "text": "中基派能问题反馈",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796305255393-pn6mve",
+      "updatedAt": 1796305255393,
+      "createdAt": 1796305029586
     }
   ],
   "workList": [
@@ -5853,5 +5873,5 @@
     "1796132054443-3v217x",
     "1796131442791-zh0g2z"
   ],
-  "updateTime": "2026/12/3 21:36:40"
+  "updateTime": "2026/12/3 21:40:59"
 }

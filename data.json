@@ -4883,11 +4883,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1796560190117-ckvaix",
-      "updatedAt": 1796560190117,
+      "updatedAt": 1796568484956,
       "createdAt": 1796559935368
     }
   ],
@@ -6358,5 +6358,5 @@
     "1796046239106-4ukets",
     "1796046271213-ng7w9h"
   ],
-  "updateTime": "2026/12/6 22:48:03"
+  "updateTime": "2026/12/6 22:48:13"
 }

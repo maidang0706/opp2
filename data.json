@@ -3931,26 +3931,6 @@
       "createdAt": 1794749489859
     },
     {
-      "text": "问宏唯情况",
-      "date": "2026-12-04",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795443139029-zozpye",
-      "updatedAt": 1796304958332,
-      "createdAt": 1795442934850
-    },
-    {
       "text": "我的组织架构现在是存在哪里",
       "date": "2026-11-28",
       "time": "",
@@ -4032,7 +4012,7 @@
     },
     {
       "text": "精朗要求保三年，楚能二期项目情况",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4047,7 +4027,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795879949654-hh9efx",
-      "updatedAt": 1796304962403,
+      "updatedAt": 1796568236602,
       "createdAt": 1795879734588
     },
     {
@@ -6515,7 +6495,8 @@
     "1796304952448-tmlhmq",
     "1796305255393-pn6mve",
     "1795098868868-veqv2l",
-    "1796315852914-3fo5t5"
+    "1796315852914-3fo5t5",
+    "1795443139029-zozpye"
   ],
-  "updateTime": "2026/12/6 22:43:55"
+  "updateTime": "2026/12/6 22:44:09"
 }

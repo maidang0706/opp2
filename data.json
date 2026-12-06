@@ -5129,6 +5129,26 @@
       "id": "1796559947277-z8c9dm",
       "updatedAt": 1796559947277,
       "createdAt": 1796559695545
+    },
+    {
+      "text": "让文秀收中基光电销单",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796559971849-egnzay",
+      "updatedAt": 1796559971849,
+      "createdAt": 1796559718920
     }
   ],
   "workList": [],
@@ -6584,5 +6604,5 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 20:25:55"
+  "updateTime": "2026/12/6 20:26:19"
 }

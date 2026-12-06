@@ -4117,7 +4117,7 @@
       "createdAt": 1795954682755
     },
     {
-      "text": "本周完成客户信息HTML功能",
+      "text": "本周完成客户信息HTML功能，找同类型客户",
       "date": "2026-11-30",
       "time": "",
       "isAllDay": true,
@@ -4133,7 +4133,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795959485263-vvlaa1",
-      "updatedAt": 1795959496666,
+      "updatedAt": 1796568143300,
       "createdAt": 1795959265066
     },
     {
@@ -4235,26 +4235,6 @@
       "id": "1796046271213-ng7w9h",
       "updatedAt": 1796046271213,
       "createdAt": 1796046056197
-    },
-    {
-      "text": "了解公司客户，让我们组去找同类型的客户",
-      "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796108189951-x81qv2",
-      "updatedAt": 1796108189951,
-      "createdAt": 1796107969352
     },
     {
       "text": "恒格微",
@@ -6667,7 +6647,8 @@
     "1796219025410-apv0d2",
     "1795599796389-09ymd6",
     "1795879462767-iedi4i",
-    "1795340522741-0zzvl3"
+    "1795340522741-0zzvl3",
+    "1796108189951-x81qv2"
   ],
-  "updateTime": "2026/12/6 22:41:43"
+  "updateTime": "2026/12/6 22:42:27"
 }

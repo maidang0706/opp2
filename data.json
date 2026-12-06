@@ -5029,6 +5029,26 @@
       "id": "1774315196100-uzzc76",
       "createdAt": 1796550319877,
       "updatedAt": 1796550319877
+    },
+    {
+      "text": "中基CDHD-0102AEC的驱动器情况",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796551091705-ts91fe",
+      "updatedAt": 1796551091705,
+      "createdAt": 1796550839345
     }
   ],
   "workList": [],
@@ -6482,5 +6502,5 @@
     "1796219006339-kc0a4d",
     "1796219025410-apv0d2"
   ],
-  "updateTime": "2026/12/6 17:46:16"
+  "updateTime": "2026/12/6 17:58:15"
 }

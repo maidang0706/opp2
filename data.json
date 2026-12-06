@@ -4179,8 +4179,8 @@
     {
       "text": "答复小熊公司分配客户情况",
       "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4193,7 +4193,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796306231213-7ury3h",
-      "updatedAt": 1796568443353,
+      "updatedAt": 1796568453349,
       "createdAt": 1796306008772
     },
     {
@@ -4733,8 +4733,8 @@
     {
       "text": "邹小军EL210-50-M4X2-L3660-B-ZJ-260272加接油槽读头线0.5米，要3D",
       "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4747,14 +4747,14 @@
       "done": false,
       "onlyDone": [],
       "id": "1796551349920-k8ppmf",
-      "updatedAt": 1796557737269,
+      "updatedAt": 1796568459139,
       "createdAt": 1796551098774
     },
     {
       "text": "赵士博350-125的方案是否可行，给电气配置",
       "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4767,7 +4767,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796558126732-ypw5no",
-      "updatedAt": 1796558135688,
+      "updatedAt": 1796568462276,
       "createdAt": 1796557880280
     },
     {
@@ -6358,5 +6358,5 @@
     "1796046239106-4ukets",
     "1796046271213-ng7w9h"
   ],
-  "updateTime": "2026/12/6 22:47:31"
+  "updateTime": "2026/12/6 22:47:42"
 }

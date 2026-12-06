@@ -4198,26 +4198,6 @@
       "createdAt": 1796306008772
     },
     {
-      "text": "整理预测",
-      "date": "2026-12-05",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796378700115-wn2j7m",
-      "updatedAt": 1796378700115,
-      "createdAt": 1796378481433
-    },
-    {
       "id": "1772420514216-ti2fsu",
       "text": "精朗合同和章问题",
       "date": "2026-03-02",
@@ -6377,7 +6357,8 @@
     "1796008006928-731ngp",
     "1796304989935-a2f5ro",
     "1796046239106-4ukets",
-    "1796046271213-ng7w9h"
+    "1796046271213-ng7w9h",
+    "1796378700115-wn2j7m"
   ],
-  "updateTime": "2026/12/7 00:15:01"
+  "updateTime": "2026/12/7 00:15:08"
 }

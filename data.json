@@ -3812,7 +3812,7 @@
     },
     {
       "text": "中基模组入库问题找谭佩剑",
-      "date": "2026-12-02",
+      "date": "2026-12-08",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -3823,11 +3823,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": true,
+      "isWeekTodo": false,
       "done": false,
       "onlyDone": [],
       "id": "1794145620969-awjbdd",
-      "updatedAt": 1795879195128,
+      "updatedAt": 1796568529987,
       "createdAt": 1794145414778
     },
     {
@@ -4098,7 +4098,7 @@
     },
     {
       "text": "亿纬补单",
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4113,12 +4113,12 @@
       "done": false,
       "onlyDone": [],
       "id": "1795960330042-hc4pyi",
-      "updatedAt": 1795960330042,
+      "updatedAt": 1796568537456,
       "createdAt": 1795960111757
     },
     {
       "text": "世椿自己做直线电机，立创达约老大鹰诺用量？三轴平台，胜和鑫3.6W，德瑞的4W多，华大制造的基因测序设备用直线电机",
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4133,7 +4133,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796003760684-z4lpse",
-      "updatedAt": 1796009920639,
+      "updatedAt": 1796568540953,
       "createdAt": 1796003543407
     },
     {
@@ -6358,5 +6358,5 @@
     "1796046239106-4ukets",
     "1796046271213-ng7w9h"
   ],
-  "updateTime": "2026/12/6 22:48:13"
+  "updateTime": "2026/12/6 22:49:04"
 }

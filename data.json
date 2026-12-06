@@ -4277,46 +4277,6 @@
       "createdAt": 1796218703038
     },
     {
-      "text": "中基李辉选型",
-      "date": "2026-12-04",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796303579172-ipu5tk",
-      "updatedAt": 1796303579172,
-      "createdAt": 1796303356082
-    },
-    {
-      "text": "中基赵士博图纸",
-      "date": "2026-12-04",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796304919629-mf9an5",
-      "updatedAt": 1796304919629,
-      "createdAt": 1796304705121
-    },
-    {
       "text": "精朗框架协议",
       "date": "2026-12-04",
       "time": "09:00",
@@ -6629,7 +6589,9 @@
     "1795879462767-iedi4i",
     "1795340522741-0zzvl3",
     "1796108189951-x81qv2",
-    "1796218963913-fgi4xp"
+    "1796218963913-fgi4xp",
+    "1796303579172-ipu5tk",
+    "1796304919629-mf9an5"
   ],
-  "updateTime": "2026/12/6 22:43:23"
+  "updateTime": "2026/12/6 22:43:32"
 }

@@ -4031,26 +4031,6 @@
       "createdAt": 1795490372404
     },
     {
-      "text": "中欣借IO端子，查CDHD-0132AEC的库存",
-      "date": "2026-11-30",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795599796389-09ymd6",
-      "updatedAt": 1795954798410,
-      "createdAt": 1795599585695
-    },
-    {
       "text": "约陈小鑫",
       "date": "2026-12-01",
       "time": "",
@@ -6500,7 +6480,8 @@
     "1796219552471-kwggjl",
     "1796218916378-exloqd",
     "1796219006339-kc0a4d",
-    "1796219025410-apv0d2"
+    "1796219025410-apv0d2",
+    "1795599796389-09ymd6"
   ],
-  "updateTime": "2026/12/6 17:58:15"
+  "updateTime": "2026/12/6 17:58:37"
 }

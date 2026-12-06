@@ -4258,7 +4258,7 @@
     },
     {
       "text": "中基张天玉报价，确认4200的模组下了几条",
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "time": "09:00",
       "isAllDay": false,
       "isVisit": false,
@@ -4273,28 +4273,8 @@
       "done": false,
       "onlyDone": [],
       "id": "1796218923478-dwh7od",
-      "updatedAt": 1796219613170,
+      "updatedAt": 1796568200993,
       "createdAt": 1796218703038
-    },
-    {
-      "text": "中基程工要配13米线缆",
-      "date": "2026-12-03",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796218963913-fgi4xp",
-      "updatedAt": 1796306271090,
-      "createdAt": 1796218749648
     },
     {
       "text": "中基李辉选型",
@@ -6648,7 +6628,8 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i",
     "1795340522741-0zzvl3",
-    "1796108189951-x81qv2"
+    "1796108189951-x81qv2",
+    "1796218963913-fgi4xp"
   ],
-  "updateTime": "2026/12/6 22:43:02"
+  "updateTime": "2026/12/6 22:43:23"
 }

@@ -5149,6 +5149,26 @@
       "id": "1796559971849-egnzay",
       "updatedAt": 1796559971849,
       "createdAt": 1796559718920
+    },
+    {
+      "text": "中基派能现场寄电机到工厂",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796560190117-ckvaix",
+      "updatedAt": 1796560190117,
+      "createdAt": 1796559935368
     }
   ],
   "workList": [],
@@ -6604,5 +6624,5 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 20:26:19"
+  "updateTime": "2026/12/6 20:29:57"
 }

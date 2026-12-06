@@ -4813,8 +4813,8 @@
     {
       "text": "确认精朗协议收到没有",
       "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4827,7 +4827,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796559933172-pc3o3k",
-      "updatedAt": 1796559933172,
+      "updatedAt": 1796568477155,
       "createdAt": 1796559684811
     },
     {
@@ -4853,8 +4853,8 @@
     {
       "text": "让文秀收中基光电销单",
       "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4867,7 +4867,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796559971849-egnzay",
-      "updatedAt": 1796559971849,
+      "updatedAt": 1796568480989,
       "createdAt": 1796559718920
     },
     {
@@ -6358,5 +6358,5 @@
     "1796046239106-4ukets",
     "1796046271213-ng7w9h"
   ],
-  "updateTime": "2026/12/6 22:47:54"
+  "updateTime": "2026/12/6 22:48:03"
 }

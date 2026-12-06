@@ -5089,6 +5089,26 @@
       "id": "1796559736771-9pclgj",
       "updatedAt": 1796559736771,
       "createdAt": 1796559488110
+    },
+    {
+      "text": "确认精朗协议收到没有",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796559933172-pc3o3k",
+      "updatedAt": 1796559933172,
+      "createdAt": 1796559684811
     }
   ],
   "workList": [],
@@ -6544,5 +6564,5 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 20:22:26"
+  "updateTime": "2026/12/6 20:25:43"
 }

@@ -4895,20 +4895,6 @@
   "workList": [],
   "otherList": [
     {
-      "text": "退会员费",
-      "done": false,
-      "id": "mxbnpd91-p22tns",
-      "createdAt": 1796550369877,
-      "updatedAt": 1796550369877
-    },
-    {
-      "text": "填退税",
-      "done": false,
-      "id": "mxbnpd91-tdt2d6",
-      "createdAt": 1796550368877,
-      "updatedAt": 1796550368877
-    },
-    {
       "text": "做个对账软件",
       "done": false,
       "id": "mxbnpd91-fi7ggu",
@@ -6358,7 +6344,9 @@
     "1796304989935-a2f5ro",
     "1796046239106-4ukets",
     "1796046271213-ng7w9h",
-    "1796378700115-wn2j7m"
+    "1796378700115-wn2j7m",
+    "mxbnpd91-p22tns",
+    "mxbnpd91-tdt2d6"
   ],
-  "updateTime": "2026/12/7 00:15:15"
+  "updateTime": "2026/12/7 00:15:27"
 }

@@ -4032,7 +4032,7 @@
     },
     {
       "text": "约陈小鑫",
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4047,7 +4047,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1795879153010-51nokx",
-      "updatedAt": 1795879153010,
+      "updatedAt": 1796551122181,
       "createdAt": 1795878943192
     },
     {
@@ -4069,26 +4069,6 @@
       "id": "1795879172987-70stfr",
       "updatedAt": 1795879176348,
       "createdAt": 1795878955282
-    },
-    {
-      "text": "誉辰坏了栅尺",
-      "date": "2026-12-01",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795879462767-iedi4i",
-      "updatedAt": 1795879462767,
-      "createdAt": 1795879251841
     },
     {
       "text": "精朗要求保三年，楚能二期项目情况",
@@ -6481,7 +6461,8 @@
     "1796218916378-exloqd",
     "1796219006339-kc0a4d",
     "1796219025410-apv0d2",
-    "1795599796389-09ymd6"
+    "1795599796389-09ymd6",
+    "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 17:58:37"
+  "updateTime": "2026/12/6 17:58:54"
 }

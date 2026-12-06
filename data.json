@@ -4773,8 +4773,8 @@
     {
       "text": "李辉的模组油压缓存器要改地方",
       "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4787,7 +4787,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796559712013-pj5ubb",
-      "updatedAt": 1796559712013,
+      "updatedAt": 1796568471452,
       "createdAt": 1796559458808
     },
     {
@@ -6358,5 +6358,5 @@
     "1796046239106-4ukets",
     "1796046271213-ng7w9h"
   ],
-  "updateTime": "2026/12/6 22:47:42"
+  "updateTime": "2026/12/6 22:47:54"
 }

@@ -5029,6 +5029,26 @@
       "id": "1796551349920-k8ppmf",
       "updatedAt": 1796557737269,
       "createdAt": 1796551098774
+    },
+    {
+      "text": "赵士博350-125的方案是否可行，给电气配置",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796558126732-ypw5no",
+      "updatedAt": 1796558135688,
+      "createdAt": 1796557880280
     }
   ],
   "workList": [],
@@ -6484,5 +6504,5 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 19:49:05"
+  "updateTime": "2026/12/6 19:55:36"
 }

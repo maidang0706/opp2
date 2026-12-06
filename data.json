@@ -4217,26 +4217,6 @@
       "createdAt": 1796218703038
     },
     {
-      "text": "孙文欢要的PDF",
-      "date": "2026-12-04",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796304989935-a2f5ro",
-      "updatedAt": 1796304989935,
-      "createdAt": 1796304771612
-    },
-    {
       "text": "答复小熊公司分配客户情况",
       "date": "2026-12-04",
       "time": "",
@@ -6477,7 +6457,8 @@
     "1795098868868-veqv2l",
     "1796315852914-3fo5t5",
     "1795443139029-zozpye",
-    "1796008006928-731ngp"
+    "1796008006928-731ngp",
+    "1796304989935-a2f5ro"
   ],
-  "updateTime": "2026/12/6 22:44:38"
+  "updateTime": "2026/12/6 22:44:50"
 }

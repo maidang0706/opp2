@@ -5009,6 +5009,26 @@
       "id": "1796551091705-ts91fe",
       "updatedAt": 1796551091705,
       "createdAt": 1796550839345
+    },
+    {
+      "text": "邹小军EL210-50-M4X2-L3660-B-ZJ-260272加接油槽要3D",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796551349920-k8ppmf",
+      "updatedAt": 1796551349920,
+      "createdAt": 1796551098774
     }
   ],
   "workList": [],
@@ -6464,5 +6484,5 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 17:59:02"
+  "updateTime": "2026/12/6 18:02:33"
 }

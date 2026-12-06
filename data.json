@@ -5069,6 +5069,26 @@
       "id": "1796559712013-pj5ubb",
       "updatedAt": 1796559712013,
       "createdAt": 1796559458808
+    },
+    {
+      "text": "答复襄阳张天玉交期",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796559736771-9pclgj",
+      "updatedAt": 1796559736771,
+      "createdAt": 1796559488110
     }
   ],
   "workList": [],
@@ -6524,5 +6544,5 @@
     "1795599796389-09ymd6",
     "1795879462767-iedi4i"
   ],
-  "updateTime": "2026/12/6 20:21:55"
+  "updateTime": "2026/12/6 20:22:26"
 }

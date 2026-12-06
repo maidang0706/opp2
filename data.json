@@ -4137,26 +4137,6 @@
       "createdAt": 1796003543407
     },
     {
-      "text": "中基的D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修，跟采购说",
-      "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796046239106-4ukets",
-      "updatedAt": 1796568271760,
-      "createdAt": 1796046024424
-    },
-    {
       "text": "韩龙下单模组用库存",
       "date": "2026-12-01",
       "time": "",
@@ -4751,7 +4731,7 @@
       "updatedAt": 1796550319877
     },
     {
-      "text": "中基CDHD-0102AEC的驱动器情况",
+      "text": "中基CDHD-0102AEC的驱动器情况，配套D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修",
       "date": "2026-12-07",
       "time": "",
       "isAllDay": true,
@@ -4767,7 +4747,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796551091705-ts91fe",
-      "updatedAt": 1796551091705,
+      "updatedAt": 1796568368451,
       "createdAt": 1796550839345
     },
     {
@@ -6394,7 +6374,8 @@
     "1796315852914-3fo5t5",
     "1795443139029-zozpye",
     "1796008006928-731ngp",
-    "1796304989935-a2f5ro"
+    "1796304989935-a2f5ro",
+    "1796046239106-4ukets"
   ],
-  "updateTime": "2026/12/6 22:45:36"
+  "updateTime": "2026/12/6 22:46:12"
 }

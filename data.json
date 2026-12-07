@@ -4654,8 +4654,8 @@
       "updatedAt": 1796550319877
     },
     {
-      "text": "中基CDHD-0102AEC的驱动器情况，配套D-MA263x138-300A-W2-08-FZL-S04配套驱动器要维修",
-      "date": "2026-12-07",
+      "text": "中基CDHD-0102AEC的驱动器情况，朗仪说USB没有坏",
+      "date": "2026-12-08",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4670,12 +4670,12 @@
       "done": false,
       "onlyDone": [],
       "id": "1796551091705-ts91fe",
-      "updatedAt": 1796568368451,
+      "updatedAt": 1796651140985,
       "createdAt": 1796550839345
     },
     {
       "text": "赵士博给PDF",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "time": "09:00",
       "isAllDay": false,
       "isVisit": false,
@@ -4690,7 +4690,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796558126732-ypw5no",
-      "updatedAt": 1796650220957,
+      "updatedAt": 1796651148828,
       "createdAt": 1796557880280
     },
     {
@@ -6295,5 +6295,5 @@
     "1796218923478-dwh7od",
     "1796559933172-pc3o3k"
   ],
-  "updateTime": "2026/12/7 21:45:32"
+  "updateTime": "2026/12/7 21:46:02"
 }

@@ -4832,6 +4832,26 @@
       "id": "1796651103559-fulk54",
       "updatedAt": 1796651103559,
       "createdAt": 1796650866039
+    },
+    {
+      "text": "誉昊音圈选型",
+      "date": "2026-12-08",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796657185932-z5nhm3",
+      "updatedAt": 1796657185932,
+      "createdAt": 1796656948745
     }
   ],
   "workList": [],
@@ -6296,5 +6316,5 @@
     "1796559933172-pc3o3k",
     "1796651202533-bwil4u"
   ],
-  "updateTime": "2026/12/7 23:15:39"
+  "updateTime": "2026/12/7 23:26:34"
 }

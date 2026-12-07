@@ -4692,7 +4692,7 @@
       "createdAt": 1796550839345
     },
     {
-      "text": "赵士博350-125的方案是否可行，给电气配置",
+      "text": "赵士博给PDF",
       "date": "2026-12-07",
       "time": "09:00",
       "isAllDay": false,
@@ -4705,10 +4705,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": true,
+      "done": false,
       "onlyDone": [],
       "id": "1796558126732-ypw5no",
-      "updatedAt": 1796650212231,
+      "updatedAt": 1796650220957,
       "createdAt": 1796557880280
     },
     {
@@ -4730,26 +4730,6 @@
       "id": "1796559712013-pj5ubb",
       "updatedAt": 1796568471452,
       "createdAt": 1796559458808
-    },
-    {
-      "text": "答复襄阳张天玉交期",
-      "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796559736771-9pclgj",
-      "updatedAt": 1796559736771,
-      "createdAt": 1796559488110
     },
     {
       "text": "确认精朗协议收到没有",
@@ -6328,7 +6308,8 @@
     "mxbnpd91-p22tns",
     "mxbnpd91-tdt2d6",
     "1796551349920-k8ppmf",
-    "1796306231213-7ury3h"
+    "1796306231213-7ury3h",
+    "1796559736771-9pclgj"
   ],
-  "updateTime": "2026/12/7 21:30:16"
+  "updateTime": "2026/12/7 21:30:29"
 }

@@ -4713,26 +4713,6 @@
       "createdAt": 1796559458808
     },
     {
-      "text": "确认精朗协议收到没有",
-      "date": "2026-12-07",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796559933172-pc3o3k",
-      "updatedAt": 1796568477155,
-      "createdAt": 1796559684811
-    },
-    {
       "text": "艾文报价",
       "date": "2026-12-07",
       "time": "",
@@ -6291,7 +6271,8 @@
     "1796551349920-k8ppmf",
     "1796306231213-7ury3h",
     "1796559736771-9pclgj",
-    "1796218923478-dwh7od"
+    "1796218923478-dwh7od",
+    "1796559933172-pc3o3k"
   ],
-  "updateTime": "2026/12/7 21:30:55"
+  "updateTime": "2026/12/7 21:44:59"
 }

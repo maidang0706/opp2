@@ -4178,26 +4178,6 @@
       "createdAt": 1796218703038
     },
     {
-      "text": "答复小熊公司分配客户情况",
-      "date": "2026-12-07",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1796306231213-7ury3h",
-      "updatedAt": 1796604388831,
-      "createdAt": 1796306008772
-    },
-    {
       "id": "1772420514216-ti2fsu",
       "text": "精朗合同和章问题",
       "date": "2026-03-02",
@@ -4725,10 +4705,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1796558126732-ypw5no",
-      "updatedAt": 1796568462276,
+      "updatedAt": 1796650212231,
       "createdAt": 1796557880280
     },
     {
@@ -6347,7 +6327,8 @@
     "1796378700115-wn2j7m",
     "mxbnpd91-p22tns",
     "mxbnpd91-tdt2d6",
-    "1796551349920-k8ppmf"
+    "1796551349920-k8ppmf",
+    "1796306231213-7ury3h"
   ],
-  "updateTime": "2026/12/7 21:30:06"
+  "updateTime": "2026/12/7 21:30:16"
 }

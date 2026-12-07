@@ -4191,10 +4191,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1796306231213-7ury3h",
-      "updatedAt": 1796568453349,
+      "updatedAt": 1796604388831,
       "createdAt": 1796306008772
     },
     {
@@ -6348,5 +6348,5 @@
     "mxbnpd91-p22tns",
     "mxbnpd91-tdt2d6"
   ],
-  "updateTime": "2026/12/7 08:42:21"
+  "updateTime": "2026/12/7 08:46:31"
 }

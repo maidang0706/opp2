@@ -4013,26 +4013,6 @@
       "createdAt": 1795878955282
     },
     {
-      "text": "精朗要求保三年，楚能二期项目情况",
-      "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795879949654-hh9efx",
-      "updatedAt": 1796568236602,
-      "createdAt": 1795879734588
-    },
-    {
       "text": "体检",
       "date": "2026-12-12",
       "time": "",
@@ -4695,7 +4675,7 @@
     },
     {
       "text": "李辉的模组油压缓存器要改地方",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "time": "09:00",
       "isAllDay": false,
       "isVisit": false,
@@ -4710,7 +4690,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796559712013-pj5ubb",
-      "updatedAt": 1796568471452,
+      "updatedAt": 1796657213579,
       "createdAt": 1796559458808
     },
     {
@@ -6314,7 +6294,8 @@
     "1796559736771-9pclgj",
     "1796218923478-dwh7od",
     "1796559933172-pc3o3k",
-    "1796651202533-bwil4u"
+    "1796651202533-bwil4u",
+    "1795879949654-hh9efx"
   ],
-  "updateTime": "2026/12/7 23:26:34"
+  "updateTime": "2026/12/7 23:26:54"
 }

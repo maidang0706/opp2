@@ -4832,6 +4832,26 @@
       "id": "1796651103559-fulk54",
       "updatedAt": 1796651103559,
       "createdAt": 1796650866039
+    },
+    {
+      "text": "襄阳中基订单确认配置",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796651202533-bwil4u",
+      "updatedAt": 1796651202534,
+      "createdAt": 1796650968992
     }
   ],
   "workList": [],
@@ -6295,5 +6315,5 @@
     "1796218923478-dwh7od",
     "1796559933172-pc3o3k"
   ],
-  "updateTime": "2026/12/7 21:46:15"
+  "updateTime": "2026/12/7 21:46:55"
 }

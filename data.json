@@ -4794,26 +4794,6 @@
       "createdAt": 1796649958794
     },
     {
-      "text": "赵小羽要的签字PDF",
-      "date": "2026-12-08",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796651103559-fulk54",
-      "updatedAt": 1796663631909,
-      "createdAt": 1796650866039
-    },
-    {
       "text": "誉昊音圈选型",
       "date": "2026-12-08",
       "time": "",
@@ -6295,7 +6275,8 @@
     "1796218923478-dwh7od",
     "1796559933172-pc3o3k",
     "1796651202533-bwil4u",
-    "1795879949654-hh9efx"
+    "1795879949654-hh9efx",
+    "1796651103559-fulk54"
   ],
-  "updateTime": "2026/12/8 17:52:24"
+  "updateTime": "2026/12/8 17:52:29"
 }

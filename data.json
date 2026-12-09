@@ -4814,7 +4814,71 @@
       "createdAt": 1796797682220
     }
   ],
-  "workList": [],
+  "workList": [
+    {
+      "text": "精智达和捷牛作为重点跟进",
+      "done": false,
+      "createdAt": 1793208715905,
+      "id": "mvse64jl-1bgioi",
+      "updatedAt": 1793280758932
+    },
+    {
+      "text": "申请售后物料的时候有时候会申请错怎么避免？",
+      "done": false,
+      "createdAt": 1790958108291,
+      "id": "mvdxyp93-b3c7mi",
+      "updatedAt": 1790958108291
+    },
+    {
+      "text": "MLCC",
+      "done": false,
+      "createdAt": 1790958057378,
+      "id": "mvdxyp93-dyhpyp",
+      "updatedAt": 1790958057378
+    },
+    {
+      "text": "玻璃基板，tgv，玻璃桥，东莞粤智能-镜头组装，华阳精机，中航名录9月份初确认,瑞声深圳做AA机，讯强电子",
+      "done": false,
+      "createdAt": 1790958015674,
+      "id": "mvdxyp93-1cxzjz",
+      "updatedAt": 1790958015674
+    },
+    {
+      "text": "中电鹏程",
+      "done": false,
+      "createdAt": 1790957977083,
+      "id": "mvdxyp93-ubnbda",
+      "updatedAt": 1790957977083
+    },
+    {
+      "text": "新客户：华亚，汉邦，奥德维，吉祥云，海天激光-王宏旭，精智达半导体，科瑞，中基赵志光选DDR的项目，中电鹏程",
+      "done": false,
+      "createdAt": 1790957974084,
+      "id": "mvdxyp93-xxkcim",
+      "updatedAt": 1793278792170
+    },
+    {
+      "text": "石之杰给包装规范",
+      "done": false,
+      "createdAt": 1790957947784,
+      "id": "mvdxyp93-sembip",
+      "updatedAt": 1790957947784
+    },
+    {
+      "text": "约葛超",
+      "done": false,
+      "createdAt": 1790957912071,
+      "id": "mvdxyp93-c2jnvd",
+      "updatedAt": 1790957912071
+    },
+    {
+      "text": "亿纬定子落实合同",
+      "done": false,
+      "createdAt": 1790957889322,
+      "id": "mvdxyp93-cqtcgh",
+      "updatedAt": 1790957889322
+    }
+  ],
   "otherList": [
     {
       "text": "做个对账软件",
@@ -5925,13 +5989,13 @@
     "1792335063122-mnemcy",
     "1792335101870-h1om54",
     "1792141447101-us4o3a",
-    "1792335797269-u2lmxr",
     "1792336201354-i0to22",
+    "1792335797269-u2lmxr",
     "1792335878817-37cxpt",
     "1792335858361-arbefx",
     "1792336896201-ker1a4",
-    "1792337004730-c42zzg",
     "1792336937624-tdmrp1",
+    "1792337004730-c42zzg",
     "1792337071544-tuhysd",
     "1792337566040-h021ez",
     "1791899551257-73oxw8",
@@ -6281,5 +6345,5 @@
     "1796558126732-ypw5no",
     "1796559712013-pj5ubb"
   ],
-  "updateTime": "2026/12/9 14:32:06"
+  "updateTime": "2026/12/9 15:16:16"
 }

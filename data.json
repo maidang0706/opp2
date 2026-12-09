@@ -4912,6 +4912,26 @@
       "id": "1796818280891-s6bimn",
       "updatedAt": 1796818280891,
       "createdAt": 1796818037003
+    },
+    {
+      "text": "中基",
+      "date": "2026-12-10",
+      "time": "15:00",
+      "isAllDay": false,
+      "isVisit": true,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796818789752-jpzat9",
+      "updatedAt": 1796818789752,
+      "createdAt": 1796818544608
     }
   ],
   "workList": [],
@@ -6381,5 +6401,5 @@
     "1796558126732-ypw5no",
     "1796559712013-pj5ubb"
   ],
-  "updateTime": "2026/12/9 20:11:26"
+  "updateTime": "2026/12/9 20:19:54"
 }

@@ -4755,9 +4755,9 @@
     },
     {
       "text": "精朗的质保协议",
-      "date": "2026-12-09",
-      "time": "",
-      "isAllDay": true,
+      "date": "2026-12-10",
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4770,14 +4770,14 @@
       "done": false,
       "onlyDone": [],
       "id": "1796785778836-2pzdhq",
-      "updatedAt": 1796785778837,
+      "updatedAt": 1796816737702,
       "createdAt": 1796785537156
     },
     {
       "text": "亿顶的系统资料",
-      "date": "2026-12-09",
-      "time": "",
-      "isAllDay": true,
+      "date": "2026-12-10",
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4790,7 +4790,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796785963875-7l0x3d",
-      "updatedAt": 1796785963876,
+      "updatedAt": 1796816743827,
       "createdAt": 1796785720945
     },
     {
@@ -6361,5 +6361,5 @@
     "1796558126732-ypw5no",
     "1796559712013-pj5ubb"
   ],
-  "updateTime": "2026/12/9 19:45:36"
+  "updateTime": "2026/12/9 19:45:47"
 }

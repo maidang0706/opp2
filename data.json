@@ -4714,26 +4714,6 @@
       "createdAt": 1796559695545
     },
     {
-      "text": "让文秀收中基光电销单",
-      "date": "2026-12-07",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796559971849-egnzay",
-      "updatedAt": 1796568480989,
-      "createdAt": 1796559718920
-    },
-    {
       "text": "中基派能现场寄电机到工厂",
       "date": "2026-12-07",
       "time": "",
@@ -6316,7 +6296,8 @@
     "1796559933172-pc3o3k",
     "1796651202533-bwil4u",
     "1795879949654-hh9efx",
-    "1796651103559-fulk54"
+    "1796651103559-fulk54",
+    "1796559971849-egnzay"
   ],
-  "updateTime": "2026/12/9 11:12:46"
+  "updateTime": "2026/12/9 11:16:41"
 }

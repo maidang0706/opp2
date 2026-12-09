@@ -4634,8 +4634,8 @@
       "updatedAt": 1796550319877
     },
     {
-      "text": "中基CDHD-0102AEC的驱动器情况，朗仪说USB没有坏",
-      "date": "2026-12-09",
+      "text": "中基CDHD-0102AEC的驱动器情况",
+      "date": "2026-12-10",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4650,7 +4650,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796551091705-ts91fe",
-      "updatedAt": 1796785870947,
+      "updatedAt": 1796816774999,
       "createdAt": 1796550839345
     },
     {
@@ -6361,5 +6361,5 @@
     "1796558126732-ypw5no",
     "1796559712013-pj5ubb"
   ],
-  "updateTime": "2026/12/9 19:45:57"
+  "updateTime": "2026/12/9 19:46:23"
 }

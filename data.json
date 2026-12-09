@@ -4812,6 +4812,26 @@
       "id": "1796797906344-7w83a7",
       "updatedAt": 1796797906344,
       "createdAt": 1796797682220
+    },
+    {
+      "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
+      "date": "2026-12-09",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796800602910-xvrcgq",
+      "updatedAt": 1796800602910,
+      "createdAt": 1796800365816
     }
   ],
   "workList": [
@@ -6345,5 +6365,5 @@
     "1796558126732-ypw5no",
     "1796559712013-pj5ubb"
   ],
-  "updateTime": "2026/12/9 15:16:16"
+  "updateTime": "2026/12/9 15:16:50"
 }

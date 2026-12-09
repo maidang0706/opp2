@@ -4832,6 +4832,26 @@
       "id": "1796800602910-xvrcgq",
       "updatedAt": 1796800602910,
       "createdAt": 1796800365816
+    },
+    {
+      "text": "信用卡分期",
+      "date": "2026-12-09",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1796804747981-0z7cj6",
+      "updatedAt": 1796804747981,
+      "createdAt": 1796804512537
     }
   ],
   "workList": [],
@@ -6301,5 +6321,5 @@
     "1796558126732-ypw5no",
     "1796559712013-pj5ubb"
   ],
-  "updateTime": "2026/12/9 16:14:57"
+  "updateTime": "2026/12/9 16:25:58"
 }

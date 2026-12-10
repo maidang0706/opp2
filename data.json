@@ -4727,10 +4727,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1796650195790-wqx99r",
-      "updatedAt": 1796822740868,
+      "updatedAt": 1796888604710,
       "createdAt": 1796649958794
     },
     {
@@ -4867,10 +4867,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1796818280891-s6bimn",
-      "updatedAt": 1796822730703,
+      "updatedAt": 1796888602510,
       "createdAt": 1796818037003
     },
     {
@@ -6384,5 +6384,5 @@
     "1796816436131-9pzi4w",
     "1796804747981-0z7cj6"
   ],
-  "updateTime": "2026/12/10 11:11:12"
+  "updateTime": "2026/12/10 15:43:37"
 }

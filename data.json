@@ -5443,14 +5443,6 @@
       "updatedAt": 1795536631485
     },
     {
-      "text": "复制文本申请价格和给下单备注的时候，数量不要，看怎么修改",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1795536589376,
-      "id": "mwuw4j7k-h7xnub",
-      "updatedAt": 1795536589376
-    },
-    {
       "text": "商机表增加区域选项",
       "category": "XM商机",
       "done": false,
@@ -5549,6 +5541,14 @@
       "createdAt": 1795536610335,
       "id": "mwuw4zdr-rfklu6",
       "updatedAt": 1797062764678
+    },
+    {
+      "text": "复制文本申请价格和给下单备注的时候，数量不要，看怎么修改",
+      "category": "XM方案",
+      "done": true,
+      "createdAt": 1795536589376,
+      "id": "mwuw4j7k-h7xnub",
+      "updatedAt": 1797062774530
     }
   ],
   "borrowList": [
@@ -6504,5 +6504,5 @@
     "1796816436131-9pzi4w",
     "1796804747981-0z7cj6"
   ],
-  "updateTime": "2026/12/12 16:06:09"
+  "updateTime": "2026/12/12 16:06:23"
 }

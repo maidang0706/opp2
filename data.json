@@ -5363,14 +5363,6 @@
   ],
   "optimizeList": [
     {
-      "text": "在电气配置的时候，一个型号有多个记录，在填写的时候老是会跳转到一个记录，改一下",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1796182070117,
-      "id": "mx5kffc5-6qozvc",
-      "updatedAt": 1796182070117
-    },
-    {
       "text": "线马的客户能否做成html文件的形式来记录",
       "category": "XM方案",
       "done": false,
@@ -5526,6 +5518,14 @@
       "createdAt": 1796212822342,
       "id": "mx62qjwm-tyfhdy",
       "updatedAt": 1797061388254
+    },
+    {
+      "text": "在电气配置的时候，一个型号有多个记录，在填写的时候老是会跳转到一个记录，改一下",
+      "category": "XM方案",
+      "done": true,
+      "createdAt": 1796182070117,
+      "id": "mx5kffc5-6qozvc",
+      "updatedAt": 1797062496224
     },
     {
       "text": "xm方案筛选的输入框长度可以设置",
@@ -6504,5 +6504,5 @@
     "1796816436131-9pzi4w",
     "1796804747981-0z7cj6"
   ],
-  "updateTime": "2026/12/12 15:43:18"
+  "updateTime": "2026/12/12 16:01:38"
 }

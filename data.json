@@ -4040,26 +4040,6 @@
       "createdAt": 1795954682755
     },
     {
-      "text": "本周完成客户信息HTML功能，找同类型客户",
-      "date": "2026-11-30",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": true,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795959485263-vvlaa1",
-      "updatedAt": 1796797802389,
-      "createdAt": 1795959265066
-    },
-    {
       "text": "亿纬补单",
       "date": "2026-12-14",
       "time": "",
@@ -5202,6 +5182,14 @@
     }
   ],
   "optimizeList": [
+    {
+      "text": "本周完成客户信息HTML功能，找同类型客户",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1797067220297,
+      "id": "mxk7f9l5-f14s5t",
+      "updatedAt": 1797067220297
+    },
     {
       "text": "价格表做成html文件",
       "category": "XM方案",
@@ -6368,7 +6356,8 @@
     "1796818280891-s6bimn",
     "1796650195790-wqx99r",
     "1796895736763-r1ecgp",
-    "1794300187492-lvgux1"
+    "1794300187492-lvgux1",
+    "1795959485263-vvlaa1"
   ],
-  "updateTime": "2026/12/12 17:20:13"
+  "updateTime": "2026/12/12 17:20:28"
 }

@@ -4674,26 +4674,6 @@
       "createdAt": 1796559695545
     },
     {
-      "text": "中基派能现场寄电机到工厂",
-      "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": true,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796560190117-ckvaix",
-      "updatedAt": 1796568484956,
-      "createdAt": 1796559935368
-    },
-    {
       "text": "答复借用",
       "date": "2026-12-10",
       "time": "",
@@ -6522,7 +6502,8 @@
     "1796559712013-pj5ubb",
     "1796825057789-ihvl5j",
     "1796816436131-9pzi4w",
-    "1796804747981-0z7cj6"
+    "1796804747981-0z7cj6",
+    "1796560190117-ckvaix"
   ],
-  "updateTime": "2026/12/12 17:16:58"
+  "updateTime": "2026/12/12 17:17:10"
 }

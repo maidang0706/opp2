@@ -5032,6 +5032,26 @@
       "id": "1797066822947-vh0ufn",
       "updatedAt": 1797066822947,
       "createdAt": 1797066577122
+    },
+    {
+      "text": "中基派能现场补单",
+      "date": "2026-12-14",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": true,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797067032230-gdc1oc",
+      "updatedAt": 1797067032230,
+      "createdAt": 1797066781805
     }
   ],
   "workList": [],
@@ -6505,5 +6525,5 @@
     "1796804747981-0z7cj6",
     "1796560190117-ckvaix"
   ],
-  "updateTime": "2026/12/12 17:17:10"
+  "updateTime": "2026/12/12 17:17:17"
 }

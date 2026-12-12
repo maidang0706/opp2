@@ -5204,12 +5204,12 @@
   ],
   "optimizeList": [
     {
-      "text": "本周完成客户信息HTML功能，找同类型客户",
+      "text": "本周完成客户信息+拜访记录HTML功能，找同类型客户",
       "category": "XM方案",
       "done": false,
       "createdAt": 1797067220297,
       "id": "mxk7f9l5-f14s5t",
-      "updatedAt": 1797067220297
+      "updatedAt": 1797074491949
     },
     {
       "text": "价格表做成html文件",
@@ -6380,5 +6380,5 @@
     "1794300187492-lvgux1",
     "1795959485263-vvlaa1"
   ],
-  "updateTime": "2026/12/12 17:51:57"
+  "updateTime": "2026/12/12 19:21:54"
 }

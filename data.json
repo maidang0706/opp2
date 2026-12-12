@@ -4754,26 +4754,6 @@
       "createdAt": 1796800365816
     },
     {
-      "text": "价格表做成html文件",
-      "date": "2026-12-10",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796895736763-r1ecgp",
-      "updatedAt": 1796895736763,
-      "createdAt": 1796895489257
-    },
-    {
       "text": "小蔡的报销",
       "date": "2026-12-13",
       "time": "",
@@ -6406,7 +6386,8 @@
     "1796818806553-qmz9k8",
     "1796785963875-7l0x3d",
     "1796818280891-s6bimn",
-    "1796650195790-wqx99r"
+    "1796650195790-wqx99r",
+    "1796895736763-r1ecgp"
   ],
-  "updateTime": "2026/12/12 17:19:26"
+  "updateTime": "2026/12/12 17:19:33"
 }

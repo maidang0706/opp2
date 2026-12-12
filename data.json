@@ -3814,7 +3814,7 @@
     },
     {
       "text": "中基模组入库问题找谭佩剑",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -3825,11 +3825,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1794145620969-awjbdd",
-      "updatedAt": 1796568529987,
+      "updatedAt": 1797067050445,
       "createdAt": 1794145414778
     },
     {
@@ -6525,5 +6525,5 @@
     "1796804747981-0z7cj6",
     "1796560190117-ckvaix"
   ],
-  "updateTime": "2026/12/12 17:17:17"
+  "updateTime": "2026/12/12 17:17:37"
 }

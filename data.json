@@ -3974,7 +3974,7 @@
     },
     {
       "text": "约陈小鑫",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -3985,11 +3985,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1795879153010-51nokx",
-      "updatedAt": 1796551122181,
+      "updatedAt": 1797067058449,
       "createdAt": 1795878943192
     },
     {
@@ -4121,7 +4121,7 @@
     },
     {
       "text": "恒格微",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4132,11 +4132,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1796114603643-uq8c59",
-      "updatedAt": 1796568172911,
+      "updatedAt": 1797067061455,
       "createdAt": 1796174949805
     },
     {
@@ -4715,7 +4715,7 @@
     },
     {
       "text": "誉昊音圈选型",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4726,11 +4726,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1796657185932-z5nhm3",
-      "updatedAt": 1796657185932,
+      "updatedAt": 1797067066374,
       "createdAt": 1796656948745
     },
     {
@@ -6525,5 +6525,5 @@
     "1796804747981-0z7cj6",
     "1796560190117-ckvaix"
   ],
-  "updateTime": "2026/12/12 17:17:37"
+  "updateTime": "2026/12/12 17:17:48"
 }

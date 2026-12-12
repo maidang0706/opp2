@@ -5419,14 +5419,6 @@
       "updatedAt": 1795572220070
     },
     {
-      "text": "订单里面显示模组是哪个机型用的",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1795536681724,
-      "id": "mwuw6igs-o6fs8a",
-      "updatedAt": 1795536681724
-    },
-    {
       "text": "把生日加进来",
       "category": "XM代办",
       "done": false,
@@ -5449,14 +5441,6 @@
       "createdAt": 1795536631485,
       "id": "mwuw5fp9-hxbs8x",
       "updatedAt": 1795536631485
-    },
-    {
-      "text": "XM方案里面的电气配置，不能几个单元格一起复制",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1795536610335,
-      "id": "mwuw4zdr-rfklu6",
-      "updatedAt": 1795536610335
     },
     {
       "text": "复制文本申请价格和给下单备注的时候，数量不要，看怎么修改",
@@ -5549,6 +5533,22 @@
       "createdAt": 1795536716810,
       "id": "mwuw79je-ua7kxx",
       "updatedAt": 1795860649048
+    },
+    {
+      "text": "订单里面显示模组是哪个机型用的",
+      "category": "XM方案",
+      "done": true,
+      "createdAt": 1795536681724,
+      "id": "mwuw6igs-o6fs8a",
+      "updatedAt": 1797062760521
+    },
+    {
+      "text": "XM方案里面的电气配置，不能几个单元格一起复制",
+      "category": "XM方案",
+      "done": true,
+      "createdAt": 1795536610335,
+      "id": "mwuw4zdr-rfklu6",
+      "updatedAt": 1797062764678
     }
   ],
   "borrowList": [
@@ -6504,5 +6504,5 @@
     "1796816436131-9pzi4w",
     "1796804747981-0z7cj6"
   ],
-  "updateTime": "2026/12/12 16:02:07"
+  "updateTime": "2026/12/12 16:06:09"
 }

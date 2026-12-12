@@ -4754,26 +4754,6 @@
       "createdAt": 1796785537156
     },
     {
-      "text": "亿顶的系统资料",
-      "date": "2026-12-10",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796785963875-7l0x3d",
-      "updatedAt": 1796816743827,
-      "createdAt": 1796785720945
-    },
-    {
       "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
       "date": "2026-12-09",
       "time": "",
@@ -4794,26 +4774,6 @@
       "createdAt": 1796800365816
     },
     {
-      "text": "卓誉",
-      "date": "2026-12-10",
-      "time": "14:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796816728464-c212g8",
-      "updatedAt": 1796816728464,
-      "createdAt": 1796816488366
-    },
-    {
       "text": "中基报价",
       "date": "2026-12-10",
       "time": "09:00",
@@ -4832,46 +4792,6 @@
       "id": "1796818280891-s6bimn",
       "updatedAt": 1796888602510,
       "createdAt": 1796818037003
-    },
-    {
-      "text": "中基",
-      "date": "2026-12-10",
-      "time": "15:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796818789752-jpzat9",
-      "updatedAt": 1796818789752,
-      "createdAt": 1796818544608
-    },
-    {
-      "text": "吉祥云",
-      "date": "2026-12-10",
-      "time": "16:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796818806553-qmz9k8",
-      "updatedAt": 1796818806553,
-      "createdAt": 1796818565232
     },
     {
       "text": "价格表做成html文件",
@@ -5362,6 +5282,14 @@
     }
   ],
   "optimizeList": [
+    {
+      "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
+      "category": "XM商机",
+      "done": false,
+      "createdAt": 1797067101632,
+      "id": "mxk7cq0x-x9fwsg",
+      "updatedAt": 1797067101633
+    },
     {
       "text": "线马的客户能否做成html文件的形式来记录",
       "category": "XM方案",
@@ -6504,7 +6432,11 @@
     "1796816436131-9pzi4w",
     "1796804747981-0z7cj6",
     "1796560190117-ckvaix",
-    "1796797906344-7w83a7"
+    "1796797906344-7w83a7",
+    "1796816728464-c212g8",
+    "1796818789752-jpzat9",
+    "1796818806553-qmz9k8",
+    "1796785963875-7l0x3d"
   ],
-  "updateTime": "2026/12/12 17:18:10"
+  "updateTime": "2026/12/12 17:18:40"
 }

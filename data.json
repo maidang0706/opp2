@@ -4756,11 +4756,11 @@
     },
     {
       "text": "艾贝特费用",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
-      "priority": "low",
+      "priority": "high",
       "repeat": {
         "type": 0,
         "days": [],
@@ -4771,7 +4771,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1797056010652-4grbaf",
-      "updatedAt": 1797056010652,
+      "updatedAt": 1797176350234,
       "createdAt": 1797055762075
     },
     {
@@ -6409,5 +6409,5 @@
     "1795959485263-vvlaa1",
     "1796800602910-xvrcgq"
   ],
-  "updateTime": "2026/12/13 22:55:44"
+  "updateTime": "2026/12/13 23:39:18"
 }

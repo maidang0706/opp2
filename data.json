@@ -4695,26 +4695,6 @@
       "createdAt": 1796785537156
     },
     {
-      "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
-      "date": "2026-12-09",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796800602910-xvrcgq",
-      "updatedAt": 1796800602910,
-      "createdAt": 1796800365816
-    },
-    {
       "text": "小蔡的报销",
       "date": "2026-12-13",
       "time": "",
@@ -4728,10 +4708,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1797055747016-71zlfu",
-      "updatedAt": 1797055747016,
+      "updatedAt": 1797173708704,
       "createdAt": 1797055496313
     },
     {
@@ -5243,6 +5223,14 @@
     }
   ],
   "optimizeList": [
+    {
+      "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1797173693409,
+      "id": "mxlytcrl-lmupc7",
+      "updatedAt": 1797173693409
+    },
     {
       "text": "本周完成客户信息+拜访记录HTML功能，找同类型客户",
       "category": "XM方案",
@@ -6418,7 +6406,8 @@
     "1796650195790-wqx99r",
     "1796895736763-r1ecgp",
     "1794300187492-lvgux1",
-    "1795959485263-vvlaa1"
+    "1795959485263-vvlaa1",
+    "1796800602910-xvrcgq"
   ],
-  "updateTime": "2026/12/13 22:53:09"
+  "updateTime": "2026/12/13 22:55:09"
 }

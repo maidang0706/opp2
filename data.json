@@ -5451,22 +5451,6 @@
       "updatedAt": 1795179863984
     },
     {
-      "text": "电气配置里面复制其他内容的时候输入的东西没有了，另外电气配置在输入的时候提示可输入的内容",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1796212822342,
-      "id": "mx62qjwm-tyfhdy",
-      "updatedAt": 1797061388254
-    },
-    {
-      "text": "在电气配置的时候，一个型号有多个记录，在填写的时候老是会跳转到一个记录，改一下",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1796182070117,
-      "id": "mx5kffc5-6qozvc",
-      "updatedAt": 1797062496224
-    },
-    {
       "text": "xm方案筛选的输入框长度可以设置",
       "done": true,
       "createdAt": 1795773586713,
@@ -6521,7 +6505,9 @@
     "1797220226428-c5rchb",
     "1796785778836-2pzdhq",
     "mxk7dvsv-cqwzk9",
-    "mx7swbv8-fj4q80"
+    "mx7swbv8-fj4q80",
+    "mx62qjwm-tyfhdy",
+    "mx5kffc5-6qozvc"
   ],
-  "updateTime": "2026/12/15 01:08:40"
+  "updateTime": "2026/12/15 01:08:45"
 }

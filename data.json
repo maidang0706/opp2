@@ -3967,10 +3967,10 @@
         "end": ""
       },
       "isWeekTodo": true,
-      "done": true,
+      "done": false,
       "onlyDone": [],
       "id": "1795879153010-51nokx",
-      "updatedAt": 1797221261909,
+      "updatedAt": 1797221268493,
       "createdAt": 1795878943192
     },
     {
@@ -6491,5 +6491,5 @@
     "1795959485263-vvlaa1",
     "1796800602910-xvrcgq"
   ],
-  "updateTime": "2026/12/14 12:07:44"
+  "updateTime": "2026/12/14 12:07:50"
 }

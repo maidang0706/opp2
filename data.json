@@ -5318,14 +5318,6 @@
   ],
   "optimizeList": [
     {
-      "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1797173693409,
-      "id": "mxlytcrl-lmupc7",
-      "updatedAt": 1797173693409
-    },
-    {
       "text": "本周完成客户信息+拜访记录HTML功能，找同类型客户",
       "category": "XM方案",
       "done": false,
@@ -6459,7 +6451,8 @@
     "mwuw79je-ua7kxx",
     "mwuw6igs-o6fs8a",
     "mwuw4zdr-rfklu6",
-    "mwuw4j7k-h7xnub"
+    "mwuw4j7k-h7xnub",
+    "mxlytcrl-lmupc7"
   ],
-  "updateTime": "2026/12/15 01:09:04"
+  "updateTime": "2026/12/15 01:09:46"
 }

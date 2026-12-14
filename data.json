@@ -5485,12 +5485,12 @@
       "address": "东博新能源\n湖北省襄阳市襄州区高新区汽车工业园上海路(襄阳广佳汽配旁)",
       "needReturn": "是",
       "returnDate": "",
-      "isReturned": "否",
+      "isReturned": "是",
       "returnDetail": "说是还了3个，待文秀确认，另外2个和那8个一起归还",
       "done": false,
       "createdAt": 1795881113457,
       "id": "mx0l8voy-iq1nel",
-      "updatedAt": 1796047254584
+      "updatedAt": 1797251995204
     },
     {
       "borrowTimeText": "2026-11-17 23:52:21",
@@ -5510,12 +5510,12 @@
       "address": "向官民 17688766657",
       "needReturn": "是",
       "returnDate": "",
-      "isReturned": "否",
+      "isReturned": "是",
       "returnDetail": "",
       "done": false,
       "createdAt": 1795881176039,
       "id": "mx0la7zb-d4umk5",
-      "updatedAt": 1795951609519
+      "updatedAt": 1797251997015
     },
     {
       "borrowTimeText": "2025-09-17 16:12:52",
@@ -6434,5 +6434,5 @@
     "1797055987948-3dghcg",
     "1797066822947-vh0ufn"
   ],
-  "updateTime": "2026/12/14 20:39:45"
+  "updateTime": "2026/12/14 20:40:03"
 }

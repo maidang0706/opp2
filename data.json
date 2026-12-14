@@ -4933,6 +4933,26 @@
       "id": "1797177597232-3sd0yo",
       "updatedAt": 1797177597232,
       "createdAt": 1797177355643
+    },
+    {
+      "text": "誉辰付商承",
+      "date": "2026-12-14",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797219107652-ai9jf8",
+      "updatedAt": 1797219107653,
+      "createdAt": 1797218865402
     }
   ],
   "workList": [],
@@ -6449,5 +6469,5 @@
     "1795959485263-vvlaa1",
     "1796800602910-xvrcgq"
   ],
-  "updateTime": "2026/12/14 10:22:30"
+  "updateTime": "2026/12/14 11:31:56"
 }

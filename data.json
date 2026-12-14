@@ -4851,8 +4851,8 @@
     {
       "text": "中基",
       "date": "2026-12-15",
-      "time": "",
-      "isAllDay": true,
+      "time": "10:00",
+      "isAllDay": false,
       "isVisit": true,
       "priority": "low",
       "repeat": {
@@ -4865,7 +4865,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1797252333846-uo7mbl",
-      "updatedAt": 1797252333846,
+      "updatedAt": 1797252340474,
       "createdAt": 1797252087627
     }
   ],
@@ -6416,5 +6416,5 @@
     "1797241114676-tz5ado",
     "1797220226428-c5rchb"
   ],
-  "updateTime": "2026/12/14 20:45:34"
+  "updateTime": "2026/12/14 20:45:47"
 }

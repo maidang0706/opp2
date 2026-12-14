@@ -4867,26 +4867,6 @@
       "id": "1797222604800-o0zfxu",
       "updatedAt": 1797222614941,
       "createdAt": 1797222362065
-    },
-    {
-      "text": "改体检时间",
-      "date": "2026-12-14",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797241114676-tz5ado",
-      "updatedAt": 1797241114676,
-      "createdAt": 1797240869163
     }
   ],
   "workList": [],
@@ -6432,7 +6412,8 @@
     "1792418494915-z2tpwd",
     "1797069105750-8tb3c1",
     "1797055987948-3dghcg",
-    "1797066822947-vh0ufn"
+    "1797066822947-vh0ufn",
+    "1797241114676-tz5ado"
   ],
-  "updateTime": "2026/12/14 20:44:22"
+  "updateTime": "2026/12/14 20:45:09"
 }

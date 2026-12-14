@@ -4882,6 +4882,30 @@
       "id": "1797220226428-c5rchb",
       "updatedAt": 1797220226428,
       "createdAt": 1797219977339
+    },
+    {
+      "text": "公司客户汇报",
+      "date": "2026-12-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 1,
+        "days": [
+          1
+        ],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [
+        "2026-12-07"
+      ],
+      "id": "1797222604800-o0zfxu",
+      "updatedAt": 1797222607374,
+      "createdAt": 1797222362065
     }
   ],
   "workList": [
@@ -6466,5 +6490,5 @@
     "1792418494915-z2tpwd",
     "1797069105750-8tb3c1"
   ],
-  "updateTime": "2026/12/14 12:29:21"
+  "updateTime": "2026/12/14 12:30:11"
 }

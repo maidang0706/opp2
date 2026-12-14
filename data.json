@@ -4684,26 +4684,6 @@
       "createdAt": 1797055496313
     },
     {
-      "text": "方剑勇报价，王辉给配置",
-      "date": "2026-12-14",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797055987948-3dghcg",
-      "updatedAt": 1797220168152,
-      "createdAt": 1797055750384
-    },
-    {
       "text": "亿顶资料",
       "date": "2026-12-13",
       "time": "",
@@ -4762,26 +4742,6 @@
       "id": "1797056015679-xv63dd",
       "updatedAt": 1797173714903,
       "createdAt": 1797055761075
-    },
-    {
-      "text": "李辉的PDF",
-      "date": "2026-12-14",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797066822947-vh0ufn",
-      "updatedAt": 1797214941632,
-      "createdAt": 1797066577122
     },
     {
       "text": "中基派能现场补单",
@@ -4901,10 +4861,11 @@
       "isWeekTodo": false,
       "done": false,
       "onlyDone": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-14"
       ],
       "id": "1797222604800-o0zfxu",
-      "updatedAt": 1797222607374,
+      "updatedAt": 1797222614941,
       "createdAt": 1797222362065
     }
   ],
@@ -6488,7 +6449,9 @@
     "1797177490320-oy4pc8",
     "1797173581842-qmm1ge",
     "1792418494915-z2tpwd",
-    "1797069105750-8tb3c1"
+    "1797069105750-8tb3c1",
+    "1797055987948-3dghcg",
+    "1797066822947-vh0ufn"
   ],
-  "updateTime": "2026/12/14 12:30:11"
+  "updateTime": "2026/12/14 12:30:22"
 }

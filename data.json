@@ -4927,6 +4927,26 @@
       "id": "1797252819988-zaht8e",
       "updatedAt": 1797252819988,
       "createdAt": 1797252572422
+    },
+    {
+      "text": "确定去捷佳伟创时间",
+      "date": "2026-12-15",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797253037979-to12ck",
+      "updatedAt": 1797253037979,
+      "createdAt": 1797252796079
     }
   ],
   "workList": [],
@@ -6477,5 +6497,5 @@
     "1797220226428-c5rchb",
     "1796785778836-2pzdhq"
   ],
-  "updateTime": "2026/12/14 20:53:42"
+  "updateTime": "2026/12/14 20:57:27"
 }

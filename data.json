@@ -4804,26 +4804,6 @@
       "createdAt": 1797066781805
     },
     {
-      "text": "交报销",
-      "date": "2026-12-14",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797069105750-8tb3c1",
-      "updatedAt": 1797220177683,
-      "createdAt": 1797068870151
-    },
-    {
       "text": "人情世故记载",
       "date": "2026-12-13",
       "time": "",
@@ -6483,7 +6463,8 @@
     "1796800602910-xvrcgq",
     "1797177490320-oy4pc8",
     "1797173581842-qmm1ge",
-    "1792418494915-z2tpwd"
+    "1792418494915-z2tpwd",
+    "1797069105750-8tb3c1"
   ],
-  "updateTime": "2026/12/14 12:29:15"
+  "updateTime": "2026/12/14 12:29:21"
 }

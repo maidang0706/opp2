@@ -4967,6 +4967,26 @@
       "id": "1797253062555-gazpp0",
       "updatedAt": 1797253062555,
       "createdAt": 1797252817325
+    },
+    {
+      "text": "跟进精朗项目情况",
+      "date": "2026-12-16",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797253649802-qg2nhu",
+      "updatedAt": 1797253654222,
+      "createdAt": 1797253403373
     }
   ],
   "workList": [],
@@ -6517,5 +6537,5 @@
     "1797220226428-c5rchb",
     "1796785778836-2pzdhq"
   ],
-  "updateTime": "2026/12/14 20:57:49"
+  "updateTime": "2026/12/14 21:07:36"
 }

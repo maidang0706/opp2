@@ -5451,22 +5451,6 @@
       "updatedAt": 1795179863984
     },
     {
-      "text": "价格表做成html文件",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1797067155775,
-      "id": "mxk7dvsv-cqwzk9",
-      "updatedAt": 1797268114361
-    },
-    {
-      "text": "每个页面的列宽每于保存到GITHUB上面",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1796317228052,
-      "id": "mx7swbv8-fj4q80",
-      "updatedAt": 1797059326947
-    },
-    {
       "text": "电气配置里面复制其他内容的时候输入的东西没有了，另外电气配置在输入的时候提示可输入的内容",
       "category": "XM方案",
       "done": true,
@@ -6535,7 +6519,9 @@
     "1797066822947-vh0ufn",
     "1797241114676-tz5ado",
     "1797220226428-c5rchb",
-    "1796785778836-2pzdhq"
+    "1796785778836-2pzdhq",
+    "mxk7dvsv-cqwzk9",
+    "mx7swbv8-fj4q80"
   ],
-  "updateTime": "2026/12/15 01:08:36"
+  "updateTime": "2026/12/15 01:08:40"
 }

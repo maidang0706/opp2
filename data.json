@@ -5334,14 +5334,6 @@
       "updatedAt": 1797074491949
     },
     {
-      "text": "价格表做成html文件",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1797067155775,
-      "id": "mxk7dvsv-cqwzk9",
-      "updatedAt": 1797067155775
-    },
-    {
       "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
       "category": "XM商机",
       "done": false,
@@ -5457,6 +5449,14 @@
       "createdAt": 1795179863984,
       "id": "mwozqo4w-oz1832",
       "updatedAt": 1795179863984
+    },
+    {
+      "text": "价格表做成html文件",
+      "category": "XM方案",
+      "done": true,
+      "createdAt": 1797067155775,
+      "id": "mxk7dvsv-cqwzk9",
+      "updatedAt": 1797268114361
     },
     {
       "text": "每个页面的列宽每于保存到GITHUB上面",
@@ -6537,5 +6537,5 @@
     "1797220226428-c5rchb",
     "1796785778836-2pzdhq"
   ],
-  "updateTime": "2026/12/14 23:48:44"
+  "updateTime": "2026/12/15 01:08:36"
 }

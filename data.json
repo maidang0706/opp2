@@ -5449,22 +5449,6 @@
       "createdAt": 1795179863984,
       "id": "mwozqo4w-oz1832",
       "updatedAt": 1795179863984
-    },
-    {
-      "text": "XM方案里面的电气配置，不能几个单元格一起复制",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1795536610335,
-      "id": "mwuw4zdr-rfklu6",
-      "updatedAt": 1797062764678
-    },
-    {
-      "text": "复制文本申请价格和给下单备注的时候，数量不要，看怎么修改",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1795536589376,
-      "id": "mwuw4j7k-h7xnub",
-      "updatedAt": 1797062774530
     }
   ],
   "borrowList": [
@@ -6473,7 +6457,9 @@
     "mwuwku8c-j7a771",
     "mwuwk21p-jv28y5",
     "mwuw79je-ua7kxx",
-    "mwuw6igs-o6fs8a"
+    "mwuw6igs-o6fs8a",
+    "mwuw4zdr-rfklu6",
+    "mwuw4j7k-h7xnub"
   ],
-  "updateTime": "2026/12/15 01:08:55"
+  "updateTime": "2026/12/15 01:08:59"
 }

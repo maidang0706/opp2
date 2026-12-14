@@ -5451,21 +5451,6 @@
       "updatedAt": 1795179863984
     },
     {
-      "text": "xm方案筛选的输入框长度可以设置",
-      "done": true,
-      "createdAt": 1795773586713,
-      "id": "mwyt87ix-98xpon",
-      "updatedAt": 1795860460689
-    },
-    {
-      "text": "对账应收感觉做的手机看还是不方便，再优化一下",
-      "category": "XM应收",
-      "done": true,
-      "createdAt": 1795537350156,
-      "id": "mwuwku8c-j7a771",
-      "updatedAt": 1797062519558
-    },
-    {
       "text": "在点击新建方案或者更改方案或者新增变更的时候，弹出对话框，很多内容不能全部显示，这个再优化一下。",
       "category": "XM方案",
       "done": true,
@@ -6507,7 +6492,9 @@
     "mxk7dvsv-cqwzk9",
     "mx7swbv8-fj4q80",
     "mx62qjwm-tyfhdy",
-    "mx5kffc5-6qozvc"
+    "mx5kffc5-6qozvc",
+    "mwyt87ix-98xpon",
+    "mwuwku8c-j7a771"
   ],
-  "updateTime": "2026/12/15 01:08:45"
+  "updateTime": "2026/12/15 01:08:50"
 }

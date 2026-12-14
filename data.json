@@ -5451,30 +5451,6 @@
       "updatedAt": 1795179863984
     },
     {
-      "text": "在点击新建方案或者更改方案或者新增变更的时候，弹出对话框，很多内容不能全部显示，这个再优化一下。",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1795537313629,
-      "id": "mwuwk21p-jv28y5",
-      "updatedAt": 1795861278212
-    },
-    {
-      "text": "线马磁栅（出线0.5米，备注写不进去",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1795536716810,
-      "id": "mwuw79je-ua7kxx",
-      "updatedAt": 1795860649048
-    },
-    {
-      "text": "订单里面显示模组是哪个机型用的",
-      "category": "XM方案",
-      "done": true,
-      "createdAt": 1795536681724,
-      "id": "mwuw6igs-o6fs8a",
-      "updatedAt": 1797062760521
-    },
-    {
       "text": "XM方案里面的电气配置，不能几个单元格一起复制",
       "category": "XM方案",
       "done": true,
@@ -6494,7 +6470,10 @@
     "mx62qjwm-tyfhdy",
     "mx5kffc5-6qozvc",
     "mwyt87ix-98xpon",
-    "mwuwku8c-j7a771"
+    "mwuwku8c-j7a771",
+    "mwuwk21p-jv28y5",
+    "mwuw79je-ua7kxx",
+    "mwuw6igs-o6fs8a"
   ],
-  "updateTime": "2026/12/15 01:08:50"
+  "updateTime": "2026/12/15 01:08:55"
 }

@@ -5691,6 +5691,31 @@
       "createdAt": 1796285986805,
       "id": "mx7aapyt-bnfmve",
       "updatedAt": 1796285986805
+    },
+    {
+      "borrowTimeText": "2026-12-14 20:39:09",
+      "borrowTime": 1797251949000,
+      "type": "售后领料",
+      "customer": "中基",
+      "items": [
+        {
+          "material": "",
+          "model": "光电传感器_LU674-5NA(5米)_华怡丰",
+          "code": "",
+          "qty": "30"
+        }
+      ],
+      "reason": "换回欧姆龙光电，赣峰项目",
+      "receiver": "",
+      "address": "",
+      "needReturn": "是",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1797251975081,
+      "id": "mxn9f7ah-d6gxhx",
+      "updatedAt": 1797251975081
     }
   ],
   "borrowColWidths": {
@@ -6409,5 +6434,5 @@
     "1797055987948-3dghcg",
     "1797066822947-vh0ufn"
   ],
-  "updateTime": "2026/12/14 17:38:37"
+  "updateTime": "2026/12/14 20:39:45"
 }

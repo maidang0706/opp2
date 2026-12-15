@@ -4987,6 +4987,26 @@
       "id": "1797294919741-3pk6md",
       "updatedAt": 1797294919741,
       "createdAt": 1797294668237
+    },
+    {
+      "text": "中基下预测",
+      "date": "2026-12-15",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797318320963-pn80z8",
+      "updatedAt": 1797318320963,
+      "createdAt": 1797318077757
     }
   ],
   "workList": [],
@@ -6463,5 +6483,5 @@
     "mxlytcrl-lmupc7",
     "1797252819988-zaht8e"
   ],
-  "updateTime": "2026/12/15 15:05:20"
+  "updateTime": "2026/12/15 15:05:31"
 }

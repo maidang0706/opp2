@@ -5002,10 +5002,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1797318320963-pn80z8",
-      "updatedAt": 1797318320963,
+      "updatedAt": 1797325335938,
       "createdAt": 1797318077757
     },
     {
@@ -6503,5 +6503,5 @@
     "mxlytcrl-lmupc7",
     "1797252819988-zaht8e"
   ],
-  "updateTime": "2026/12/15 17:01:30"
+  "updateTime": "2026/12/15 17:02:18"
 }

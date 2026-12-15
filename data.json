@@ -4987,6 +4987,26 @@
       "id": "1797336024010-d59ix2",
       "updatedAt": 1797336024010,
       "createdAt": 1797335773190
+    },
+    {
+      "text": "叁迪，思格，誉辰",
+      "date": "2026-12-17",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": true,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797336035700-o55n42",
+      "updatedAt": 1797336035700,
+      "createdAt": 1797335784009
     }
   ],
   "workList": [],
@@ -6486,5 +6506,5 @@
     "1797252349119-whua9k",
     "1797253649802-qg2nhu"
   ],
-  "updateTime": "2026/12/15 20:00:26"
+  "updateTime": "2026/12/15 20:00:38"
 }

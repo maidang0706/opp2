@@ -4784,26 +4784,6 @@
       "createdAt": 1797177355643
     },
     {
-      "text": "誉辰付商承",
-      "date": "2026-12-15",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797219107652-ai9jf8",
-      "updatedAt": 1797252234292,
-      "createdAt": 1797218865402
-    },
-    {
       "text": "公司客户汇报",
       "date": "2026-12-07",
       "time": "",
@@ -6444,7 +6424,8 @@
     "1797252819988-zaht8e",
     "1797318320963-pn80z8",
     "1797252333846-uo7mbl",
-    "1797252363256-nmg78x"
+    "1797252363256-nmg78x",
+    "1797219107652-ai9jf8"
   ],
-  "updateTime": "2026/12/15 17:02:29"
+  "updateTime": "2026/12/15 17:02:34"
 }

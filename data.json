@@ -4882,10 +4882,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1797252363256-nmg78x",
-      "updatedAt": 1797252366966,
+      "updatedAt": 1797321957101,
       "createdAt": 1797252124871
     },
     {
@@ -5007,6 +5007,26 @@
       "id": "1797318320963-pn80z8",
       "updatedAt": 1797318320963,
       "createdAt": 1797318077757
+    },
+    {
+      "text": "精智达半导体询价",
+      "date": "2026-12-15",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797321755238-g590yx",
+      "updatedAt": 1797321755238,
+      "createdAt": 1797321541485
     }
   ],
   "workList": [],
@@ -6483,5 +6503,5 @@
     "mxlytcrl-lmupc7",
     "1797252819988-zaht8e"
   ],
-  "updateTime": "2026/12/15 15:05:31"
+  "updateTime": "2026/12/15 16:06:01"
 }

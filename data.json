@@ -5402,6 +5402,14 @@
   ],
   "optimizeList": [
     {
+      "text": "价格表增加分大类和小类插叙功能",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1797294975832,
+      "id": "mxnz0uvs-4u0z48",
+      "updatedAt": 1797294975832
+    },
+    {
       "text": "本周完成客户信息+拜访记录HTML功能，找同类型客户",
       "category": "XM方案",
       "done": false,
@@ -6538,5 +6546,5 @@
     "mwuw4j7k-h7xnub",
     "mxlytcrl-lmupc7"
   ],
-  "updateTime": "2026/12/15 08:35:22"
+  "updateTime": "2026/12/15 08:36:18"
 }

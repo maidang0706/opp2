@@ -4967,6 +4967,26 @@
       "id": "1797335862489-yeb6do",
       "updatedAt": 1797335862489,
       "createdAt": 1797335611848
+    },
+    {
+      "text": "联申达，科瑞思，誉昊，长园视觉，花冠",
+      "date": "2026-12-16",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": true,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797336024010-d59ix2",
+      "updatedAt": 1797336024010,
+      "createdAt": 1797335773190
     }
   ],
   "workList": [],
@@ -6466,5 +6486,5 @@
     "1797252349119-whua9k",
     "1797253649802-qg2nhu"
   ],
-  "updateTime": "2026/12/15 19:59:19"
+  "updateTime": "2026/12/15 20:00:26"
 }

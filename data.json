@@ -4050,26 +4050,6 @@
       "createdAt": 1796003543407
     },
     {
-      "text": "恒格微",
-      "date": "2026-12-15",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": true,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796114603643-uq8c59",
-      "updatedAt": 1797067061455,
-      "createdAt": 1796174949805
-    },
-    {
       "id": "1772420514216-ti2fsu",
       "text": "精朗合同和章问题",
       "date": "2026-03-02",
@@ -6465,7 +6445,8 @@
     "1797318320963-pn80z8",
     "1797252333846-uo7mbl",
     "1797252363256-nmg78x",
-    "1797219107652-ai9jf8"
+    "1797219107652-ai9jf8",
+    "1796114603643-uq8c59"
   ],
-  "updateTime": "2026/12/15 19:48:11"
+  "updateTime": "2026/12/15 19:48:17"
 }

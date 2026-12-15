@@ -4849,26 +4849,6 @@
       "createdAt": 1797252817325
     },
     {
-      "text": "跟进精朗项目情况",
-      "date": "2026-12-16",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797253649802-qg2nhu",
-      "updatedAt": 1797253654222,
-      "createdAt": 1797253403373
-    },
-    {
       "text": "每天一个教育小朋友技巧",
       "date": "2026-12-15",
       "time": "",
@@ -6483,7 +6463,8 @@
     "1797252363256-nmg78x",
     "1797219107652-ai9jf8",
     "1796114603643-uq8c59",
-    "1797252349119-whua9k"
+    "1797252349119-whua9k",
+    "1797253649802-qg2nhu"
   ],
-  "updateTime": "2026/12/15 19:57:44"
+  "updateTime": "2026/12/15 19:57:51"
 }

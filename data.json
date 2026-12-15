@@ -4829,26 +4829,6 @@
       "createdAt": 1797222362065
     },
     {
-      "text": "中基",
-      "date": "2026-12-15",
-      "time": "10:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797252333846-uo7mbl",
-      "updatedAt": 1797318242713,
-      "createdAt": 1797252087627
-    },
-    {
       "text": "吉祥云",
       "date": "2026-12-15",
       "time": "10:00",
@@ -4867,26 +4847,6 @@
       "id": "1797252349119-whua9k",
       "updatedAt": 1797252354796,
       "createdAt": 1797252112304
-    },
-    {
-      "text": "盛鑫",
-      "date": "2026-12-15",
-      "time": "14:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797252363256-nmg78x",
-      "updatedAt": 1797321957101,
-      "createdAt": 1797252124871
     },
     {
       "text": "中基归还光电",
@@ -6482,7 +6442,9 @@
     "mwuw4j7k-h7xnub",
     "mxlytcrl-lmupc7",
     "1797252819988-zaht8e",
-    "1797318320963-pn80z8"
+    "1797318320963-pn80z8",
+    "1797252333846-uo7mbl",
+    "1797252363256-nmg78x"
   ],
-  "updateTime": "2026/12/15 17:02:21"
+  "updateTime": "2026/12/15 17:02:25"
 }

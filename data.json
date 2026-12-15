@@ -4947,6 +4947,26 @@
       "id": "1797335273554-w81myu",
       "updatedAt": 1797335290160,
       "createdAt": 1797335022793
+    },
+    {
+      "text": "落实精朗订单",
+      "date": "2026-12-18",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797335852154-saai4o",
+      "updatedAt": 1797335852154,
+      "createdAt": 1797335602712
     }
   ],
   "workList": [],
@@ -6445,5 +6465,5 @@
     "1796114603643-uq8c59",
     "1797252349119-whua9k"
   ],
-  "updateTime": "2026/12/15 19:55:18"
+  "updateTime": "2026/12/15 19:57:34"
 }

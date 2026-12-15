@@ -4989,26 +4989,6 @@
       "createdAt": 1797294668237
     },
     {
-      "text": "中基下预测",
-      "date": "2026-12-15",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797318320963-pn80z8",
-      "updatedAt": 1797325335938,
-      "createdAt": 1797318077757
-    },
-    {
       "text": "精智达半导体询价",
       "date": "2026-12-15",
       "time": "",
@@ -6501,7 +6481,8 @@
     "mwuw4zdr-rfklu6",
     "mwuw4j7k-h7xnub",
     "mxlytcrl-lmupc7",
-    "1797252819988-zaht8e"
+    "1797252819988-zaht8e",
+    "1797318320963-pn80z8"
   ],
-  "updateTime": "2026/12/15 17:02:18"
+  "updateTime": "2026/12/15 17:02:21"
 }

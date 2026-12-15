@@ -4789,26 +4789,6 @@
       "createdAt": 1797222362065
     },
     {
-      "text": "吉祥云",
-      "date": "2026-12-15",
-      "time": "10:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797252349119-whua9k",
-      "updatedAt": 1797252354796,
-      "createdAt": 1797252112304
-    },
-    {
       "text": "中基归还光电",
       "date": "2026-12-18",
       "time": "",
@@ -6446,7 +6426,8 @@
     "1797252333846-uo7mbl",
     "1797252363256-nmg78x",
     "1797219107652-ai9jf8",
-    "1796114603643-uq8c59"
+    "1796114603643-uq8c59",
+    "1797252349119-whua9k"
   ],
-  "updateTime": "2026/12/15 19:48:37"
+  "updateTime": "2026/12/15 19:48:41"
 }

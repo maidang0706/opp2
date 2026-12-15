@@ -4967,6 +4967,26 @@
       "id": "1797327544402-w2qc24",
       "updatedAt": 1797327544402,
       "createdAt": 1797327294593
+    },
+    {
+      "text": "日月欣，吉祥云，华冠，长园视觉，爱为视",
+      "date": "2026-12-14",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": true,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": true,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797335273554-w81myu",
+      "updatedAt": 1797335273555,
+      "createdAt": 1797335022793
     }
   ],
   "workList": [],
@@ -6447,5 +6467,5 @@
     "1797252363256-nmg78x",
     "1797219107652-ai9jf8"
   ],
-  "updateTime": "2026/12/15 17:39:06"
+  "updateTime": "2026/12/15 19:47:55"
 }

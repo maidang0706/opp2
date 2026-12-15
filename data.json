@@ -4890,9 +4890,9 @@
     },
     {
       "text": "精智达半导体询价",
-      "date": "2026-12-15",
-      "time": "",
-      "isAllDay": true,
+      "date": "2026-12-16",
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4905,7 +4905,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1797321755238-g590yx",
-      "updatedAt": 1797321755238,
+      "updatedAt": 1797335332262,
       "createdAt": 1797321541485
     },
     {
@@ -6429,5 +6429,5 @@
     "1796114603643-uq8c59",
     "1797252349119-whua9k"
   ],
-  "updateTime": "2026/12/15 19:48:41"
+  "updateTime": "2026/12/15 19:48:54"
 }

@@ -5047,6 +5047,26 @@
       "id": "1797436812475-ghyrgn",
       "updatedAt": 1797436812475,
       "createdAt": 1797436562957
+    },
+    {
+      "text": "精朗询证函地址",
+      "date": "2026-12-17",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797436870090-0kbk48",
+      "updatedAt": 1797436870090,
+      "createdAt": 1797436628400
     }
   ],
   "workList": [],
@@ -6546,5 +6566,5 @@
     "1797252349119-whua9k",
     "1797253649802-qg2nhu"
   ],
-  "updateTime": "2026/12/17 00:00:31"
+  "updateTime": "2026/12/17 00:01:25"
 }

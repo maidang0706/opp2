@@ -5745,7 +5745,7 @@
       "borrowTimeText": "2026-12-14 20:39:09",
       "borrowTime": 1797251949000,
       "type": "售后领料",
-      "customer": "中基",
+      "customer": "襄阳中基",
       "items": [
         {
           "material": "",
@@ -5764,7 +5764,7 @@
       "done": false,
       "createdAt": 1797251975081,
       "id": "mxn9f7ah-d6gxhx",
-      "updatedAt": 1797251975081
+      "updatedAt": 1797428051444
     }
   ],
   "borrowColWidths": {
@@ -6506,5 +6506,5 @@
     "1797252349119-whua9k",
     "1797253649802-qg2nhu"
   ],
-  "updateTime": "2026/12/16 21:34:02"
+  "updateTime": "2026/12/16 21:34:18"
 }

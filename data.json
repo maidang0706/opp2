@@ -6136,24 +6136,6 @@
       "createdAt": 1796132174357,
       "id": "mx4qpzit-6lsleu",
       "updatedAt": 1796132174357
-    },
-    {
-      "name": "盛鑫",
-      "isNew": false,
-      "date": "2026-12-14",
-      "done": false,
-      "createdAt": 1797437974453,
-      "id": "mxqc5tbp-arrnqf",
-      "updatedAt": 1797437974453
-    },
-    {
-      "name": "长园视觉",
-      "isNew": false,
-      "date": "2026-12-14",
-      "done": false,
-      "createdAt": 1797437969455,
-      "id": "mxqc5pgv-538yib",
-      "updatedAt": 1797437969455
     }
   ],
   "roColWidths": {
@@ -6603,7 +6585,9 @@
     "1796114603643-uq8c59",
     "1797252349119-whua9k",
     "1797253649802-qg2nhu",
-    "1796568701782-2zn7s9"
+    "1796568701782-2zn7s9",
+    "mxqc5pgv-538yib",
+    "mxqc5tbp-arrnqf"
   ],
-  "updateTime": "2026/12/17 00:19:43"
+  "updateTime": "2026/12/17 00:19:53"
 }

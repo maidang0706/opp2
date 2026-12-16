@@ -4870,7 +4870,7 @@
     },
     {
       "text": "精智达半导体询价",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "09:00",
       "isAllDay": false,
       "isVisit": false,
@@ -4885,12 +4885,12 @@
       "done": false,
       "onlyDone": [],
       "id": "1797321755238-g590yx",
-      "updatedAt": 1797335332262,
+      "updatedAt": 1797436887872,
       "createdAt": 1797321541485
     },
     {
       "text": "襄阳中基价格错误模组处理",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4905,7 +4905,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1797327544402-w2qc24",
-      "updatedAt": 1797402720838,
+      "updatedAt": 1797436893173,
       "createdAt": 1797327294593
     },
     {
@@ -6566,5 +6566,5 @@
     "1797252349119-whua9k",
     "1797253649802-qg2nhu"
   ],
-  "updateTime": "2026/12/17 00:01:25"
+  "updateTime": "2026/12/17 00:01:45"
 }

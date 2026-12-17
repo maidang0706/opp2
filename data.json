@@ -4967,26 +4967,6 @@
       "id": "1797336035700-o55n42",
       "updatedAt": 1797336035700,
       "createdAt": 1797335784009
-    },
-    {
-      "text": "中基维修驱动器",
-      "date": "2026-12-17",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797437007581-yfwyud",
-      "updatedAt": 1797437007581,
-      "createdAt": 1797436757864
     }
   ],
   "workList": [],
@@ -6501,7 +6481,8 @@
     "1797436812475-ghyrgn",
     "1797436870090-0kbk48",
     "1797436956082-xjkfgk",
-    "1797497025708-1rtm63"
+    "1797497025708-1rtm63",
+    "1797437007581-yfwyud"
   ],
-  "updateTime": "2026/12/17 20:46:10"
+  "updateTime": "2026/12/17 21:04:02"
 }

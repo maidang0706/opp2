@@ -5012,27 +5012,6 @@
   "workList": [],
   "otherList": [
     {
-      "text": "做个对账软件",
-      "done": false,
-      "id": "mxbnpd91-fi7ggu",
-      "createdAt": 1796550367877,
-      "updatedAt": 1796550367877
-    },
-    {
-      "text": "做个行程记录软件，做个可以自动生成开车里程的软件",
-      "done": false,
-      "id": "mxbnpd91-b3chge",
-      "createdAt": 1796550366877,
-      "updatedAt": 1796550366877
-    },
-    {
-      "text": "做个交期的软件",
-      "done": false,
-      "id": "mxbnpd91-qflv7x",
-      "createdAt": 1796550365877,
-      "updatedAt": 1796550365877
-    },
-    {
       "text": "做个记每月消费的软件",
       "done": false,
       "id": "mxbnpd91-arf7ug",
@@ -6428,7 +6407,10 @@
     "mxbnpd91-ck9iy1",
     "mxbnpd92-qbi6wf",
     "mxbnpd91-of21ph",
-    "mvdxyp93-cqtcgh"
+    "mvdxyp93-cqtcgh",
+    "mxbnpd91-b3chge",
+    "mxbnpd91-qflv7x",
+    "mxbnpd91-fi7ggu"
   ],
-  "updateTime": "2026/12/17 21:24:17"
+  "updateTime": "2026/12/17 21:24:31"
 }

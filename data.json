@@ -5126,13 +5126,6 @@
       "updatedAt": 1796550368877
     },
     {
-      "text": "联赢到期1140",
-      "done": false,
-      "createdAt": 1796550361877,
-      "id": "mxbnpd91-of21ph",
-      "updatedAt": 1796550361877
-    },
-    {
       "text": "镜头组机可以把大理石和配件分开来做，或者集成商来做",
       "done": false,
       "createdAt": 1795962214483,
@@ -5222,13 +5215,6 @@
       "createdAt": 1790957912071,
       "id": "mvdxyp93-c2jnvd",
       "updatedAt": 1790957912071
-    },
-    {
-      "text": "亿纬定子落实合同",
-      "done": false,
-      "createdAt": 1790957889322,
-      "id": "mvdxyp93-cqtcgh",
-      "updatedAt": 1790957889322
     }
   ],
   "optimizeList": [
@@ -6440,7 +6426,9 @@
     "mxbnpd91-mqmllu",
     "mxbnpd92-l3bj3k",
     "mxbnpd91-ck9iy1",
-    "mxbnpd92-qbi6wf"
+    "mxbnpd92-qbi6wf",
+    "mxbnpd91-of21ph",
+    "mvdxyp93-cqtcgh"
   ],
-  "updateTime": "2026/12/17 21:23:53"
+  "updateTime": "2026/12/17 21:24:05"
 }

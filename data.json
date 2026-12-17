@@ -5338,6 +5338,14 @@
   ],
   "optimizeList": [
     {
+      "text": "手机看HTML文件还是不方便，看怎么做合适",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1797512829733,
+      "id": "mxrkq811-kf5xrr",
+      "updatedAt": 1797512829733
+    },
+    {
       "text": "如果选型表格里面有多个电机型号，怎么弄合适",
       "category": "XM方案",
       "done": false,
@@ -6524,5 +6532,5 @@
     "1797497025708-1rtm63",
     "1797437007581-yfwyud"
   ],
-  "updateTime": "2026/12/17 21:05:35"
+  "updateTime": "2026/12/17 21:07:14"
 }

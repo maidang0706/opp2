@@ -4987,26 +4987,6 @@
       "id": "1797437007581-yfwyud",
       "updatedAt": 1797437007581,
       "createdAt": 1797436757864
-    },
-    {
-      "text": "中基张港3D",
-      "date": "2026-12-17",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797497025708-1rtm63",
-      "updatedAt": 1797497025708,
-      "createdAt": 1797496772175
     }
   ],
   "workList": [],
@@ -6520,7 +6500,8 @@
     "1797436806198-dz1mue",
     "1797436812475-ghyrgn",
     "1797436870090-0kbk48",
-    "1797436956082-xjkfgk"
+    "1797436956082-xjkfgk",
+    "1797497025708-1rtm63"
   ],
-  "updateTime": "2026/12/17 20:28:52"
+  "updateTime": "2026/12/17 20:46:02"
 }

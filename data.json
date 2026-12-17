@@ -5119,39 +5119,11 @@
       "updatedAt": 1796550369878
     },
     {
-      "text": "选型变动记录如何记录",
-      "done": false,
-      "createdAt": 1796550369877,
-      "id": "mxbnpd91-2zwmgq",
-      "updatedAt": 1796550369877
-    },
-    {
-      "text": "汇艺要求发货驱动器接线方式放里面",
-      "done": false,
-      "createdAt": 1796550368878,
-      "id": "mxbnpd92-3r6ssn",
-      "updatedAt": 1796550368878
-    },
-    {
       "text": "汇艺要求发货驱动器接线方式放里面",
       "done": false,
       "createdAt": 1796550368877,
       "id": "mxbnpd91-4u1k2u",
       "updatedAt": 1796550368877
-    },
-    {
-      "text": "信诺49560",
-      "done": false,
-      "createdAt": 1796550367878,
-      "id": "mxbnpd92-9omter",
-      "updatedAt": 1796550367878
-    },
-    {
-      "text": "信诺49560",
-      "done": false,
-      "createdAt": 1796550367877,
-      "id": "mxbnpd91-nttg8k",
-      "updatedAt": 1796550367877
     },
     {
       "text": "诺盛豪5000",
@@ -6530,7 +6502,11 @@
     "1797436870090-0kbk48",
     "1797436956082-xjkfgk",
     "1797497025708-1rtm63",
-    "1797437007581-yfwyud"
+    "1797437007581-yfwyud",
+    "mxbnpd91-2zwmgq",
+    "mxbnpd92-3r6ssn",
+    "mxbnpd92-9omter",
+    "mxbnpd91-nttg8k"
   ],
-  "updateTime": "2026/12/17 21:07:14"
+  "updateTime": "2026/12/17 21:23:26"
 }

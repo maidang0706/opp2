@@ -5338,6 +5338,14 @@
   ],
   "optimizeList": [
     {
+      "text": "如果选型表格里面有多个电机型号，怎么弄合适",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1797510521724,
+      "id": "mxrjcr5w-li7s9h",
+      "updatedAt": 1797510521732
+    },
+    {
       "text": "个人工作台也做一下，财务记账，个人习惯等",
       "category": "XM方案",
       "done": false,
@@ -6514,5 +6522,5 @@
     "1797436870090-0kbk48",
     "1797436956082-xjkfgk"
   ],
-  "updateTime": "2026/12/17 16:44:02"
+  "updateTime": "2026/12/17 20:28:52"
 }

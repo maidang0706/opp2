@@ -5042,10 +5042,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1797436870090-0kbk48",
-      "updatedAt": 1797436870090,
+      "updatedAt": 1797481401074,
       "createdAt": 1797436628400
     },
     {
@@ -6589,5 +6589,5 @@
     "mxqc5pgv-538yib",
     "mxqc5tbp-arrnqf"
   ],
-  "updateTime": "2026/12/17 12:23:10"
+  "updateTime": "2026/12/17 12:23:25"
 }

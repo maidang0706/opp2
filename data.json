@@ -5012,34 +5012,6 @@
   "workList": [],
   "otherList": [
     {
-      "text": "做个记每月消费的软件",
-      "done": false,
-      "id": "mxbnpd91-arf7ug",
-      "createdAt": 1796550364877,
-      "updatedAt": 1796550364877
-    },
-    {
-      "text": "做个线马OPP软件",
-      "done": false,
-      "id": "mxbnpd91-o0tadk",
-      "createdAt": 1796550363877,
-      "updatedAt": 1796550363877
-    },
-    {
-      "text": "洗车",
-      "done": false,
-      "id": "mxbnpd91-1e9rbl",
-      "createdAt": 1796550362877,
-      "updatedAt": 1796550362877
-    },
-    {
-      "text": "改电信套餐",
-      "done": false,
-      "id": "mxbnpd91-m4ru3s",
-      "createdAt": 1796550361877,
-      "updatedAt": 1796550361877
-    },
-    {
       "text": "把驱动器资料存到IMA，用WORKBUDDY调用",
       "done": false,
       "createdAt": 1795955392114,
@@ -6410,7 +6382,11 @@
     "mvdxyp93-cqtcgh",
     "mxbnpd91-b3chge",
     "mxbnpd91-qflv7x",
-    "mxbnpd91-fi7ggu"
+    "mxbnpd91-fi7ggu",
+    "mxbnpd91-arf7ug",
+    "mxbnpd91-o0tadk",
+    "mxbnpd91-1e9rbl",
+    "mxbnpd91-m4ru3s"
   ],
-  "updateTime": "2026/12/17 21:24:31"
+  "updateTime": "2026/12/17 21:24:43"
 }

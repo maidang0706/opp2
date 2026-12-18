@@ -4584,26 +4584,6 @@
       "createdAt": 1796559695545
     },
     {
-      "text": "誉昊音圈选型",
-      "date": "2026-12-16",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796657185932-z5nhm3",
-      "updatedAt": 1797335316059,
-      "createdAt": 1796656948745
-    },
-    {
       "text": "小蔡的报销",
       "date": "2026-12-13",
       "time": "",
@@ -6386,7 +6366,8 @@
     "mxbnpd91-arf7ug",
     "mxbnpd91-o0tadk",
     "mxbnpd91-1e9rbl",
-    "mxbnpd91-m4ru3s"
+    "mxbnpd91-m4ru3s",
+    "1796657185932-z5nhm3"
   ],
-  "updateTime": "2026/12/17 22:12:17"
+  "updateTime": "2026/12/18 08:42:50"
 }

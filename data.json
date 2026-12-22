@@ -4989,6 +4989,26 @@
       "id": "1797649730659-xq6t47",
       "updatedAt": 1797825611749,
       "createdAt": 1797649486847
+    },
+    {
+      "text": "襄阳中基打卡",
+      "date": "2026-12-22",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797929390053-4uoy8i",
+      "updatedAt": 1797929390053,
+      "createdAt": 1797929138038
     }
   ],
   "workList": [],
@@ -6372,5 +6392,5 @@
     "1796657185932-z5nhm3",
     "1797512688214-lxspvj"
   ],
-  "updateTime": "2026/12/22 16:46:54"
+  "updateTime": "2026/12/22 16:49:52"
 }

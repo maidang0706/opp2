@@ -5009,6 +5009,26 @@
       "id": "1797929390053-4uoy8i",
       "updatedAt": 1797929390053,
       "createdAt": 1797929138038
+    },
+    {
+      "text": "问精智达半导体情况",
+      "date": "2026-12-23",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1797929406061-7auqdi",
+      "updatedAt": 1797929406061,
+      "createdAt": 1797929153141
     }
   ],
   "workList": [],
@@ -6392,5 +6412,5 @@
     "1796657185932-z5nhm3",
     "1797512688214-lxspvj"
   ],
-  "updateTime": "2026/12/22 16:49:52"
+  "updateTime": "2026/12/22 16:50:08"
 }

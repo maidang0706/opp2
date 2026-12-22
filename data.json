@@ -4971,26 +4971,6 @@
       "createdAt": 1797512481776
     },
     {
-      "text": "科瑞思彭工三动子图纸",
-      "date": "2026-12-21",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1797649730659-xq6t47",
-      "updatedAt": 1797825611749,
-      "createdAt": 1797649486847
-    },
-    {
       "text": "襄阳中基打卡",
       "date": "2026-12-22",
       "time": "",
@@ -6410,7 +6390,8 @@
     "mxbnpd91-1e9rbl",
     "mxbnpd91-m4ru3s",
     "1796657185932-z5nhm3",
-    "1797512688214-lxspvj"
+    "1797512688214-lxspvj",
+    "1797649730659-xq6t47"
   ],
-  "updateTime": "2026/12/22 16:50:08"
+  "updateTime": "2026/12/22 16:50:12"
 }

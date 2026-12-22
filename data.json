@@ -4666,7 +4666,7 @@
     },
     {
       "text": "中基派能现场补单",
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4677,11 +4677,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1797067032230-gdc1oc",
-      "updatedAt": 1797467545571,
+      "updatedAt": 1797929450945,
       "createdAt": 1797066781805
     },
     {
@@ -6393,5 +6393,5 @@
     "1797512688214-lxspvj",
     "1797649730659-xq6t47"
   ],
-  "updateTime": "2026/12/22 16:50:45"
+  "updateTime": "2026/12/22 16:50:53"
 }

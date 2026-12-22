@@ -3881,46 +3881,6 @@
       "createdAt": 1794749489859
     },
     {
-      "text": "我的组织架构现在是存在哪里",
-      "date": "2026-11-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795490500938-9upaq4",
-      "updatedAt": 1795490500938,
-      "createdAt": 1795490282884
-    },
-    {
-      "text": "中基软包老大徐新月，焊接封装孙超，二封王辉",
-      "date": "2026-11-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1795490589938-8xw4fs",
-      "updatedAt": 1795490589938,
-      "createdAt": 1795490372404
-    },
-    {
       "text": "约陈小鑫",
       "date": "2026-12-15",
       "time": "",
@@ -6334,7 +6294,9 @@
     "1797649730659-xq6t47",
     "1797321755238-g590yx",
     "1797177597232-3sd0yo",
-    "1796559947277-z8c9dm"
+    "1796559947277-z8c9dm",
+    "1795490589938-8xw4fs",
+    "1795490500938-9upaq4"
   ],
-  "updateTime": "2026/12/22 16:52:01"
+  "updateTime": "2026/12/22 16:52:44"
 }

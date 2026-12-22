@@ -4565,26 +4565,6 @@
       "createdAt": 1796550839345
     },
     {
-      "text": "艾文报价",
-      "date": "2026-12-07",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796559947277-z8c9dm",
-      "updatedAt": 1796559947277,
-      "createdAt": 1796559695545
-    },
-    {
       "text": "小蔡的报销",
       "date": "2026-12-13",
       "time": "",
@@ -6353,7 +6333,8 @@
     "1797512688214-lxspvj",
     "1797649730659-xq6t47",
     "1797321755238-g590yx",
-    "1797177597232-3sd0yo"
+    "1797177597232-3sd0yo",
+    "1796559947277-z8c9dm"
   ],
-  "updateTime": "2026/12/22 16:51:51"
+  "updateTime": "2026/12/22 16:52:01"
 }

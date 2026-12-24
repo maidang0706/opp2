@@ -5537,6 +5537,31 @@
       "createdAt": 1797251975081,
       "id": "mxn9f7ah-d6gxhx",
       "updatedAt": 1797428051444
+    },
+    {
+      "borrowTimeText": "2026-12-24 13:52:25",
+      "borrowTime": 1798091545000,
+      "type": "售后领料",
+      "customer": "深圳市中基自动化股份有限公司",
+      "items": [
+        {
+          "material": "高创龙门控制线",
+          "model": "MIC-CDHD2-CDHD2-20P-0.3",
+          "code": "D15010000002",
+          "qty": "3"
+        }
+      ],
+      "reason": "中基的雄韬项目模组（型号EL210-50-M6x3-L2700-B-ZJ-260233）没有配套的龙门控制线，特申请给客户补发，请领导审批！",
+      "receiver": "",
+      "address": "",
+      "needReturn": "否",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1798091786757,
+      "id": "my15fa4l-zo1mix",
+      "updatedAt": 1798091786757
     }
   ],
   "borrowColWidths": {
@@ -6322,5 +6347,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/23 10:43:02"
+  "updateTime": "2026/12/24 13:56:35"
 }

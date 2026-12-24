@@ -4506,7 +4506,7 @@
     },
     {
       "text": "中基CDHD-0102AEC的驱动器情况，给客户发232线",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4521,7 +4521,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796551091705-ts91fe",
-      "updatedAt": 1797929473856,
+      "updatedAt": 1798097301133,
       "createdAt": 1796550839345
     },
     {
@@ -4886,10 +4886,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1797929406061-7auqdi",
-      "updatedAt": 1797929406061,
+      "updatedAt": 1798097306616,
       "createdAt": 1797929153141
     },
     {
@@ -6347,5 +6347,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/24 13:56:35"
+  "updateTime": "2026/12/24 15:28:33"
 }

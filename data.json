@@ -4931,6 +4931,26 @@
       "id": "1797941290827-49xiem",
       "updatedAt": 1797941290827,
       "createdAt": 1797941046879
+    },
+    {
+      "text": "找誉辰的人了解盛鑫情况",
+      "date": "2026-12-24",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798098673918-k2u3i3",
+      "updatedAt": 1798098673918,
+      "createdAt": 1798098427092
     }
   ],
   "workList": [],
@@ -6347,5 +6367,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/24 15:28:49"
+  "updateTime": "2026/12/24 15:51:18"
 }

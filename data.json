@@ -5373,7 +5373,7 @@
       "done": false,
       "createdAt": 1795876982053,
       "id": "mx0isbvq-e3h2mq",
-      "updatedAt": 1795951596356,
+      "updatedAt": 1798118056729,
       "items": [
         {
           "material": "",
@@ -5385,7 +5385,7 @@
       "receiver": "孟博，17746378606",
       "needReturn": "是",
       "returnDate": "",
-      "isReturned": "否",
+      "isReturned": "是",
       "returnDetail": ""
     },
     {
@@ -6447,5 +6447,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/24 21:14:15"
+  "updateTime": "2026/12/24 21:14:25"
 }

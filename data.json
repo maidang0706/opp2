@@ -5131,6 +5131,26 @@
       "id": "1798372239566-q7w993",
       "updatedAt": 1798372239566,
       "createdAt": 1798371988104
+    },
+    {
+      "text": "确认中欣伺易的驱动器库存型号和数量",
+      "date": "2026-12-28",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798373396768-dpb9pu",
+      "updatedAt": 1798373396769,
+      "createdAt": 1798373178437
     }
   ],
   "workList": [],
@@ -6547,5 +6567,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/27 19:50:48"
+  "updateTime": "2026/12/27 20:10:39"
 }

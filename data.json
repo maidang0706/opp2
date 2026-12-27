@@ -5095,8 +5095,8 @@
     {
       "text": "襄阳中基对账问题",
       "date": "2026-12-28",
-      "time": "09:00",
-      "isAllDay": false,
+      "time": "",
+      "isAllDay": true,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -5109,7 +5109,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798372182647-zv6blk",
-      "updatedAt": 1798372182647,
+      "updatedAt": 1798372192192,
       "createdAt": 1798371927613
     }
   ],
@@ -6527,5 +6527,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/27 19:49:46"
+  "updateTime": "2026/12/27 19:49:55"
 }

@@ -4897,7 +4897,7 @@
       "createdAt": 1798374437890
     },
     {
-      "text": "中基方剑勇报价，周阳要PDF，李辉要盖章",
+      "text": "中基方剑勇报价，周阳要PDF，李辉要签字盖章",
       "date": "2026-12-28",
       "time": "09:00",
       "isAllDay": false,
@@ -4913,7 +4913,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798374698984-lgsgqe",
-      "updatedAt": 1798379301437,
+      "updatedAt": 1798379319094,
       "createdAt": 1798374436890
     },
     {
@@ -4975,26 +4975,6 @@
       "id": "1798375465020-wx165p",
       "updatedAt": 1798375465020,
       "createdAt": 1798375201476
-    },
-    {
-      "text": "李辉要的PDF签字",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798375489007-hpuzvt",
-      "updatedAt": 1798375527054,
-      "createdAt": 1798375223189
     },
     {
       "text": "问精朗楚能订单情况",
@@ -6577,7 +6557,8 @@
     "1798376401598-4n7uyn",
     "1798376447852-hsgiyl",
     "1798378226111-yngzg3",
-    "1798371807574-xno4ag"
+    "1798371807574-xno4ag",
+    "1798375489007-hpuzvt"
   ],
-  "updateTime": "2026/12/27 21:48:28"
+  "updateTime": "2026/12/27 21:48:44"
 }

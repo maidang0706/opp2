@@ -4833,46 +4833,6 @@
       "createdAt": 1798108878829
     },
     {
-      "text": "誉辰找盛鑫的人",
-      "date": "2026-12-25",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798114457349-gfhst6",
-      "updatedAt": 1798114457349,
-      "createdAt": 1798114212748
-    },
-    {
-      "text": "易胜德/日月欣",
-      "date": "2026-12-25",
-      "time": "15:00",
-      "isAllDay": false,
-      "isVisit": true,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798114474999-g2n3x9",
-      "updatedAt": 1798114478999,
-      "createdAt": 1798114228790
-    },
-    {
       "text": "福田的费用计算。",
       "date": "2026-12-24",
       "time": "",
@@ -6236,6 +6196,15 @@
       "createdAt": 1798377064039,
       "id": "my5v9rhj-nl7htz",
       "updatedAt": 1798377064039
+    },
+    {
+      "name": "盛鑫",
+      "isNew": false,
+      "date": "2026-12-28",
+      "done": false,
+      "createdAt": 1798377076490,
+      "id": "my5va13e-q1h9v3",
+      "updatedAt": 1798377076490
     }
   ],
   "roColWidths": {
@@ -6736,7 +6705,9 @@
     "1797253062555-gazpp0",
     "1798098673918-k2u3i3",
     "1797253037979-to12ck",
-    "1798114517477-g3xhe2"
+    "1798114517477-g3xhe2",
+    "1798114474999-g2n3x9",
+    "1798114457349-gfhst6"
   ],
-  "updateTime": "2026/12/27 21:11:16"
+  "updateTime": "2026/12/27 21:11:28"
 }

@@ -4813,7 +4813,7 @@
       "createdAt": 1797941046879
     },
     {
-      "text": "明年个人规划的分解\n抖音和视频号的更新软件。\n行业工艺和机型的软件制作。\nAI智能体的学习。",
+      "text": "抖音和视频号的更新软件。\n行业工艺和机型的软件制作。\nAI智能体的学习。",
       "date": "2026-12-24",
       "time": "",
       "isAllDay": true,
@@ -4829,7 +4829,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798109126149-2haiye",
-      "updatedAt": 1798377011614,
+      "updatedAt": 1798377033934,
       "createdAt": 1798108878829
     },
     {
@@ -5453,6 +5453,14 @@
     }
   ],
   "optimizeList": [
+    {
+      "text": "27指标分解HTML",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1798377026466,
+      "id": "my5v8yhu-mrt37d",
+      "updatedAt": 1798377026466
+    },
     {
       "text": "提成的HTML文件",
       "category": "XM方案",
@@ -6722,5 +6730,5 @@
     "1798098673918-k2u3i3",
     "1797253037979-to12ck"
   ],
-  "updateTime": "2026/12/27 21:10:22"
+  "updateTime": "2026/12/27 21:10:34"
 }

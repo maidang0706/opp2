@@ -4817,26 +4817,6 @@
       "createdAt": 1798366524996
     },
     {
-      "text": "中基周阳要的PDF",
-      "date": "2026-12-28",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798371807574-xno4ag",
-      "updatedAt": 1798371947895,
-      "createdAt": 1798371552005
-    },
-    {
       "text": "襄阳中基对账问题",
       "date": "2026-12-28",
       "time": "",
@@ -4917,10 +4897,10 @@
       "createdAt": 1798374437890
     },
     {
-      "text": "中基方剑勇报价，周阳要PDF",
+      "text": "中基方剑勇报价，周阳要PDF，李辉要盖章",
       "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "mid",
       "repeat": {
@@ -4933,7 +4913,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798374698984-lgsgqe",
-      "updatedAt": 1798379284231,
+      "updatedAt": 1798379301437,
       "createdAt": 1798374436890
     },
     {
@@ -6596,7 +6576,8 @@
     "1798376021128-12erok",
     "1798376401598-4n7uyn",
     "1798376447852-hsgiyl",
-    "1798378226111-yngzg3"
+    "1798378226111-yngzg3",
+    "1798371807574-xno4ag"
   ],
-  "updateTime": "2026/12/27 21:48:11"
+  "updateTime": "2026/12/27 21:48:28"
 }

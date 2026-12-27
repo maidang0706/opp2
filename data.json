@@ -4935,26 +4935,6 @@
       "createdAt": 1798374436890
     },
     {
-      "text": "卓誉线缆沟通",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798375142867-ttu4hp",
-      "updatedAt": 1798375142867,
-      "createdAt": 1798374886366
-    },
-    {
       "text": "中基赵志光选型模组行程多少",
       "date": "2026-12-28",
       "time": "09:00",
@@ -5035,46 +5015,6 @@
       "createdAt": 1798375223189
     },
     {
-      "text": "精朗收款汇报",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798376011732-u1xxcv",
-      "updatedAt": 1798376011732,
-      "createdAt": 1798375748366
-    },
-    {
-      "text": "捷佳伟创收款",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798376021128-12erok",
-      "updatedAt": 1798376021128,
-      "createdAt": 1798375755784
-    },
-    {
       "text": "问精朗楚能订单情况",
       "date": "2026-12-28",
       "time": "",
@@ -5133,26 +5073,6 @@
       "id": "1798376331366-pbt8kv",
       "updatedAt": 1798376345683,
       "createdAt": 1798376061129
-    },
-    {
-      "text": "思格要价格",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798376401598-4n7uyn",
-      "updatedAt": 1798376401598,
-      "createdAt": 1798376136633
     },
     {
       "text": "去捷佳伟创",
@@ -6708,7 +6628,11 @@
     "1798114457349-gfhst6",
     "1795960330042-hc4pyi",
     "1797335273554-w81myu",
-    "1797056010652-4grbaf"
+    "1797056010652-4grbaf",
+    "1798375142867-ttu4hp",
+    "1798376011732-u1xxcv",
+    "1798376021128-12erok",
+    "1798376401598-4n7uyn"
   ],
-  "updateTime": "2026/12/27 21:40:06"
+  "updateTime": "2026/12/27 21:40:19"
 }

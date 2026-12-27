@@ -5075,8 +5075,8 @@
     {
       "text": "中基周阳要的PDF",
       "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -5089,7 +5089,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798371807574-xno4ag",
-      "updatedAt": 1798371807574,
+      "updatedAt": 1798371947895,
       "createdAt": 1798371552005
     }
   ],
@@ -6507,5 +6507,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/27 19:43:30"
+  "updateTime": "2026/12/27 19:46:02"
 }

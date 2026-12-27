@@ -5311,6 +5311,26 @@
       "id": "1798376401598-4n7uyn",
       "updatedAt": 1798376401598,
       "createdAt": 1798376136633
+    },
+    {
+      "text": "去捷佳伟创",
+      "date": "2026-12-28",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798376447852-hsgiyl",
+      "updatedAt": 1798376447853,
+      "createdAt": 1798376179279
     }
   ],
   "workList": [],
@@ -6732,5 +6752,5 @@
     "1797512725607-r5bcbn",
     "1797253062555-gazpp0"
   ],
-  "updateTime": "2026/12/27 21:00:36"
+  "updateTime": "2026/12/27 21:00:49"
 }

@@ -4673,26 +4673,6 @@
       "createdAt": 1797222362065
     },
     {
-      "text": "确定去捷佳伟创时间",
-      "date": "2026-12-22",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797253037979-to12ck",
-      "updatedAt": 1797650760632,
-      "createdAt": 1797252796079
-    },
-    {
       "text": "每天一个教育小朋友技巧",
       "date": "2026-12-15",
       "time": "",
@@ -6731,7 +6711,8 @@
     "1797252774057-t29p2m",
     "1797512725607-r5bcbn",
     "1797253062555-gazpp0",
-    "1798098673918-k2u3i3"
+    "1798098673918-k2u3i3",
+    "1797253037979-to12ck"
   ],
-  "updateTime": "2026/12/27 21:01:30"
+  "updateTime": "2026/12/27 21:07:30"
 }

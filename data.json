@@ -4793,26 +4793,6 @@
       "createdAt": 1797335784009
     },
     {
-      "text": "思格要图纸",
-      "date": "2026-12-23",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797512725607-r5bcbn",
-      "updatedAt": 1797929493574,
-      "createdAt": 1797512481776
-    },
-    {
       "text": "问精智达半导体情况",
       "date": "2026-12-23",
       "time": "",
@@ -5331,6 +5311,26 @@
       "id": "1798376331366-pbt8kv",
       "updatedAt": 1798376345683,
       "createdAt": 1798376061129
+    },
+    {
+      "text": "思格要价格",
+      "date": "2026-12-28",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798376401598-4n7uyn",
+      "updatedAt": 1798376401598,
+      "createdAt": 1798376136633
     }
   ],
   "workList": [],
@@ -6748,7 +6748,8 @@
     "1797941591620-vyr3s5",
     "1797335852154-saai4o",
     "1797335862489-yeb6do",
-    "1797252774057-t29p2m"
+    "1797252774057-t29p2m",
+    "1797512725607-r5bcbn"
   ],
-  "updateTime": "2026/12/27 20:59:51"
+  "updateTime": "2026/12/27 21:00:06"
 }

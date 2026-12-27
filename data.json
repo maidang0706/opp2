@@ -5211,6 +5211,26 @@
       "id": "1798375142867-ttu4hp",
       "updatedAt": 1798375142867,
       "createdAt": 1798374886366
+    },
+    {
+      "text": "中基赵志光选型模组行程多少",
+      "date": "2026-12-28",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "mid",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798375411432-5pi89t",
+      "updatedAt": 1798375411432,
+      "createdAt": 1798375148902
     }
   ],
   "workList": [],
@@ -6627,5 +6647,5 @@
     "1797929390053-4uoy8i",
     "1797941591620-vyr3s5"
   ],
-  "updateTime": "2026/12/27 20:39:10"
+  "updateTime": "2026/12/27 20:43:33"
 }

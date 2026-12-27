@@ -3394,7 +3394,7 @@
     },
     {
       "text": "催款：卓誉，精朗，深圳中基，襄阳中基，捷佳伟创，誉辰，誉昊，中欣，艾文",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "time": "",
       "isAllDay": true,
       "isVisit": true,
@@ -3410,7 +3410,7 @@
       "onlyDone": [],
       "id": "1792068977043-131gin",
       "createdAt": 1792334784175,
-      "updatedAt": 1797941785542
+      "updatedAt": 1798376370763
     },
     {
       "text": "博滔动子选型",
@@ -4771,46 +4771,6 @@
       "id": "1797335273554-w81myu",
       "updatedAt": 1798114322371,
       "createdAt": 1797335022793
-    },
-    {
-      "text": "落实精朗订单",
-      "date": "2026-12-23",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797335852154-saai4o",
-      "updatedAt": 1797929460454,
-      "createdAt": 1797335602712
-    },
-    {
-      "text": "捷佳伟创催款",
-      "date": "2026-12-23",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1797335862489-yeb6do",
-      "updatedAt": 1797929464716,
-      "createdAt": 1797335611848
     },
     {
       "text": "联申达，科瑞思，誉昊，长园视觉，华冠",
@@ -6805,7 +6765,9 @@
     "1795490589938-8xw4fs",
     "1795490500938-9upaq4",
     "1797929390053-4uoy8i",
-    "1797941591620-vyr3s5"
+    "1797941591620-vyr3s5",
+    "1797335852154-saai4o",
+    "1797335862489-yeb6do"
   ],
-  "updateTime": "2026/12/27 20:59:12"
+  "updateTime": "2026/12/27 20:59:41"
 }

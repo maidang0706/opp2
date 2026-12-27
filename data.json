@@ -5232,6 +5232,26 @@
       "id": "1798376447852-hsgiyl",
       "updatedAt": 1798376447853,
       "createdAt": 1798376179279
+    },
+    {
+      "text": "黄宇泽大理石客户情况",
+      "date": "2026-12-28",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798378226111-yngzg3",
+      "updatedAt": 1798378232947,
+      "createdAt": 1798377976134
     }
   ],
   "workList": [],
@@ -6710,5 +6730,5 @@
     "1798114474999-g2n3x9",
     "1798114457349-gfhst6"
   ],
-  "updateTime": "2026/12/27 21:11:41"
+  "updateTime": "2026/12/27 21:30:42"
 }

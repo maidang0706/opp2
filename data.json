@@ -4917,26 +4917,6 @@
       "createdAt": 1798374436890
     },
     {
-      "text": "中基赵志光选型模组行程多少",
-      "date": "2026-12-28",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798375411432-5pi89t",
-      "updatedAt": 1798375411432,
-      "createdAt": 1798375148902
-    },
-    {
       "text": "誉昊出对账单",
       "date": "2026-12-28",
       "time": "09:00",
@@ -6558,7 +6538,8 @@
     "1798376447852-hsgiyl",
     "1798378226111-yngzg3",
     "1798371807574-xno4ag",
-    "1798375489007-hpuzvt"
+    "1798375489007-hpuzvt",
+    "1798375411432-5pi89t"
   ],
-  "updateTime": "2026/12/27 21:48:53"
+  "updateTime": "2026/12/27 21:49:04"
 }

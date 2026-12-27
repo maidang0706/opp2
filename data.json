@@ -4837,27 +4837,7 @@
       "createdAt": 1798371988104
     },
     {
-      "text": "确认中欣伺易的驱动器库存型号和数量",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798373396768-dpb9pu",
-      "updatedAt": 1798373396769,
-      "createdAt": 1798373178437
-    },
-    {
-      "text": "中欣报价",
+      "text": "和中欣电气确认驱动器是脉冲还是总线，中欣报价",
       "date": "2026-12-28",
       "time": "",
       "isAllDay": true,
@@ -4873,7 +4853,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798374689972-eljiy4",
-      "updatedAt": 1798374689972,
+      "updatedAt": 1798379383956,
       "createdAt": 1798374437890
     },
     {
@@ -6520,7 +6500,8 @@
     "1798371807574-xno4ag",
     "1798375489007-hpuzvt",
     "1798375411432-5pi89t",
-    "1798372182647-zv6blk"
+    "1798372182647-zv6blk",
+    "1798373396768-dpb9pu"
   ],
-  "updateTime": "2026/12/27 21:49:40"
+  "updateTime": "2026/12/27 21:49:54"
 }

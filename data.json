@@ -3934,10 +3934,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": false,
+      "done": true,
       "onlyDone": [],
       "id": "1795943296295-lltc7t",
-      "updatedAt": 1797055735261,
+      "updatedAt": 1798376472912,
       "createdAt": 1795943078509
     },
     {
@@ -4831,26 +4831,6 @@
       "id": "1797941290827-49xiem",
       "updatedAt": 1797941290827,
       "createdAt": 1797941046879
-    },
-    {
-      "text": "找誉辰的人了解盛鑫情况",
-      "date": "2026-12-24",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798098673918-k2u3i3",
-      "updatedAt": 1798098673918,
-      "createdAt": 1798098427092
     },
     {
       "text": "明年个人规划的分解\n线马提成做到工作台里面。\n抖音和视频号的更新软件。\n行业工艺和机型的软件制作。\nAI智能体的学习。",
@@ -6750,7 +6730,8 @@
     "1797335862489-yeb6do",
     "1797252774057-t29p2m",
     "1797512725607-r5bcbn",
-    "1797253062555-gazpp0"
+    "1797253062555-gazpp0",
+    "1798098673918-k2u3i3"
   ],
-  "updateTime": "2026/12/27 21:01:00"
+  "updateTime": "2026/12/27 21:01:16"
 }

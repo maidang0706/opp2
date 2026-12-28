@@ -5097,6 +5097,26 @@
       "id": "1798469007776-kwmovc",
       "updatedAt": 1798469072086,
       "createdAt": 1798468760376
+    },
+    {
+      "text": "做一个价格申请记录的HTML文件（加上折扣），放到工作台里面，再优化一下XM方案里面的价格明细页面，看怎么规划",
+      "date": "2027-01-01",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798474642593-a8t2y4",
+      "updatedAt": 1798474642593,
+      "createdAt": 1798474392016
     }
   ],
   "workList": [],
@@ -6634,5 +6654,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/28 23:13:57"
+  "updateTime": "2026/12/29 00:17:31"
 }

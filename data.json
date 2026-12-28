@@ -4876,6 +4876,26 @@
       "id": "1798376088538-a34lie",
       "updatedAt": 1798376088538,
       "createdAt": 1798375826794
+    },
+    {
+      "text": "艾贝特费用",
+      "date": "2026-12-28",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "high",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798439346959-z71jc5",
+      "updatedAt": 1798439346965,
+      "createdAt": 1798439104542
     }
   ],
   "workList": [],
@@ -6410,5 +6430,5 @@
     "1798374698984-lgsgqe",
     "1798366779421-bic0ad"
   ],
-  "updateTime": "2026/12/28 14:28:57"
+  "updateTime": "2026/12/28 14:29:12"
 }

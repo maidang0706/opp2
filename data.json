@@ -4961,8 +4961,8 @@
     {
       "text": "冠天的转债协议",
       "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4975,7 +4975,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798444334099-irbaer",
-      "updatedAt": 1798470155071,
+      "updatedAt": 1798470453156,
       "createdAt": 1798444096493
     },
     {
@@ -5021,8 +5021,8 @@
     {
       "text": "精朗订单处理",
       "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -5035,7 +5035,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798467853549-n9uzx3",
-      "updatedAt": 1798467853549,
+      "updatedAt": 1798470456505,
       "createdAt": 1798467602578
     },
     {
@@ -6634,5 +6634,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/28 23:07:29"
+  "updateTime": "2026/12/28 23:07:41"
 }

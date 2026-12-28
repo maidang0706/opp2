@@ -4960,9 +4960,9 @@
     },
     {
       "text": "冠天的转债协议",
-      "date": "2026-12-28",
-      "time": "21:00",
-      "isAllDay": false,
+      "date": "2026-12-29",
+      "time": "",
+      "isAllDay": true,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4975,7 +4975,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798444334099-irbaer",
-      "updatedAt": 1798467871191,
+      "updatedAt": 1798470155071,
       "createdAt": 1798444096493
     },
     {
@@ -6634,5 +6634,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/28 22:44:47"
+  "updateTime": "2026/12/28 23:02:40"
 }

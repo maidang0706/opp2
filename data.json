@@ -5016,6 +5016,26 @@
       "id": "1798444334099-irbaer",
       "updatedAt": 1798444334099,
       "createdAt": 1798444096493
+    },
+    {
+      "text": "对账应收把提成比例写上去，然后有按钮可以隐藏起来",
+      "date": "2026-12-28",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798447053908-unbiln",
+      "updatedAt": 1798447053908,
+      "createdAt": 1798446803883
     }
   ],
   "workList": [],
@@ -6550,5 +6570,5 @@
     "1798374698984-lgsgqe",
     "1798366779421-bic0ad"
   ],
-  "updateTime": "2026/12/28 16:35:45"
+  "updateTime": "2026/12/28 16:37:38"
 }

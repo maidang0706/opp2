@@ -5019,26 +5019,6 @@
       "createdAt": 1798449528568
     },
     {
-      "text": "查看配置增加修改功能，可以把之前没有的配置填写进去，但是要和生成的做区分",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798449913290-cl1a35",
-      "updatedAt": 1798449913290,
-      "createdAt": 1798449660161
-    },
-    {
       "text": "精朗订单处理",
       "date": "2026-12-29",
       "time": "",
@@ -5097,6 +5077,26 @@
       "id": "1798467906333-xd5act",
       "updatedAt": 1798467906333,
       "createdAt": 1798467658443
+    },
+    {
+      "text": "DDH",
+      "date": "2026-12-29",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798469007776-kwmovc",
+      "updatedAt": 1798469007776,
+      "createdAt": 1798468760376
     }
   ],
   "workList": [],
@@ -6631,7 +6631,8 @@
     "1798374698984-lgsgqe",
     "1798366779421-bic0ad",
     "1798375442571-2mlqvd",
-    "1798376088538-a34lie"
+    "1798376088538-a34lie",
+    "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/28 22:41:23"
+  "updateTime": "2026/12/28 22:43:38"
 }

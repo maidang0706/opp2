@@ -4492,8 +4492,8 @@
     {
       "text": "中基USB维修申请免费",
       "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "high",
       "repeat": {
@@ -4506,7 +4506,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1796551091705-ts91fe",
-      "updatedAt": 1798467811721,
+      "updatedAt": 1798470432582,
       "createdAt": 1796550839345
     },
     {
@@ -4801,8 +4801,8 @@
     {
       "text": "中欣报价",
       "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "mid",
       "repeat": {
@@ -4815,7 +4815,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798374689972-eljiy4",
-      "updatedAt": 1798467830535,
+      "updatedAt": 1798470440033,
       "createdAt": 1798374437890
     },
     {
@@ -5061,8 +5061,8 @@
     {
       "text": "何建远寄回模组",
       "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -5075,7 +5075,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798467906333-xd5act",
-      "updatedAt": 1798467906333,
+      "updatedAt": 1798470427838,
       "createdAt": 1798467658443
     },
     {
@@ -6634,5 +6634,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/28 23:02:57"
+  "updateTime": "2026/12/28 23:07:20"
 }

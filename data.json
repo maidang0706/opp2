@@ -5057,6 +5057,26 @@
       "id": "1798467853549-n9uzx3",
       "updatedAt": 1798467853549,
       "createdAt": 1798467602578
+    },
+    {
+      "text": "中基DDR调试",
+      "date": "2026-12-29",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798467892875-b5vkw6",
+      "updatedAt": 1798467892875,
+      "createdAt": 1798467645280
     }
   ],
   "workList": [],
@@ -6593,5 +6613,5 @@
     "1798375442571-2mlqvd",
     "1798376088538-a34lie"
   ],
-  "updateTime": "2026/12/28 22:24:45"
+  "updateTime": "2026/12/28 22:25:02"
 }

@@ -4899,10 +4899,10 @@
     },
     {
       "text": "卓誉线缆",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
+      "date": "2026-12-29",
+      "time": "09:00",
+      "isAllDay": false,
+      "isVisit": true,
       "priority": "high",
       "repeat": {
         "type": 0,
@@ -4914,7 +4914,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798439353924-mjg4a6",
-      "updatedAt": 1798439353924,
+      "updatedAt": 1798467799974,
       "createdAt": 1798439120512
     },
     {
@@ -6610,5 +6610,5 @@
     "1798374698984-lgsgqe",
     "1798366779421-bic0ad"
   ],
-  "updateTime": "2026/12/28 22:23:11"
+  "updateTime": "2026/12/28 22:23:23"
 }

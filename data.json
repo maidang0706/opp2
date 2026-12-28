@@ -4820,7 +4820,7 @@
     },
     {
       "text": "追中基上周借出的线缆订单，襄阳中基对账问题",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4835,28 +4835,8 @@
       "done": false,
       "onlyDone": [],
       "id": "1798375465020-wx165p",
-      "updatedAt": 1798437899604,
+      "updatedAt": 1798467840645,
       "createdAt": 1798375201476
-    },
-    {
-      "text": "问精朗楚能订单情况",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798376088538-a34lie",
-      "updatedAt": 1798376088538,
-      "createdAt": 1798375826794
     },
     {
       "text": "艾贝特费用",
@@ -5057,6 +5037,26 @@
       "id": "1798449913290-cl1a35",
       "updatedAt": 1798449913290,
       "createdAt": 1798449660161
+    },
+    {
+      "text": "精朗订单处理",
+      "date": "2026-12-29",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798467853549-n9uzx3",
+      "updatedAt": 1798467853549,
+      "createdAt": 1798467602578
     }
   ],
   "workList": [],
@@ -6590,7 +6590,8 @@
     "1798382013728-gsyk3z",
     "1798374698984-lgsgqe",
     "1798366779421-bic0ad",
-    "1798375442571-2mlqvd"
+    "1798375442571-2mlqvd",
+    "1798376088538-a34lie"
   ],
-  "updateTime": "2026/12/28 22:24:00"
+  "updateTime": "2026/12/28 22:24:18"
 }

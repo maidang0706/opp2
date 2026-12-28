@@ -4940,7 +4940,7 @@
     },
     {
       "text": "中基线缆订单下预测",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4955,14 +4955,14 @@
       "done": false,
       "onlyDone": [],
       "id": "1798443625910-dpt1xn",
-      "updatedAt": 1798443625910,
+      "updatedAt": 1798467861443,
       "createdAt": 1798443376306
     },
     {
       "text": "冠天的转债协议",
       "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
+      "time": "21:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4975,7 +4975,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798444334099-irbaer",
-      "updatedAt": 1798444334099,
+      "updatedAt": 1798467871191,
       "createdAt": 1798444096493
     },
     {
@@ -6593,5 +6593,5 @@
     "1798375442571-2mlqvd",
     "1798376088538-a34lie"
   ],
-  "updateTime": "2026/12/28 22:24:18"
+  "updateTime": "2026/12/28 22:24:31"
 }

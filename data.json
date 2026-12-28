@@ -4818,26 +4818,6 @@
       "createdAt": 1798366524996
     },
     {
-      "text": "和中欣电气确认驱动器是脉冲还是总线",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1798372239566-q7w993",
-      "updatedAt": 1798437882603,
-      "createdAt": 1798371988104
-    },
-    {
       "text": "中欣报价",
       "date": "2026-12-28",
       "time": "",
@@ -4936,26 +4916,6 @@
       "id": "1798376088538-a34lie",
       "updatedAt": 1798376088538,
       "createdAt": 1798375826794
-    },
-    {
-      "text": "看小蔡和小黄的预测HTML",
-      "date": "2026-12-28",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1798376233705-859cym",
-      "updatedAt": 1798437873960,
-      "createdAt": 1798375974615
     },
     {
       "text": "答复丹宁提成",
@@ -6503,7 +6463,9 @@
     "1798375411432-5pi89t",
     "1798372182647-zv6blk",
     "1798373396768-dpb9pu",
-    "1798376331366-pbt8kv"
+    "1798376331366-pbt8kv",
+    "1798372239566-q7w993",
+    "1798376233705-859cym"
   ],
-  "updateTime": "2026/12/28 14:25:46"
+  "updateTime": "2026/12/28 14:28:42"
 }

@@ -4700,7 +4700,7 @@
     },
     {
       "text": "处理中基线缆型号下错问题",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4715,7 +4715,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1797939038396-jivmog",
-      "updatedAt": 1798376420007,
+      "updatedAt": 1798546660782,
       "createdAt": 1797938791100
     },
     {
@@ -5137,6 +5137,26 @@
       "id": "1798534611976-34tsvv",
       "updatedAt": 1798534611976,
       "createdAt": 1798534359366
+    },
+    {
+      "text": "确认中基驱动器修好时间",
+      "date": "2026-12-30",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798546653321-w21y9r",
+      "updatedAt": 1798546653321,
+      "createdAt": 1798546401822
     }
   ],
   "workList": [],
@@ -6676,5 +6696,5 @@
     "1798443625910-dpt1xn",
     "1796551091705-ts91fe"
   ],
-  "updateTime": "2026/12/29 20:02:31"
+  "updateTime": "2026/12/29 20:17:42"
 }

@@ -4490,26 +4490,6 @@
       "updatedAt": 1796550319877
     },
     {
-      "text": "中基USB维修申请免费",
-      "date": "2026-12-29",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1796551091705-ts91fe",
-      "updatedAt": 1798470432582,
-      "createdAt": 1796550839345
-    },
-    {
       "text": "小蔡的报销",
       "date": "2026-12-13",
       "time": "",
@@ -6693,7 +6673,8 @@
     "1798375442571-2mlqvd",
     "1798376088538-a34lie",
     "1798449913290-cl1a35",
-    "1798443625910-dpt1xn"
+    "1798443625910-dpt1xn",
+    "1796551091705-ts91fe"
   ],
-  "updateTime": "2026/12/29 19:23:59"
+  "updateTime": "2026/12/29 19:24:07"
 }

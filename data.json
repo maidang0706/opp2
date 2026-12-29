@@ -5117,6 +5117,26 @@
       "id": "1798474642593-a8t2y4",
       "updatedAt": 1798474642593,
       "createdAt": 1798474392016
+    },
+    {
+      "text": "亿顶的新客户申请",
+      "date": "2026-12-29",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798510905643-ytfdce",
+      "updatedAt": 1798510905643,
+      "createdAt": 1798510648098
     }
   ],
   "workList": [
@@ -6711,5 +6731,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/29 10:21:35"
+  "updateTime": "2026/12/29 10:21:48"
 }

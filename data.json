@@ -5137,6 +5137,26 @@
       "id": "1798510905643-ytfdce",
       "updatedAt": 1798510905643,
       "createdAt": 1798510648098
+    },
+    {
+      "text": "重复的事件的重复标志不要放到最后面，根本看不清",
+      "date": "2027-01-01",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798526480133-evt9ei",
+      "updatedAt": 1798526480133,
+      "createdAt": 1798526231604
     }
   ],
   "workList": [],
@@ -6674,5 +6694,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/29 14:40:56"
+  "updateTime": "2026/12/29 14:41:32"
 }

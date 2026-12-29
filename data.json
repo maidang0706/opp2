@@ -4959,46 +4959,6 @@
       "createdAt": 1798449528568
     },
     {
-      "text": "中基DDR调试",
-      "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1798467892875-b5vkw6",
-      "updatedAt": 1798546667883,
-      "createdAt": 1798467645280
-    },
-    {
-      "text": "何建远寄回模组",
-      "date": "2026-12-29",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1798467906333-xd5act",
-      "updatedAt": 1798543400913,
-      "createdAt": 1798467658443
-    },
-    {
       "text": "DDH",
       "date": "2026-12-30",
       "time": "",
@@ -6656,7 +6616,9 @@
     "1798443625910-dpt1xn",
     "1796551091705-ts91fe",
     "1798374689972-eljiy4",
-    "1798467853549-n9uzx3"
+    "1798467853549-n9uzx3",
+    "1798467906333-xd5act",
+    "1798467892875-b5vkw6"
   ],
-  "updateTime": "2026/12/29 20:18:03"
+  "updateTime": "2026/12/29 20:18:14"
 }

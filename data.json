@@ -4879,8 +4879,8 @@
       "createdAt": 1798439120512
     },
     {
-      "text": "去捷佳伟创",
-      "date": "2026-12-29",
+      "text": "捷佳伟创问情况",
+      "date": "2026-12-31",
       "time": "14:00",
       "isAllDay": false,
       "isVisit": true,
@@ -4892,10 +4892,10 @@
         "end": ""
       },
       "isWeekTodo": false,
-      "done": true,
+      "done": false,
       "onlyDone": [],
       "id": "1798439363522-nf5and",
-      "updatedAt": 1798543366884,
+      "updatedAt": 1798543386523,
       "createdAt": 1798439119512
     },
     {
@@ -6714,5 +6714,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/29 19:23:00"
+  "updateTime": "2026/12/29 19:23:12"
 }

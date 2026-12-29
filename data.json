@@ -4779,26 +4779,6 @@
       "createdAt": 1798108898230
     },
     {
-      "text": "中欣报价",
-      "date": "2026-12-29",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "mid",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1798374689972-eljiy4",
-      "updatedAt": 1798504074577,
-      "createdAt": 1798374437890
-    },
-    {
       "text": "襄阳中基对账问题",
       "date": "2026-12-30",
       "time": "",
@@ -4979,26 +4959,6 @@
       "createdAt": 1798449528568
     },
     {
-      "text": "精朗订单处理，研发出了PDF",
-      "date": "2026-12-29",
-      "time": "09:00",
-      "isAllDay": false,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "1798467853549-n9uzx3",
-      "updatedAt": 1798504124195,
-      "createdAt": 1798467602578
-    },
-    {
       "text": "中基DDR调试",
       "date": "2026-12-29",
       "time": "",
@@ -5080,7 +5040,7 @@
     },
     {
       "text": "亿顶的新客户申请",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -5095,7 +5055,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798510905643-ytfdce",
-      "updatedAt": 1798510905643,
+      "updatedAt": 1798546673334,
       "createdAt": 1798510648098
     },
     {
@@ -6694,7 +6654,9 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35",
     "1798443625910-dpt1xn",
-    "1796551091705-ts91fe"
+    "1796551091705-ts91fe",
+    "1798374689972-eljiy4",
+    "1798467853549-n9uzx3"
   ],
-  "updateTime": "2026/12/29 20:17:52"
+  "updateTime": "2026/12/29 20:18:03"
 }

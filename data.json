@@ -5157,6 +5157,26 @@
       "id": "1798526480133-evt9ei",
       "updatedAt": 1798526480133,
       "createdAt": 1798526231604
+    },
+    {
+      "text": "解决手机热点XM方案同步不了的问题",
+      "date": "2026-12-29",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798534611976-34tsvv",
+      "updatedAt": 1798534611976,
+      "createdAt": 1798534359366
     }
   ],
   "workList": [],
@@ -6694,5 +6714,5 @@
     "1798376088538-a34lie",
     "1798449913290-cl1a35"
   ],
-  "updateTime": "2026/12/29 16:52:11"
+  "updateTime": "2026/12/29 16:57:01"
 }

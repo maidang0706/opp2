@@ -4939,26 +4939,6 @@
       "createdAt": 1798439132631
     },
     {
-      "text": "中基线缆订单下预测",
-      "date": "2026-12-29",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798443625910-dpt1xn",
-      "updatedAt": 1798467861443,
-      "createdAt": 1798443376306
-    },
-    {
       "text": "冠天的转债协议",
       "date": "2026-12-30",
       "time": "09:00",
@@ -6712,7 +6692,8 @@
     "1798366779421-bic0ad",
     "1798375442571-2mlqvd",
     "1798376088538-a34lie",
-    "1798449913290-cl1a35"
+    "1798449913290-cl1a35",
+    "1798443625910-dpt1xn"
   ],
-  "updateTime": "2026/12/29 19:23:50"
+  "updateTime": "2026/12/29 19:23:59"
 }

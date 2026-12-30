@@ -5117,6 +5117,26 @@
       "id": "1798546826055-e5vcql",
       "updatedAt": 1798547661173,
       "createdAt": 1798546575594
+    },
+    {
+      "text": "找易总帮忙要快递回签单",
+      "date": "2027-01-01",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798622208042-bza8lo",
+      "updatedAt": 1798622208042,
+      "createdAt": 1798621958530
     }
   ],
   "workList": [],
@@ -6685,5 +6705,5 @@
     "1798467906333-xd5act",
     "1798467892875-b5vkw6"
   ],
-  "updateTime": "2026/12/30 17:14:29"
+  "updateTime": "2026/12/30 17:16:58"
 }

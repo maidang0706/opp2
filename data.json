@@ -5764,6 +5764,31 @@
       "createdAt": 1798091786757,
       "id": "my15fa4l-zo1mix",
       "updatedAt": 1798091786757
+    },
+    {
+      "borrowTimeText": "2026-12-30 17:10:47",
+      "borrowTime": 1798621847000,
+      "type": "借出",
+      "customer": "深圳市中欣科技有限公司",
+      "items": [
+        {
+          "material": "单滑块",
+          "model": "单滑块 EGH20CAZ0C HIWIN",
+          "code": "111100300211",
+          "qty": "4"
+        }
+      ],
+      "reason": "客户现场有一条模组，型号EL170-50-M4-L3780-B-ZXKJ-260027，在终端现场出现滑块损坏的情况，客户急需处理，特申请给客户寄4个滑块，后面补单处理。",
+      "receiver": "王泽锡 15539537360 广东江门市蓬江区白沙街道江门亿都半导体有限公司(高沙三街)高沙三街16号",
+      "address": "",
+      "needReturn": "是",
+      "returnDate": "",
+      "isReturned": "否",
+      "returnDetail": "",
+      "done": false,
+      "createdAt": 1798622065487,
+      "id": "my9x4ztb-logxt0",
+      "updatedAt": 1798622065487
     }
   ],
   "borrowColWidths": {
@@ -6660,5 +6685,5 @@
     "1798467906333-xd5act",
     "1798467892875-b5vkw6"
   ],
-  "updateTime": "2026/12/30 15:50:05"
+  "updateTime": "2026/12/30 17:14:29"
 }

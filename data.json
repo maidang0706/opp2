@@ -4921,7 +4921,7 @@
     },
     {
       "text": "对账应收把提成比例写上去，然后有按钮可以隐藏起来",
-      "date": "2026-12-28",
+      "date": "2027-01-01",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4936,12 +4936,12 @@
       "done": false,
       "onlyDone": [],
       "id": "1798447053908-unbiln",
-      "updatedAt": 1798447053908,
+      "updatedAt": 1798633605381,
       "createdAt": 1798446803883
     },
     {
       "text": "怎么实现申请价格的时候看到之前的成交记录，在XM方案里面",
-      "date": "2026-12-28",
+      "date": "2027-01-01",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4956,7 +4956,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798449778777-uz4g3w",
-      "updatedAt": 1798526427900,
+      "updatedAt": 1798633609842,
       "createdAt": 1798449528568
     },
     {
@@ -6747,5 +6747,5 @@
     "1798467892875-b5vkw6",
     "1798546813162-qnyaj8"
   ],
-  "updateTime": "2026/12/30 20:26:41"
+  "updateTime": "2026/12/30 20:26:51"
 }

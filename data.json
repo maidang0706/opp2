@@ -4701,9 +4701,9 @@
     },
     {
       "text": "处理中基线缆型号下错问题",
-      "date": "2026-12-30",
-      "time": "",
-      "isAllDay": true,
+      "date": "2026-12-31",
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -4716,7 +4716,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1797939038396-jivmog",
-      "updatedAt": 1798546660782,
+      "updatedAt": 1798633563839,
       "createdAt": 1797938791100
     },
     {
@@ -6747,5 +6747,5 @@
     "1798467892875-b5vkw6",
     "1798546813162-qnyaj8"
   ],
-  "updateTime": "2026/12/30 20:25:55"
+  "updateTime": "2026/12/30 20:26:07"
 }

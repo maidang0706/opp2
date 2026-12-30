@@ -5137,6 +5137,26 @@
       "id": "1798622208042-bza8lo",
       "updatedAt": 1798622208042,
       "createdAt": 1798621958530
+    },
+    {
+      "text": "确认中基库存模组EL210-50-M4-L2400-B-ZJ可否用掉",
+      "date": "2026-12-31",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798633325724-wotjf7",
+      "updatedAt": 1798633325724,
+      "createdAt": 1798633066925
     }
   ],
   "workList": [],
@@ -6705,5 +6725,5 @@
     "1798467906333-xd5act",
     "1798467892875-b5vkw6"
   ],
-  "updateTime": "2026/12/30 17:16:58"
+  "updateTime": "2026/12/30 20:22:07"
 }

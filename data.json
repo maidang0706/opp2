@@ -5218,6 +5218,26 @@
       "id": "1798638392172-v2ufu6",
       "updatedAt": 1798638392172,
       "createdAt": 1798638136348
+    },
+    {
+      "text": "中欣送上银滑块和誉昊申请打折打电话晁总",
+      "date": "2026-12-31",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798638453063-4uss94",
+      "updatedAt": 1798638453063,
+      "createdAt": 1798638193574
     }
   ],
   "workList": [],
@@ -6787,5 +6807,5 @@
     "1798467892875-b5vkw6",
     "1798546813162-qnyaj8"
   ],
-  "updateTime": "2026/12/30 21:46:40"
+  "updateTime": "2026/12/30 21:47:38"
 }

@@ -5081,9 +5081,9 @@
     },
     {
       "text": "答复精朗交期",
-      "date": "2026-12-30",
-      "time": "",
-      "isAllDay": true,
+      "date": "2026-12-31",
+      "time": "09:00",
+      "isAllDay": false,
       "isVisit": false,
       "priority": "low",
       "repeat": {
@@ -5096,7 +5096,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798546826055-e5vcql",
-      "updatedAt": 1798547661173,
+      "updatedAt": 1798633551464,
       "createdAt": 1798546575594
     },
     {
@@ -6747,5 +6747,5 @@
     "1798467892875-b5vkw6",
     "1798546813162-qnyaj8"
   ],
-  "updateTime": "2026/12/30 20:25:03"
+  "updateTime": "2026/12/30 20:25:55"
 }

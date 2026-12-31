@@ -5238,6 +5238,26 @@
       "id": "1798638453063-4uss94",
       "updatedAt": 1798638453063,
       "createdAt": 1798638193574
+    },
+    {
+      "text": "赖海生",
+      "date": "2026-12-31",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798699264172-oprwlj",
+      "updatedAt": 1798699264172,
+      "createdAt": 1798699000705
     }
   ],
   "workList": [
@@ -6864,5 +6884,5 @@
     "1798467892875-b5vkw6",
     "1798546813162-qnyaj8"
   ],
-  "updateTime": "2026/12/31 14:40:55"
+  "updateTime": "2026/12/31 14:41:06"
 }

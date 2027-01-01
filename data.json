@@ -5253,6 +5253,14 @@
   ],
   "optimizeList": [
     {
+      "text": "数据统计页面要重新做",
+      "category": "XM方案",
+      "done": false,
+      "createdAt": 1798816354989,
+      "id": "myd4tajx-jdz8e1",
+      "updatedAt": 1798816354989
+    },
+    {
       "text": "重复的事件的重复标志不要放到最后面，根本看不清",
       "done": false,
       "createdAt": 1798810415680,
@@ -6709,5 +6717,5 @@
     "mxbnpd92-n92vjn",
     "mxbnpd91-4u1k2u"
   ],
-  "updateTime": "2027/1/1 23:06:34"
+  "updateTime": "2027/1/1 23:12:44"
 }

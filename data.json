@@ -5266,32 +5266,11 @@
       "updatedAt": 1790957921801
     },
     {
-      "text": "中基李辉注油嘴问题",
-      "done": false,
-      "createdAt": 1790957918154,
-      "id": "mybocsf3-ey85h9",
-      "updatedAt": 1790957918154
-    },
-    {
       "text": "约葛超",
       "done": false,
       "createdAt": 1790957912071,
       "id": "mvdxyp93-c2jnvd",
       "updatedAt": 1790957912071
-    },
-    {
-      "text": "整理艾贝特费用",
-      "done": false,
-      "createdAt": 1790957909022,
-      "id": "mybocsf3-u1f9qe",
-      "updatedAt": 1790957909022
-    },
-    {
-      "text": "亿纬定子落实合同",
-      "done": false,
-      "createdAt": 1790957889322,
-      "id": "mybocsf3-84tyzo",
-      "updatedAt": 1790957889322
     }
   ],
   "optimizeList": [
@@ -6741,7 +6720,10 @@
     "mybocsf3-1lp197",
     "mvdxyp93-njqeq6",
     "mvdxyp93-qtwtfs",
-    "mybocsf3-iau8eu"
+    "mybocsf3-iau8eu",
+    "mybocsf3-u1f9qe",
+    "mybocsf3-84tyzo",
+    "mybocsf3-ey85h9"
   ],
-  "updateTime": "2027/1/1 21:48:37"
+  "updateTime": "2027/1/1 21:48:58"
 }

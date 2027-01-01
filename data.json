@@ -5593,14 +5593,6 @@
   ],
   "optimizeList": [
     {
-      "text": "27指标分解HTML",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1798377026466,
-      "id": "my5v8yhu-mrt37d",
-      "updatedAt": 1798377026466
-    },
-    {
       "text": "提成的HTML文件",
       "category": "XM方案",
       "done": false,
@@ -7005,7 +6997,8 @@
     "1798633325724-wotjf7",
     "1798638392172-v2ufu6",
     "1798638453063-4uss94",
-    "1798439380864-jdyupl"
+    "1798439380864-jdyupl",
+    "my5v8yhu-mrt37d"
   ],
-  "updateTime": "2027/1/1 21:23:01"
+  "updateTime": "2027/1/1 21:23:15"
 }

@@ -4877,26 +4877,6 @@
       "createdAt": 1798444096493
     },
     {
-      "text": "对账应收把提成比例写上去，然后有按钮可以隐藏起来",
-      "date": "2027-01-01",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "low",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": false,
-      "onlyDone": [],
-      "id": "1798447053908-unbiln",
-      "updatedAt": 1798633605381,
-      "createdAt": 1798446803883
-    },
-    {
       "text": "怎么实现申请价格的时候看到之前的成交记录，在XM方案里面",
       "date": "2027-01-01",
       "time": "",
@@ -5438,6 +5418,14 @@
     }
   ],
   "optimizeList": [
+    {
+      "text": "对账应收把提成比例写上去，然后有按钮可以隐藏起来",
+      "done": false,
+      "createdAt": 1798810404439,
+      "category": "无",
+      "id": "myd19r2v-f7j4v7",
+      "updatedAt": 1798810404439
+    },
     {
       "text": "提成的HTML文件",
       "category": "XM方案",
@@ -6844,7 +6832,8 @@
     "1798638392172-v2ufu6",
     "1798638453063-4uss94",
     "1798439380864-jdyupl",
-    "my5v8yhu-mrt37d"
+    "my5v8yhu-mrt37d",
+    "1798447053908-unbiln"
   ],
-  "updateTime": "2027/1/1 21:31:29"
+  "updateTime": "2027/1/1 21:33:27"
 }

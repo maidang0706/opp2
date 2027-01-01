@@ -5133,20 +5133,6 @@
   ],
   "habitList": [
     {
-      "text": "选型变动记录如何记录",
-      "done": false,
-      "createdAt": 1796550369878,
-      "id": "mxbnpd92-n92vjn",
-      "updatedAt": 1796550369878
-    },
-    {
-      "text": "汇艺要求发货驱动器接线方式放里面",
-      "done": false,
-      "createdAt": 1796550368877,
-      "id": "mxbnpd91-4u1k2u",
-      "updatedAt": 1796550368877
-    },
-    {
       "text": "镜头组机可以把大理石和配件分开来做，或者集成商来做",
       "done": false,
       "createdAt": 1795962214483,
@@ -6699,7 +6685,9 @@
     "mybocsf3-ix4rwl",
     "mybocsf3-d608h6",
     "mvdxyp93-sembip",
-    "mybocsf3-trwr8u"
+    "mybocsf3-trwr8u",
+    "mxbnpd92-n92vjn",
+    "mxbnpd91-4u1k2u"
   ],
-  "updateTime": "2027/1/1 21:49:48"
+  "updateTime": "2027/1/1 21:50:00"
 }

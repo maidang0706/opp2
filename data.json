@@ -5082,13 +5082,6 @@
   "workList": [],
   "otherList": [
     {
-      "text": "客户合同转到workbuddy-回传合同，订单交期，是否交货",
-      "done": false,
-      "createdAt": 1791127841341,
-      "id": "mybocsf3-0gf1tx",
-      "updatedAt": 1791127841341
-    },
-    {
       "text": "把微信收藏的内容全部转到IMA里面",
       "done": false,
       "createdAt": 1790958091354,
@@ -6789,7 +6782,8 @@
     "1798526480133-evt9ei",
     "1798699264172-oprwlj",
     "mwozqo4w-oz1832",
-    "mx1tgxgy-uga3e0"
+    "mx1tgxgy-uga3e0",
+    "mybocsf3-0gf1tx"
   ],
-  "updateTime": "2027/1/1 21:48:03"
+  "updateTime": "2027/1/1 21:48:10"
 }

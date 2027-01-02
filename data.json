@@ -5381,14 +5381,6 @@
       "updatedAt": 1795959825579
     },
     {
-      "text": "周末的代办事项可否新建一个页面来写",
-      "category": "XM代办",
-      "done": false,
-      "createdAt": 1795572220070,
-      "id": "mwvhc812-ayzg63",
-      "updatedAt": 1795572220070
-    },
-    {
       "text": "把生日加进来",
       "category": "XM代办",
       "done": false,
@@ -6673,7 +6665,8 @@
     "myd19w26-hf9guw",
     "mwuw3jqb-umht82",
     "mwuw5fp9-hxbs8x",
-    "mwuw5qa8-h3wk8m"
+    "mwuw5qa8-h3wk8m",
+    "mwvhc812-ayzg63"
   ],
-  "updateTime": "2027/1/2 15:57:34"
+  "updateTime": "2027/1/2 16:01:00"
 }

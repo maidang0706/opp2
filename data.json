@@ -5322,14 +5322,6 @@
       "updatedAt": 1798377000261
     },
     {
-      "text": "手机看HTML文件还是不方便，看怎么做合适",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1797512829733,
-      "id": "mxrkq811-kf5xrr",
-      "updatedAt": 1797512829733
-    },
-    {
       "text": "如果选型表格里面有多个电机型号，怎么弄合适",
       "category": "XM方案",
       "done": false,
@@ -6690,7 +6682,8 @@
     "mwvhc812-ayzg63",
     "mx1w78fb-n37el0",
     "mwuw61tg-qh0lea",
-    "mx1w3ycr-lfev7u"
+    "mx1w3ycr-lfev7u",
+    "mxrkq811-kf5xrr"
   ],
-  "updateTime": "2027/1/2 16:37:08"
+  "updateTime": "2027/1/2 16:37:20"
 }

@@ -5142,6 +5142,26 @@
       "id": "1798878821650-u6lkge",
       "updatedAt": 1798878821650,
       "createdAt": 1798878566782
+    },
+    {
+      "text": "方振兴选型",
+      "date": "2027-01-04",
+      "time": "14:00",
+      "isAllDay": false,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 0,
+        "days": [],
+        "start": "",
+        "end": ""
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798880034073-lcb1oh",
+      "updatedAt": 1798880034074,
+      "createdAt": 1798879777461
     }
   ],
   "workList": [
@@ -6714,5 +6734,5 @@
     "mxnz0uvs-4u0z48",
     "mxon9ijp-6hywi2"
   ],
-  "updateTime": "2027/1/2 16:53:30"
+  "updateTime": "2027/1/2 16:53:58"
 }

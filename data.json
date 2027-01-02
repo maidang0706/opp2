@@ -5253,14 +5253,6 @@
   ],
   "optimizeList": [
     {
-      "text": "做一个价格申请记录的HTML文件（加上折扣），放到工作台里面，再优化一下XM方案里面的价格明细页面，看怎么规划",
-      "done": false,
-      "createdAt": 1798810410894,
-      "category": "无",
-      "id": "myd19w26-hf9guw",
-      "updatedAt": 1798810410894
-    },
-    {
       "text": "怎么实现申请价格的时候看到之前的成交记录，在XM方案里面",
       "done": false,
       "createdAt": 1798810407934,
@@ -6701,7 +6693,8 @@
     "mxbnpd92-n92vjn",
     "mxbnpd91-4u1k2u",
     "myd19zr4-uqryak",
-    "myd4tajx-jdz8e1"
+    "myd4tajx-jdz8e1",
+    "myd19w26-hf9guw"
   ],
-  "updateTime": "2027/1/2 15:44:56"
+  "updateTime": "2027/1/2 15:45:08"
 }

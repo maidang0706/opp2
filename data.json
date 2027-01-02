@@ -5413,14 +5413,6 @@
       "updatedAt": 1795536631485
     },
     {
-      "text": "商机表增加区域选项",
-      "category": "XM商机",
-      "done": false,
-      "createdAt": 1795536543394,
-      "id": "mwuw3jqb-umht82",
-      "updatedAt": 1795536543395
-    },
-    {
       "text": "更新选型表格里面的参数，动子重量这些",
       "done": false,
       "createdAt": 1795179950507,
@@ -6694,7 +6686,8 @@
     "mxbnpd91-4u1k2u",
     "myd19zr4-uqryak",
     "myd4tajx-jdz8e1",
-    "myd19w26-hf9guw"
+    "myd19w26-hf9guw",
+    "mwuw3jqb-umht82"
   ],
-  "updateTime": "2027/1/2 15:45:08"
+  "updateTime": "2027/1/2 15:45:57"
 }

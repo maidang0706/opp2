@@ -4821,11 +4821,11 @@
     },
     {
       "text": "捷佳伟创问情况",
-      "date": "2026-12-31",
-      "time": "14:00",
+      "date": "2027-01-04",
+      "time": "10:00",
       "isAllDay": false,
-      "isVisit": true,
-      "priority": "high",
+      "isVisit": false,
+      "priority": "mid",
       "repeat": {
         "type": 0,
         "days": [],
@@ -4836,7 +4836,7 @@
       "done": false,
       "onlyDone": [],
       "id": "1798439363522-nf5and",
-      "updatedAt": 1798543386523,
+      "updatedAt": 1798902250159,
       "createdAt": 1798439119512
     },
     {
@@ -6704,5 +6704,5 @@
     "mxnz0uvs-4u0z48",
     "mxon9ijp-6hywi2"
   ],
-  "updateTime": "2027/1/2 23:04:00"
+  "updateTime": "2027/1/2 23:04:12"
 }

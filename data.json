@@ -5338,14 +5338,6 @@
       "updatedAt": 1797335716176
     },
     {
-      "text": "把对账应收和拜访计划也加入到工作台里面",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1797335690533,
-      "id": "mxon9ijp-6hywi2",
-      "updatedAt": 1797335690533
-    },
-    {
       "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
       "category": "XM商机",
       "done": false,
@@ -6669,7 +6661,8 @@
     "mx1w3ycr-lfev7u",
     "mxrkq811-kf5xrr",
     "mxk7f9l5-f14s5t",
-    "mxnz0uvs-4u0z48"
+    "mxnz0uvs-4u0z48",
+    "mxon9ijp-6hywi2"
   ],
-  "updateTime": "2027/1/2 16:37:49"
+  "updateTime": "2027/1/2 16:38:02"
 }

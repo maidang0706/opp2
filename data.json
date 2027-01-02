@@ -5405,14 +5405,6 @@
       "updatedAt": 1795536645200
     },
     {
-      "text": "商机管理表，单击单元格的时候所在列和行变色",
-      "category": "XM商机",
-      "done": false,
-      "createdAt": 1795536631485,
-      "id": "mwuw5fp9-hxbs8x",
-      "updatedAt": 1795536631485
-    },
-    {
       "text": "更新选型表格里面的参数，动子重量这些",
       "done": false,
       "createdAt": 1795179950507,
@@ -6687,7 +6679,8 @@
     "myd19zr4-uqryak",
     "myd4tajx-jdz8e1",
     "myd19w26-hf9guw",
-    "mwuw3jqb-umht82"
+    "mwuw3jqb-umht82",
+    "mwuw5fp9-hxbs8x"
   ],
-  "updateTime": "2027/1/2 15:45:57"
+  "updateTime": "2027/1/2 15:50:17"
 }

@@ -3870,16 +3870,17 @@
       "isVisit": false,
       "priority": "low",
       "repeat": {
-        "type": 0,
+        "type": 3,
         "days": [],
         "start": "",
-        "end": ""
+        "end": "",
+        "mode": "lunar"
       },
       "isWeekTodo": false,
       "done": false,
       "onlyDone": [],
       "id": "1794749713297-o55336",
-      "updatedAt": 1794749713297,
+      "updatedAt": 1798878098330,
       "createdAt": 1794749489859
     },
     {
@@ -6661,5 +6662,5 @@
     "mwvhc812-ayzg63",
     "mx1w78fb-n37el0"
   ],
-  "updateTime": "2027/1/2 16:21:32"
+  "updateTime": "2027/1/2 16:21:46"
 }

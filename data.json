@@ -5100,6 +5100,27 @@
       "id": "1798812551570-ngix2q",
       "updatedAt": 1798812557686,
       "createdAt": 1798812302771
+    },
+    {
+      "text": "弟弟生日",
+      "date": "2026-11-07",
+      "time": "",
+      "isAllDay": true,
+      "isVisit": false,
+      "priority": "low",
+      "repeat": {
+        "type": 3,
+        "days": [],
+        "start": "",
+        "end": "",
+        "mode": "lunar"
+      },
+      "isWeekTodo": false,
+      "done": false,
+      "onlyDone": [],
+      "id": "1798878589353-kyykji",
+      "updatedAt": 1798878589353,
+      "createdAt": 1798878334474
     }
   ],
   "workList": [],
@@ -6664,5 +6685,5 @@
     "mwvhc812-ayzg63",
     "mx1w78fb-n37el0"
   ],
-  "updateTime": "2027/1/2 16:28:56"
+  "updateTime": "2027/1/2 16:29:53"
 }

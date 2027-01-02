@@ -5253,14 +5253,6 @@
   ],
   "optimizeList": [
     {
-      "text": "数据统计页面要重新做",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1798816354989,
-      "id": "myd4tajx-jdz8e1",
-      "updatedAt": 1798816354989
-    },
-    {
       "text": "做一个价格申请记录的HTML文件（加上折扣），放到工作台里面，再优化一下XM方案里面的价格明细页面，看怎么规划",
       "done": false,
       "createdAt": 1798810410894,
@@ -6708,7 +6700,8 @@
     "mybocsf3-trwr8u",
     "mxbnpd92-n92vjn",
     "mxbnpd91-4u1k2u",
-    "myd19zr4-uqryak"
+    "myd19zr4-uqryak",
+    "myd4tajx-jdz8e1"
   ],
-  "updateTime": "2027/1/2 15:17:23"
+  "updateTime": "2027/1/2 15:17:34"
 }

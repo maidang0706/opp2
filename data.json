@@ -4942,7 +4942,7 @@
     },
     {
       "text": "确认中基驱动器修好时间，寄了给采购单号",
-      "date": "2026-12-31",
+      "date": "2027-01-07",
       "time": "",
       "isAllDay": true,
       "isVisit": false,
@@ -4953,11 +4953,11 @@
         "start": "",
         "end": ""
       },
-      "isWeekTodo": false,
+      "isWeekTodo": true,
       "done": false,
       "onlyDone": [],
       "id": "1798546653321-w21y9r",
-      "updatedAt": 1798633448802,
+      "updatedAt": 1798902298846,
       "createdAt": 1798546401822
     },
     {
@@ -6705,5 +6705,5 @@
     "mxnz0uvs-4u0z48",
     "mxon9ijp-6hywi2"
   ],
-  "updateTime": "2027/1/2 23:04:49"
+  "updateTime": "2027/1/2 23:05:02"
 }

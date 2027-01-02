@@ -5346,14 +5346,6 @@
       "updatedAt": 1797335690533
     },
     {
-      "text": "价格表增加分大类和小类插叙功能",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1797294975832,
-      "id": "mxnz0uvs-4u0z48",
-      "updatedAt": 1797294975832
-    },
-    {
       "text": "商机和拜访记录放到一起，可以从拜访记录里面获取商机信息",
       "category": "XM商机",
       "done": false,
@@ -6676,7 +6668,8 @@
     "mwuw61tg-qh0lea",
     "mx1w3ycr-lfev7u",
     "mxrkq811-kf5xrr",
-    "mxk7f9l5-f14s5t"
+    "mxk7f9l5-f14s5t",
+    "mxnz0uvs-4u0z48"
   ],
-  "updateTime": "2027/1/2 16:37:39"
+  "updateTime": "2027/1/2 16:37:49"
 }

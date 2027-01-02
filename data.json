@@ -3810,16 +3810,17 @@
       "isVisit": false,
       "priority": "low",
       "repeat": {
-        "type": 0,
+        "type": 3,
         "days": [],
         "start": "",
-        "end": ""
+        "end": "",
+        "mode": "lunar"
       },
       "isWeekTodo": false,
-      "done": true,
+      "done": false,
       "onlyDone": [],
       "id": "1794296101072-jm2dln",
-      "updatedAt": 1794749223655,
+      "updatedAt": 1798878478514,
       "createdAt": 1794295896386
     },
     {
@@ -3830,16 +3831,17 @@
       "isVisit": false,
       "priority": "low",
       "repeat": {
-        "type": 0,
+        "type": 3,
         "days": [],
         "start": "",
-        "end": ""
+        "end": "",
+        "mode": "lunar"
       },
       "isWeekTodo": false,
-      "done": true,
+      "done": false,
       "onlyDone": [],
       "id": "1794296108718-5hqaeu",
-      "updatedAt": 1794749225022,
+      "updatedAt": 1798878487790,
       "createdAt": 1794295902806
     },
     {
@@ -6662,5 +6664,5 @@
     "mwvhc812-ayzg63",
     "mx1w78fb-n37el0"
   ],
-  "updateTime": "2027/1/2 16:21:46"
+  "updateTime": "2027/1/2 16:28:08"
 }

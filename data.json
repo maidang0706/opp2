@@ -5397,14 +5397,6 @@
       "updatedAt": 1795959825579
     },
     {
-      "text": "把生日加进来",
-      "category": "XM代办",
-      "done": false,
-      "createdAt": 1795536660148,
-      "id": "mwuw61tg-qh0lea",
-      "updatedAt": 1795536660148
-    },
-    {
       "text": "更新选型表格里面的参数，动子重量这些",
       "done": false,
       "createdAt": 1795179950507,
@@ -6683,7 +6675,8 @@
     "mwuw5fp9-hxbs8x",
     "mwuw5qa8-h3wk8m",
     "mwvhc812-ayzg63",
-    "mx1w78fb-n37el0"
+    "mx1w78fb-n37el0",
+    "mwuw61tg-qh0lea"
   ],
-  "updateTime": "2027/1/2 16:30:19"
+  "updateTime": "2027/1/2 16:32:59"
 }

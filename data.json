@@ -5397,14 +5397,6 @@
       "updatedAt": 1795536660148
     },
     {
-      "text": "方案明细有方案修改增加以后不要直接跳转到全部方案",
-      "category": "XM方案",
-      "done": false,
-      "createdAt": 1795536645200,
-      "id": "mwuw5qa8-h3wk8m",
-      "updatedAt": 1795536645200
-    },
-    {
       "text": "更新选型表格里面的参数，动子重量这些",
       "done": false,
       "createdAt": 1795179950507,
@@ -6680,7 +6672,8 @@
     "myd4tajx-jdz8e1",
     "myd19w26-hf9guw",
     "mwuw3jqb-umht82",
-    "mwuw5fp9-hxbs8x"
+    "mwuw5fp9-hxbs8x",
+    "mwuw5qa8-h3wk8m"
   ],
-  "updateTime": "2027/1/2 15:50:17"
+  "updateTime": "2027/1/2 15:51:35"
 }

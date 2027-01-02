@@ -5410,14 +5410,6 @@
       "updatedAt": 1795959963319
     },
     {
-      "text": "商机怎么和XM信息html文件里面的记录关联",
-      "category": "XM商机",
-      "done": false,
-      "createdAt": 1795959825579,
-      "id": "mx1w3ycr-lfev7u",
-      "updatedAt": 1795959825579
-    },
-    {
       "text": "更新选型表格里面的参数，动子重量这些",
       "done": false,
       "createdAt": 1795179950507,
@@ -6697,7 +6689,8 @@
     "mwuw5qa8-h3wk8m",
     "mwvhc812-ayzg63",
     "mx1w78fb-n37el0",
-    "mwuw61tg-qh0lea"
+    "mwuw61tg-qh0lea",
+    "mx1w3ycr-lfev7u"
   ],
-  "updateTime": "2027/1/2 16:36:32"
+  "updateTime": "2027/1/2 16:37:08"
 }
